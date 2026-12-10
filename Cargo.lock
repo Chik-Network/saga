@@ -1150,7 +1150,7 @@ dependencies = [
  "chik-bls 0.54.0",
  "chik-protocol",
  "chik-puzzle-types",
- "chik-puzzles 0.20.4",
+ "chik-puzzles",
  "chik-sha2 0.54.0",
  "chik-traits 0.54.0",
  "chik_streamable_macro 0.54.0",
@@ -1189,7 +1189,7 @@ checksum = "71abdcaeb6fa8744081fb80e213e47bb5d83ed3cba1e5a5fb4dd76b2c9a23a04"
 dependencies = [
  "chik-bls 0.54.0",
  "chik-protocol",
- "chik-puzzles 0.20.4",
+ "chik-puzzles",
  "chik-sha2 0.54.0",
  "clvk-traits",
  "clvk-utils",
@@ -1200,20 +1200,12 @@ dependencies = [
 
 [[package]]
 name = "chik-puzzles"
-version = "0.20.4"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4fa27ad3204b6ebf5d5e3519e6a138e52cc139fe3cbe8f979a5de1c9bdea5a63"
-dependencies = [
- "hex",
- "hex-literal 0.4.1",
-]
-
-[[package]]
-name = "chik-puzzles"
 version = "0.20.5"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ee5757d94db89bba15e09f56fb57794e7f72e08d460e2e8794a1864473fd3aae"
 dependencies = [
  "hex",
- "hex-literal 0.4.1",
+ "hex-literal 1.1.0",
 ]
 
 [[package]]
@@ -1280,7 +1272,7 @@ dependencies = [
  "chik-consensus",
  "chik-protocol",
  "chik-puzzle-types",
- "chik-puzzles 0.20.5",
+ "chik-puzzles",
  "chik-sdk-signer",
  "chik-sdk-types",
  "chik-sdk-utils",
@@ -1367,7 +1359,7 @@ dependencies = [
  "chik-consensus",
  "chik-protocol",
  "chik-puzzle-types",
- "chik-puzzles 0.20.5",
+ "chik-puzzles",
  "chik-sdk-derive",
  "chik-secp",
  "chik-sha2 0.54.0",
@@ -1479,7 +1471,7 @@ dependencies = [
  "chik-consensus",
  "chik-protocol",
  "chik-puzzle-types",
- "chik-puzzles 0.20.5",
+ "chik-puzzles",
  "chik-sdk-client",
  "chik-sdk-coinset",
  "chik-sdk-daemon",
