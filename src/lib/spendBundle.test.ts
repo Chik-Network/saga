@@ -21,7 +21,7 @@ const coinSpend = {
 };
 
 describe('parseSpendBundle', () => {
-  it('parses the Sage format', () => {
+  it('parses the Saga format', () => {
     const bundle = parseSpendBundle(
       JSON.stringify({
         coin_spends: [coinSpend],

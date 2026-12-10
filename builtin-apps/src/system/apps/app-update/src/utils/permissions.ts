@@ -1,19 +1,19 @@
 import type {
-  SageGrantedPermissionsView,
-  SageNetworkWhitelistEntry,
+  SagaGrantedPermissionsView,
+  SagaNetworkWhitelistEntry,
   UserBridgeCapability,
-} from 'sage-system-app-sdk';
+} from 'saga-system-app-sdk';
 import { isUserGrantable } from './definitions';
 
 type RequestedWhitelistByNetwork = Record<
   string,
   {
-    required?: SageNetworkWhitelistEntry[];
-    optional?: SageNetworkWhitelistEntry[];
+    required?: SagaNetworkWhitelistEntry[];
+    optional?: SagaNetworkWhitelistEntry[];
   }
 >;
 
-function networkKey(entry: SageNetworkWhitelistEntry) {
+function networkKey(entry: SagaNetworkWhitelistEntry) {
   return `${entry.scheme}://${entry.host}`;
 }
 
@@ -21,7 +21,7 @@ function sortCapabilities(values: Iterable<UserBridgeCapability>) {
   return [...new Set(values)].sort((a, b) => a.localeCompare(b));
 }
 
-function sortNetwork(values: Iterable<SageNetworkWhitelistEntry>) {
+function sortNetwork(values: Iterable<SagaNetworkWhitelistEntry>) {
   return [...values].sort((a, b) => networkKey(a).localeCompare(networkKey(b)));
 }
 
@@ -29,7 +29,7 @@ export function nextPermissionsForUpdate(args: {
   app: any;
   context: any;
   definitionsByKey: Map<any, any>;
-}): SageGrantedPermissionsView | null {
+}): SagaGrantedPermissionsView | null {
   if (!args.context.preview || args.context.preview.manifest.kind !== 'full') {
     return null;
   }
@@ -68,16 +68,16 @@ export function nextPermissionsForUpdate(args: {
 
   const retainedNetwork = (
     args.app.common.grantedPermissions.network.whitelist ?? []
-  ).filter((e: SageNetworkWhitelistEntry) =>
+  ).filter((e: SagaNetworkWhitelistEntry) =>
     nextAllowedNetwork.has(networkKey(e)),
   );
 
-  const networkMap = new Map<string, SageNetworkWhitelistEntry>();
+  const networkMap = new Map<string, SagaNetworkWhitelistEntry>();
 
   for (const e of retainedNetwork) networkMap.set(networkKey(e), e);
   for (const e of nextNetwork.required) networkMap.set(networkKey(e), e);
 
-  const whitelistByNetwork: Record<string, SageNetworkWhitelistEntry[]> = {};
+  const whitelistByNetwork: Record<string, SagaNetworkWhitelistEntry[]> = {};
 
   for (const [networkId, requestedWhitelist] of Object.entries(
     nextNetwork.byNetwork,
@@ -91,11 +91,11 @@ export function nextPermissionsForUpdate(args: {
       args.app.common.grantedPermissions.network.whitelistByNetwork?.[
         networkId
       ] ?? []
-    ).filter((entry: SageNetworkWhitelistEntry) =>
+    ).filter((entry: SagaNetworkWhitelistEntry) =>
       allowedNetworkKeys.has(networkKey(entry)),
     );
 
-    const entries = new Map<string, SageNetworkWhitelistEntry>();
+    const entries = new Map<string, SagaNetworkWhitelistEntry>();
 
     for (const entry of retained) entries.set(networkKey(entry), entry);
     for (const entry of requestedWhitelist.required ?? []) {

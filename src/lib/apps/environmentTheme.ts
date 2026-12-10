@@ -1,7 +1,7 @@
 import { commands } from '@/bindings';
 import type { Theme } from 'theme-o-rama';
 
-const SAGE_THEME_VAR_NAMES = [
+const SAGA_THEME_VAR_NAMES = [
   '--background',
   '--foreground',
   '--card',
@@ -40,7 +40,7 @@ function collectResolvedThemeCssVars(): Record<string, string> {
   const style = getComputedStyle(document.documentElement);
 
   return Object.fromEntries(
-    SAGE_THEME_VAR_NAMES.map((name) => {
+    SAGA_THEME_VAR_NAMES.map((name) => {
       const raw = style.getPropertyValue(name);
       return [name, normalizeCssVarValue(raw)];
     }),

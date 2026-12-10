@@ -1,22 +1,22 @@
 import { useEffect, useMemo, useState } from 'react';
 import type {
   AppUpdateReviewContext,
-  SageAppCapabilityDefinitionView,
-  SageGrantedPermissionsInput,
-  UserSageAppView,
-} from 'sage-system-app-sdk';
+  SagaAppCapabilityDefinitionView,
+  SagaGrantedPermissionsInput,
+  UserSagaAppView,
+} from 'saga-system-app-sdk';
 import { definitionMap } from '../utils/definitions';
 import { nextPermissionsForUpdate } from '../utils/permissions';
 
 export function useUpdatePermissions(args: {
-  app: UserSageAppView;
+  app: UserSagaAppView;
   context: AppUpdateReviewContext | null;
-  definitions: SageAppCapabilityDefinitionView[];
+  definitions: SagaAppCapabilityDefinitionView[];
 }) {
   const { app, context, definitions } = args;
 
   const [grantedPermissions, setGrantedPermissions] =
-    useState<SageGrantedPermissionsInput>(app.common.grantedPermissions);
+    useState<SagaGrantedPermissionsInput>(app.common.grantedPermissions);
 
   const definitionsByKey = useMemo(
     () => definitionMap(definitions),

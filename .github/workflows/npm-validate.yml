@@ -40,5 +40,5 @@ jobs:
         run: pnpm lint
 
       - name: Dry-run package
-        working-directory: packages/sage-app-sdk
+        working-directory: packages/saga-app-sdk
         run: npm pack --dry-run

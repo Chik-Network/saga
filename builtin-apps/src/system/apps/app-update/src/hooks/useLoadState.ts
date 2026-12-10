@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { formatSageError, useSageSystemClient } from 'sage-system-app-sdk';
+import { formatSagaError, useSagaSystemClient } from 'saga-system-app-sdk';
 import type { LoadState, Mode } from '../types';
 
 export function useLoadState() {
   const [state, setState] = useState<LoadState>({ kind: 'loading' });
-  const sage = useSageSystemClient();
+  const saga = useSagaSystemClient();
   const latestLoad = useRef(0);
 
   const reload = useCallback(async () => {
@@ -25,12 +25,12 @@ export function useLoadState() {
       }
 
       const [definitions, walletsResult] = await Promise.all([
-        sage.capabilities.listUserDefinitions(),
-        sage.wallet.listWallets(),
+        saga.capabilities.listUserDefinitions(),
+        saga.wallet.listWallets(),
       ]);
 
       if (mode === 'review-permissions') {
-        const permissionsContext = await sage.appPermissions.getReviewContext({
+        const permissionsContext = await saga.appPermissions.getReviewContext({
           appId,
         });
 
@@ -48,7 +48,7 @@ export function useLoadState() {
         return;
       }
 
-      const updateContext = await sage.appUpdate.getReviewContext({ appId });
+      const updateContext = await saga.appUpdate.getReviewContext({ appId });
 
       if (latestLoad.current !== loadId) return;
 
@@ -62,10 +62,10 @@ export function useLoadState() {
       });
     } catch (err) {
       if (latestLoad.current === loadId) {
-        setState({ kind: 'error', error: formatSageError(err) });
+        setState({ kind: 'error', error: formatSagaError(err) });
       }
     }
-  }, [sage]);
+  }, [saga]);
 
   useEffect(() => {
     void reload();

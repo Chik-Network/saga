@@ -67,7 +67,7 @@ export interface AddressHandlesProps {
 }
 
 /**
- * Labels an address with the handles Sage already knows resolve to it. The
+ * Labels an address with the handles Saga already knows resolve to it. The
  * most trustworthy handle is shown, and every handle is listed in a popover
  * with how recently it was verified. Handles which weren't verified recently,
  * or changed hands, are styled differently and never called verified.

@@ -19,7 +19,7 @@ const PAGE_SIZE = 25;
 const CONTACT_LIMIT = 1000;
 
 /**
- * Every handle Sage has resolved on this network, in any wallet, from the verified mapping
+ * Every handle Saga has resolved on this network, in any wallet, from the verified mapping
  * store, whether or not it's saved as a contact. Nothing here is looked up
  * again, so each handle shows when it was last verified.
  */

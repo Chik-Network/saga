@@ -44,7 +44,7 @@ interface ContactPickerProps {
 }
 
 /**
- * Picks a recipient from the address book, or from the handles Sage has
+ * Picks a recipient from the address book, or from the handles Saga has
  * already verified. This only fills in the recipient field, so the field's
  * preview and the confirmation show the resolved address as usual.
  */

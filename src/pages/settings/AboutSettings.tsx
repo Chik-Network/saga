@@ -69,7 +69,7 @@ function LogLevelSettings() {
       >
         {changed && (
           <p className='mt-2 text-sm text-muted-foreground'>
-            <Trans>Restart Sage for the new log level to apply.</Trans>
+            <Trans>Restart Saga for the new log level to apply.</Trans>
           </p>
         )}
       </SettingItem>
@@ -83,11 +83,11 @@ export function UpdateSettings() {
   const updateVersion = update?.version ?? '';
 
   const statusText = {
-    // Checks start once Sage has read its own version, which is only a moment when they're on.
+    // Checks start once Saga has read its own version, which is only a moment when they're on.
     idle: enabled ? t`Checking for updates...` : t`Automatic checks are off.`,
     checking: t`Checking for updates...`,
-    'up-to-date': t`Sage is up to date.`,
-    available: t`Sage ${updateVersion} is available.`,
+    'up-to-date': t`Saga is up to date.`,
+    available: t`Saga ${updateVersion} is available.`,
     error: t`Couldn't reach GitHub to check for updates.`,
   }[status];
 
@@ -95,7 +95,7 @@ export function UpdateSettings() {
     <SettingsSection title={t`Updates`}>
       <SettingItem
         label={t`Check for Updates`}
-        description={t`Ask GitHub for the latest release when Sage starts and every few hours.`}
+        description={t`Ask GitHub for the latest release when Saga starts and every few hours.`}
         control={<Switch checked={enabled} onCheckedChange={setEnabled} />}
       />
       <SettingItem

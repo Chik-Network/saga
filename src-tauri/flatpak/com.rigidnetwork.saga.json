@@ -1,0 +1,35 @@
+{
+  "app-id": "com.rigidnetwork.saga",
+  "branch": "stable",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "50",
+  "sdk": "org.gnome.Sdk",
+  "command": "saga-tauri",
+  "rename-desktop-file": "Saga.desktop",
+  "rename-icon": "saga-tauri",
+  "appstream-compose": false,
+  "finish-args": [
+    "--share=network",
+    "--share=ipc",
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--device=dri",
+    "--env=__NV_DISABLE_EXPLICIT_SYNC=1"
+  ],
+  "modules": [
+    {
+      "name": "saga",
+      "buildsystem": "simple",
+      "build-commands": [
+        "ar x saga.deb",
+        "tar -xf data.tar.*",
+        "cp -a usr/. /app/",
+        "install -Dm644 LICENSE /app/share/licenses/com.rigidnetwork.saga/LICENSE"
+      ],
+      "sources": [
+        { "type": "file", "path": "saga.deb" },
+        { "type": "file", "path": "LICENSE" }
+      ]
+    }
+  ]
+}

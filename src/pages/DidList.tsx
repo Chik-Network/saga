@@ -418,7 +418,7 @@ function Profile({ did, updateDids }: ProfileProps) {
       >
         <Trans>
           This will modify the profile&apos;s recovery info to be compatible
-          with the Chia reference wallet.
+          with the Chik reference wallet.
         </Trans>
       </FeeOnlyDialog>
 

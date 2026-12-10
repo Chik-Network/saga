@@ -51,7 +51,7 @@ const PAGE_SIZE = 25;
 
 /** The file format for exported contacts. */
 interface ContactsFile {
-  format: 'sage-contacts';
+  format: 'saga-contacts';
   version: 1;
   network_id: string;
   contacts: ContactEntry[];
@@ -81,7 +81,7 @@ function isContactsFile(value: unknown): value is ContactsFile {
     typeof value === 'object' &&
     value !== null &&
     'format' in value &&
-    value.format === 'sage-contacts' &&
+    value.format === 'saga-contacts' &&
     'network_id' in value &&
     typeof value.network_id === 'string' &&
     'contacts' in value &&
@@ -199,7 +199,7 @@ export function ContactsView() {
       }
 
       const file: ContactsFile = {
-        format: 'sage-contacts',
+        format: 'saga-contacts',
         version: 1,
         network_id: data.network_id,
         contacts: data.contacts,
@@ -224,7 +224,7 @@ export function ContactsView() {
       const parsed: unknown = JSON.parse(await file.text());
 
       if (!isContactsFile(parsed)) {
-        toast.error(t`This file doesn't contain Sage contacts`);
+        toast.error(t`This file doesn't contain Saga contacts`);
         return;
       }
 
@@ -266,7 +266,7 @@ export function ContactsView() {
       }
     } catch (error) {
       if (error instanceof SyntaxError) {
-        toast.error(t`This file doesn't contain Sage contacts`);
+        toast.error(t`This file doesn't contain Saga contacts`);
       } else {
         addError(toCustomError(error));
       }
@@ -426,7 +426,7 @@ export function ContactsView() {
               {deleting?.kind === 'handle' ? (
                 <Trans>
                   This removes the contact from your address book, for all of
-                  your wallets on this network. Sage keeps what it verified
+                  your wallets on this network. Saga keeps what it verified
                   about the handle, so any change since you last sent to it is
                   still flagged.
                 </Trans>

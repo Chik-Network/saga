@@ -1,6 +1,6 @@
 import { commands } from '@/bindings';
 import { CustomError } from '@/contexts/ErrorContext';
-import { dexieApiUrl, chiaOfferApiUrl, offerCoApiUrl } from '@/lib/urls';
+import { dexieApiUrl, offerCoApiUrl } from '@/lib/urls';
 
 const CNI_NFC_PREFIX = 'DT001';
 
@@ -51,15 +51,6 @@ export async function resolveOfferData(
       }
     }
 
-    if (isValidHostname(text, 'chia-offer.com')) {
-      const offerId = extractOfferId(text);
-      if (offerId) {
-        const resolvedOffer = await fetchChiaOfferComOffer(offerId, isTestnet);
-        if (resolvedOffer) {
-          return resolvedOffer;
-        }
-      }
-    }
   } catch {
     throw {
       kind: 'api',
@@ -91,33 +82,6 @@ function extractOfferId(url: string) {
   } catch {
     return null;
   }
-}
-
-async function fetchChiaOfferComOffer(
-  id: string,
-  isTestnet: boolean,
-): Promise<string> {
-  const url = chiaOfferApiUrl(id, isTestnet);
-  const response = await fetch(url);
-  const data = await response.json();
-
-  if (!data) {
-    throw {
-      kind: 'api',
-      reason:
-        'Failed to fetch offer from chia-offer.com: Invalid response data',
-    } as CustomError;
-  }
-
-  if (data.success && data.data?.full_offer) {
-    return data.data.full_offer;
-  }
-
-  throw {
-    kind: 'api',
-    reason:
-      'Failed to fetch offer from chia-offer.com: Offer not found or invalid format',
-  } as CustomError;
 }
 
 export async function fetchOfferedDexieOffersFromNftId(

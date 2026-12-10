@@ -47,12 +47,12 @@ export function OptionConfirmation({
         options.length > 1 ? (
           <Trans>
             These options will be transferred to the address below. Please note
-            that only Sage supports option contracts at this time.
+            that only Saga supports option contracts at this time.
           </Trans>
         ) : (
           <Trans>
             This option will be transferred to the address below. Please note
-            that only Sage supports option contracts at this time.
+            that only Saga supports option contracts at this time.
           </Trans>
         ),
     },

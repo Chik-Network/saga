@@ -4,12 +4,12 @@ import { useCallback, useMemo } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useLocalStorage } from 'usehooks-ts';
 
-export const OFFER_STATUS_STORAGE_KEY = 'sage-offer-filter';
-export const OFFER_SIDE_STORAGE_KEY = 'sage-offer-find-side';
-export const OFFER_SORT_STORAGE_KEY = 'sage-offer-sort';
-export const OFFER_ASCENDING_STORAGE_KEY = 'sage-offer-ascending';
-export const OFFER_PAGE_SIZE_STORAGE_KEY = 'sage-offer-page-size';
-export const OFFER_CARD_SIZE_STORAGE_KEY = 'sage-offer-card-size';
+export const OFFER_STATUS_STORAGE_KEY = 'saga-offer-filter';
+export const OFFER_SIDE_STORAGE_KEY = 'saga-offer-find-side';
+export const OFFER_SORT_STORAGE_KEY = 'saga-offer-sort';
+export const OFFER_ASCENDING_STORAGE_KEY = 'saga-offer-ascending';
+export const OFFER_PAGE_SIZE_STORAGE_KEY = 'saga-offer-page-size';
+export const OFFER_CARD_SIZE_STORAGE_KEY = 'saga-offer-card-size';
 
 export type OfferStatusFilter = OfferRecordStatus | 'all';
 

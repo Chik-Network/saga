@@ -1,4 +1,4 @@
-// Starts a throwaway Sage sandbox for this worktree: two wallets on a simulated chain, served to the
+// Starts a throwaway Saga sandbox for this worktree: two wallets on a simulated chain, served to the
 // UI running in a normal browser. See docs/sandbox.md.
 
 import { execFileSync } from 'node:child_process';
@@ -251,7 +251,7 @@ async function main() {
   rmSync(paths.backendReady, { force: true });
 
   log('Building the sandbox backend...');
-  await runCommand('cargo', ['build', '--package', 'sage-sandbox'], {
+  await runCommand('cargo', ['build', '--package', 'saga-sandbox'], {
     cwd: repoRoot,
     stdio: 'inherit',
   });
@@ -261,7 +261,7 @@ async function main() {
     repoRoot,
     'target',
     'debug',
-    isWindows ? 'sage-sandbox.exe' : 'sage-sandbox',
+    isWindows ? 'saga-sandbox.exe' : 'saga-sandbox',
   );
 
   log('Starting the simulator and wallets...');
@@ -284,7 +284,7 @@ async function main() {
     'pnpm',
     ['exec', 'vite', '--port', String(ports.app)],
     paths.viteLog,
-    { SAGE_SANDBOX_BRIDGE: bridgeUrl },
+    { SAGA_SANDBOX_BRIDGE: bridgeUrl },
   );
 
   const appOrigin = `http://127.0.0.1:${ports.app}`;
@@ -311,7 +311,7 @@ async function main() {
   });
 
   const width = Math.max(...Object.keys(wallets).map((name) => name.length));
-  console.log('\nSage sandbox is ready.\n');
+  console.log('\nSaga sandbox is ready.\n');
   for (const [name, wallet] of Object.entries(wallets)) {
     console.log(
       `  ${name.padEnd(width)}  ${wallet.url}  (bridge ${wallet.bridgeUrl})`,

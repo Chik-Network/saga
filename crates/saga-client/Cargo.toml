@@ -1,0 +1,24 @@
+[package]
+name = "saga-client"
+version = "0.14.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "An RPC client for Saga wallet."
+authors = ["Rigidity <me@rigidnetwork.com>"]
+repository = "https://github.com/rigidity/saga"
+readme = { workspace = true }
+keywords = { workspace = true }
+categories = { workspace = true }
+
+[lints]
+workspace = true
+
+[dependencies]
+saga-api = { workspace = true }
+saga-api-macro = { workspace = true }
+saga-config = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+reqwest = { workspace = true, features = ["http2", "rustls-tls-webpki-roots", "json"] }
+toml = { workspace = true }
+thiserror = { workspace = true }

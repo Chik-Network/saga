@@ -4,7 +4,7 @@
 
 **Bridge messaging**
 
-Allows the app to send messages through the Sage bridge. (Only for sandbox tests)
+Allows the app to send messages through the Saga bridge. (Only for sandbox tests)
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -18,7 +18,7 @@ Allows the app to send messages through the Sage bridge. (Only for sandbox tests
 
 **Read app information**
 
-Allows the app to read its Sage app identity and permission information.
+Allows the app to read its Saga app identity and permission information.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -186,7 +186,7 @@ Allows the app to read wallet sync status and current wallet balance summary.
 
 **Read wallet version**
 
-Allows the app to read the current Sage wallet version.
+Allows the app to read the current Saga wallet version.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -242,7 +242,7 @@ Allows the app to look up XCHandles handles, which sends them to the XCHandles A
 
 **Read known XCHandles**
 
-Allows the app to read the XCHandles handles Sage has already verified on this network, in any wallet, including which ones this wallet owns and which handles point to an address.
+Allows the app to read the XCHandles handles Saga has already verified on this network, in any wallet, including which ones this wallet owns and which handles point to an address.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -354,7 +354,7 @@ Allows the app to request a message signature after per-request approval.
 
 **Broadcast wallet transactions**
 
-Allows the app to submit an already signed spend bundle to the Chia network.
+Allows the app to submit an already signed spend bundle to the Chik network.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -480,7 +480,7 @@ Allows the app to list wallet transactions.
 
 **Observe selected wallet changes**
 
-Allows the app to receive the fingerprint when Sage switches to a wallet where the app is installed.
+Allows the app to receive the fingerprint when Saga switches to a wallet where the app is installed.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -494,7 +494,7 @@ Allows the app to receive the fingerprint when Sage switches to a wallet where t
 
 **Read current theme**
 
-Allows the app to read Sage's current theme.
+Allows the app to read Saga's current theme.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -506,9 +506,9 @@ Allows the app to read Sage's current theme.
 
 ## `environment.theme.css_vars`
 
-**Use Sage theme CSS variables**
+**Use Saga theme CSS variables**
 
-Allows Sage to inject current theme CSS variables into the app runtime.
+Allows Saga to inject current theme CSS variables into the app runtime.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -522,7 +522,7 @@ Allows Sage to inject current theme CSS variables into the app runtime.
 
 **Observe theme changes**
 
-Allows the app to receive events when Sage's theme changes.
+Allows the app to receive events when Saga's theme changes.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -536,7 +536,7 @@ Allows the app to receive events when Sage's theme changes.
 
 **Read current network**
 
-Allows the app to read Sage's currently active network information.
+Allows the app to read Saga's currently active network information.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |

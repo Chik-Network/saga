@@ -1,10 +1,10 @@
 (function () {
   function ensureRoot() {
-    let root = document.getElementById('__sage_test_debug_root');
+    let root = document.getElementById('__saga_test_debug_root');
     if (root) return root;
 
     root = document.createElement('div');
-    root.id = '__sage_test_debug_root';
+    root.id = '__saga_test_debug_root';
     Object.assign(root.style, {
       position: 'fixed',
       top: '6px',
@@ -61,11 +61,11 @@
   }
 
   function ensureLogPane() {
-    let pane = document.getElementById('__sage_test_log_pane');
+    let pane = document.getElementById('__saga_test_log_pane');
     if (pane) return pane;
 
     pane = document.createElement('div');
-    pane.id = '__sage_test_log_pane';
+    pane.id = '__saga_test_log_pane';
 
     Object.assign(pane.style, {
       flex: '1 1 auto',
@@ -139,8 +139,8 @@
     });
   }
 
-  window.__SAGE_TEST__ = {
-    ...(window.__SAGE_TEST__ || {}),
+  window.__SAGA_TEST__ = {
+    ...(window.__SAGA_TEST__ || {}),
     mountDebugLabel,
     ensureLogPane,
     log,

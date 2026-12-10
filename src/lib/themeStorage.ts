@@ -1,4 +1,4 @@
-// theme-o-rama 0.4 no longer persists the selected theme itself, so Sage does.
+// theme-o-rama 0.4 no longer persists the selected theme itself, so Saga does.
 // These are the keys theme-o-rama 0.2 used, so existing selections carry over.
 const THEME_STORAGE_KEY = 'theme';
 const LAST_USED_NON_CORE_THEME_KEY = 'theme-o-rama-last-used-non-core-theme';

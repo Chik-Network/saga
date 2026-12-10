@@ -7,7 +7,7 @@ import { runCommandSync } from './run-command.mjs';
 assert.equal(
   process.argv.length,
   3,
-  'Usage: pnpm package:flatpak <Sage_amd64.deb>',
+  'Usage: pnpm package:flatpak <Saga_amd64.deb>',
 );
 const debPath = resolve(process.argv[2]);
 const version = execFileSync('dpkg-deb', ['--field', debPath, 'Version'], {
@@ -22,11 +22,11 @@ assert.match(version, /^[0-9A-Za-z.+:~_-]+$/, 'Invalid DEB version');
 const repoRoot = resolve(import.meta.dirname, '..');
 const workDir = join(repoRoot, 'target/flatpak');
 const packageDir = join(repoRoot, 'target/release/bundle/flatpak');
-const manifest = 'com.rigidnetwork.sage.json';
-const bundle = join(packageDir, `Sage_${version}_x64.flatpak`);
+const manifest = 'com.rigidnetwork.saga.json';
+const bundle = join(packageDir, `Saga_${version}_x64.flatpak`);
 mkdirSync(workDir, { recursive: true });
 mkdirSync(packageDir, { recursive: true });
-copyFileSync(debPath, join(workDir, 'sage.deb'));
+copyFileSync(debPath, join(workDir, 'saga.deb'));
 copyFileSync(join(repoRoot, 'LICENSE'), join(workDir, 'LICENSE'));
 copyFileSync(
   join(repoRoot, 'src-tauri/flatpak', manifest),
@@ -61,7 +61,7 @@ runCommandSync(
     '--runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo',
     'repo',
     bundle,
-    'com.rigidnetwork.sage',
+    'com.rigidnetwork.saga',
     'stable',
   ],
   options,

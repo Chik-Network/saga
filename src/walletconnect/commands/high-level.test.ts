@@ -39,10 +39,10 @@ const context = {
 };
 
 function getBalances(params: unknown) {
-  return handleCommand('chia_getWalletBalances', params, context);
+  return handleCommand('chik_getWalletBalances', params, context);
 }
 
-describe('chia_getWalletBalances', () => {
+describe('chik_getWalletBalances', () => {
   beforeEach(() => {
     vi.resetAllMocks();
 
@@ -184,6 +184,6 @@ describe('chia_getWalletBalances', () => {
   });
 
   it('answers without asking the user', () => {
-    expect(walletConnectCommands.chia_getWalletBalances.confirm).toBe(false);
+    expect(walletConnectCommands.chik_getWalletBalances.confirm).toBe(false);
   });
 });

@@ -5,8 +5,8 @@ use std::{
 
 use app_state::{AppState, Initialized, RpcServerState};
 use rustls::crypto::aws_lc_rs::default_provider;
-use sage::Sage;
-use sage_api::SyncEvent;
+use saga::Saga;
+use saga_api::SyncEvent;
 use tauri::Manager;
 #[cfg(all(not(mobile), not(debug_assertions)))]
 use tauri::path::BaseDirectory;
@@ -18,17 +18,17 @@ mod commands;
 mod error;
 
 #[cfg(not(mobile))]
-use sage_apps as apps;
+use saga_apps as apps;
 
 #[cfg(not(mobile))]
-use sage_apps::{
+use saga_apps::{
     AppsHostState, handle_system_app_protocol_request, handle_user_app_protocol_request,
 };
 
 #[cfg(all(debug_assertions, not(mobile)))]
 use specta_typescript::{BigIntExportBehavior, Typescript};
 
-macro_rules! sage_commands {
+macro_rules! saga_commands {
     ($($extra_command:tt)*) => {
         collect_commands![
             commands::initialize,
@@ -193,7 +193,7 @@ macro_rules! sage_commands {
 fn specta_builder() -> Builder<tauri::Wry> {
     Builder::<tauri::Wry>::new()
         .error_handling(ErrorHandlingMode::Throw)
-        .commands(sage_commands![
+        .commands(saga_commands![
             apps::apps_enter_workspace,
             apps::apps_leave_workspace,
             apps::apps_invoke_bridge,
@@ -246,7 +246,7 @@ pub fn run() {
     #[cfg(mobile)]
     let builder = Builder::<tauri::Wry>::new()
         .error_handling(ErrorHandlingMode::Throw)
-        .commands(sage_commands![])
+        .commands(saga_commands![])
         .events(collect_events![SyncEvent]);
 
     let mut tauri_builder = tauri::Builder::default()
@@ -269,14 +269,14 @@ pub fn run() {
             .plugin(tauri_plugin_safe_area_insets::init())
             .plugin(tauri_plugin_biometric::init())
             .plugin(tauri_plugin_sharesheet::init())
-            .plugin(tauri_plugin_sage::init());
+            .plugin(tauri_plugin_saga::init());
     }
 
     #[cfg(not(mobile))]
     {
         tauri_builder = tauri_builder
             .register_asynchronous_uri_scheme_protocol(
-                "sage-app",
+                "saga-app",
                 move |ctx, request, responder| {
                     let app_handle = ctx.app_handle().clone();
                     let webview_label = ctx.webview_label().to_string();
@@ -291,7 +291,7 @@ pub fn run() {
                 },
             )
             .register_asynchronous_uri_scheme_protocol(
-                "sage-system-app",
+                "saga-system-app",
                 move |ctx, request, responder| {
                     let app_handle = ctx.app_handle().clone();
                     let webview_label = ctx.webview_label().to_string();
@@ -339,7 +339,7 @@ pub fn run() {
             if in_memory_webview_storage {
                 tracing::warn!(
                     "macOS 14 or later is required to persist webview storage with {}",
-                    sage_config::SAGE_ROOT_ENV
+                    saga_config::SAGA_ROOT_ENV
                 );
             }
 
@@ -351,7 +351,7 @@ pub fn run() {
             )?;
 
             let path = root_override.unwrap_or(default_root);
-            let app_state = AppState::new(RwLock::new(Sage::new(&path, false)));
+            let app_state = AppState::new(RwLock::new(Saga::new(&path, false)));
 
             app.manage(Initialized(Mutex::new(None)));
             app.manage(RpcServerState(Mutex::default()));
@@ -376,7 +376,7 @@ pub fn run() {
                 }
 
                 let apps_db = tauri::async_runtime::block_on(apps::AppsDb::initialize(&path))
-                    .expect("failed to initialize Sage apps database");
+                    .expect("failed to initialize Saga apps database");
 
                 app.manage(
                     AppsHostState::new(path.clone(), webview_root, apps_db)
@@ -411,15 +411,15 @@ pub fn run() {
         .expect("error while running tauri application");
 }
 
-/// Returns the root set by `SAGE_ROOT`, unless it's the default root.
+/// Returns the root set by `SAGA_ROOT`, unless it's the default root.
 ///
-/// `SAGE_ROOT` is ignored on mobile, where each app has a single sandboxed data directory.
+/// `SAGA_ROOT` is ignored on mobile, where each app has a single sandboxed data directory.
 fn resolve_root_override(default_root: &Path) -> anyhow::Result<Option<PathBuf>> {
     if cfg!(mobile) {
         return Ok(None);
     }
 
-    let Some(root) = sage_config::sage_root_override() else {
+    let Some(root) = saga_config::saga_root_override() else {
         return Ok(None);
     };
 
@@ -427,12 +427,12 @@ fn resolve_root_override(default_root: &Path) -> anyhow::Result<Option<PathBuf>>
     fs::create_dir_all(&root).map_err(|err| {
         anyhow::anyhow!(
             "failed to create {} directory {}: {err}",
-            sage_config::SAGE_ROOT_ENV,
+            saga_config::SAGA_ROOT_ENV,
             root.display()
         )
     })?;
 
-    // Pointing `SAGE_ROOT` at the default root shouldn't hide the main webview's existing
+    // Pointing `SAGA_ROOT` at the default root shouldn't hide the main webview's existing
     // storage, such as WalletConnect sessions and settings.
     if is_same_path(&root, default_root) {
         return Ok(None);
@@ -443,7 +443,7 @@ fn resolve_root_override(default_root: &Path) -> anyhow::Result<Option<PathBuf>>
 
 /// Creates the main window from `tauri.conf.json`, where it is declared with `"create": false`.
 ///
-/// When `SAGE_ROOT` is set, the main webview gets its own storage so that frontend state, such as
+/// When `SAGA_ROOT` is set, the main webview gets its own storage so that frontend state, such as
 /// `WalletConnect` sessions and settings, isn't shared with instances using a different root.
 fn create_main_window(
     app: &tauri::App,
@@ -595,7 +595,7 @@ mod tests {
     }
 
     /// Webviews can only call commands that a permission allows, and a command they aren't
-    /// allowed to call fails without an error Sage can show. So every registered command has to
+    /// allowed to call fails without an error Saga can show. So every registered command has to
     /// be allowed for the main webview, or for app webviews in `bridge.toml`, and the names the
     /// main webview is allowed to call have to still exist.
     #[test]
@@ -635,13 +635,13 @@ mod tests {
     }
 
     #[test]
-    fn tauri_identifier_matches_default_sage_root() {
+    fn tauri_identifier_matches_default_saga_root() {
         let config: serde_json::Value =
             serde_json::from_str(include_str!("../tauri.conf.json")).unwrap();
 
         assert_eq!(
             config["identifier"].as_str(),
-            Some(sage_config::SAGE_APP_IDENTIFIER),
+            Some(saga_config::SAGA_APP_IDENTIFIER),
             "the CLI and RPC client resolve the default root from this identifier"
         );
     }

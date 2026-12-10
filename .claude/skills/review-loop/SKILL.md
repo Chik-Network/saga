@@ -1,11 +1,11 @@
 ---
 name: review-loop
-description: Take a piece of Sage work (an issue, a feature, a bug fix, a follow-up to an open PR) all the way to a reviewed PR that passes the same checks as CI, running rounds of independent code review and fixing what they find, without the user having to ask for each review pass. Use this whenever the user asks to implement something "with reviews", to "drive this to completion", "review until clean", "keep reviewing and fixing", "take this through review", or hands over a task in the Sage repo and expects a finished, reviewed PR rather than a first draft, even if they don't say "review loop". Not for a one-off review of an existing diff with no fix loop; use code-review for that.
+description: Take a piece of Saga work (an issue, a feature, a bug fix, a follow-up to an open PR) all the way to a reviewed PR that passes the same checks as CI, running rounds of independent code review and fixing what they find, without the user having to ask for each review pass. Use this whenever the user asks to implement something "with reviews", to "drive this to completion", "review until clean", "keep reviewing and fixing", "take this through review", or hands over a task in the Saga repo and expects a finished, reviewed PR rather than a first draft, even if they don't say "review loop". Not for a one-off review of an existing diff with no fix loop; use code-review for that.
 ---
 
 # Review loop
 
-The user's usual workflow on Sage was: an agent implements something, then the user asks for a review pass, the agent fixes the findings, and this repeats until the work is clean. This skill runs that loop for them. Past rounds caught real bugs, missing tests and rough edges in features like pre-split offers, option cancellation, handle recipients and NFT metadata updaters (`git log --oneline origin/main | grep -i review`).
+The user's usual workflow on Saga was: an agent implements something, then the user asks for a review pass, the agent fixes the findings, and this repeats until the work is clean. This skill runs that loop for them. Past rounds caught real bugs, missing tests and rough edges in features like pre-split offers, option cancellation, handle recipients and NFT metadata updaters (`git log --oneline origin/main | grep -i review`).
 
 The loop is: **scope and write the brief → implement → review → verify and fix → repeat until a stop condition → final checks → commit, PR and report.**
 
@@ -55,20 +55,20 @@ The state file is the memory of the loop. Reviewers start with fresh context, an
 
 Work on a `rigidity/` branch (lowercase; never `Rigidity/`), unless you're continuing someone else's PR branch. For a bug fix, write the failing regression test first. The usual places:
 
-- **Endpoints**: request and response types in `crates/sage-api` (`requests/`, `records/`, `types/`), and the handler as a `Sage` method in `crates/sage/src/endpoints/<area>.rs`. List it in `crates/sage-api/endpoints.json`, which generates the RPC route, client, CLI and Tauri command (`impl_endpoints!`, `impl_endpoints_tauri!`), or in `endpoints-tauri.json` for a Tauri command left out of RPC, client and CLI. The few commands written by hand in `src-tauri/src/commands.rs` are in neither file. Endpoints share `Sage` under a read lock and run concurrently; one that takes `&mut self` must also be listed in `endpoints-exclusive.json` (it won't compile otherwise). An endpoint that selects coins and records a transaction or offer takes `wallet.lock_spends()` before selecting anything. Tests go in `crates/sage-rpc/src/tests/` (the RPC against the peer simulator) or inline in `crates/sage/src`.
-- **Registering Tauri commands** (fails only at runtime if missed): add every new command to `src-tauri/src/lib.rs`, in `sage_commands!` for `commands::*` (shared with mobile) or in `specta_builder()`'s desktop-only list for `apps::*` Sage Apps host commands, and allow it in `src-tauri/permissions/main-host.toml` (or `bridge.toml` for app webviews). The `permissions_allow_every_command` test catches a registered command that isn't allowed, but not one that was never registered.
-- **Database**: queries in `crates/sage-database/src/tables/`. Schema changes go in a new file under `migrations/`; never edit an existing migration, since wallets in the field have already run it. Migration and backfill tests go in `crates/sage-database/src/tests.rs`. `cargo sqlx prepare` needs a `.env` in the worktree root with `DATABASE_URL=sqlite://./test.sqlite` and a fresh `sqlx db reset -y` (see the README); a new worktree has no `.env`.
-- **Wallet and sync**: `crates/sage-wallet` (`wallet/` for spends, `sync_manager/` and `queues/` for syncing). Tests use the peer simulator in `crates/sage-wallet/src/test.rs`; follow the neighbouring tests rather than building a new harness.
+- **Endpoints**: request and response types in `crates/saga-api` (`requests/`, `records/`, `types/`), and the handler as a `Saga` method in `crates/saga/src/endpoints/<area>.rs`. List it in `crates/saga-api/endpoints.json`, which generates the RPC route, client, CLI and Tauri command (`impl_endpoints!`, `impl_endpoints_tauri!`), or in `endpoints-tauri.json` for a Tauri command left out of RPC, client and CLI. The few commands written by hand in `src-tauri/src/commands.rs` are in neither file. Endpoints share `Saga` under a read lock and run concurrently; one that takes `&mut self` must also be listed in `endpoints-exclusive.json` (it won't compile otherwise). An endpoint that selects coins and records a transaction or offer takes `wallet.lock_spends()` before selecting anything. Tests go in `crates/saga-rpc/src/tests/` (the RPC against the peer simulator) or inline in `crates/saga/src`.
+- **Registering Tauri commands** (fails only at runtime if missed): add every new command to `src-tauri/src/lib.rs`, in `saga_commands!` for `commands::*` (shared with mobile) or in `specta_builder()`'s desktop-only list for `apps::*` Saga Apps host commands, and allow it in `src-tauri/permissions/main-host.toml` (or `bridge.toml` for app webviews). The `permissions_allow_every_command` test catches a registered command that isn't allowed, but not one that was never registered.
+- **Database**: queries in `crates/saga-database/src/tables/`. Schema changes go in a new file under `migrations/`; never edit an existing migration, since wallets in the field have already run it. Migration and backfill tests go in `crates/saga-database/src/tests.rs`. `cargo sqlx prepare` needs a `.env` in the worktree root with `DATABASE_URL=sqlite://./test.sqlite` and a fresh `sqlx db reset -y` (see the README); a new worktree has no `.env`.
+- **Wallet and sync**: `crates/saga-wallet` (`wallet/` for spends, `sync_manager/` and `queues/` for syncing). Tests use the peer simulator in `crates/saga-wallet/src/test.rs`; follow the neighbouring tests rather than building a new harness.
 - **Frontend**: pages in `src/pages`, shared pieces in `src/components`, `src/hooks` and `src/lib`, WalletConnect in `src/walletconnect`. Unit tests sit next to the file as `*.test.ts(x)` and run with Vitest. Wrap new strings with Lingui as `.claude/rules/translations.md` says. Run `pnpm install --frozen-lockfile` before the first frontend command; a new worktree's `node_modules` may be empty or stale.
-- **Sage Apps**: the bridge, manifests and permissions in `crates/sage-apps` (tests inline), the SDKs in `packages/` (the SDK CLI's tests are in `packages/sage-app-sdk/test/`, run with `pnpm --filter sage-app-sdk test`) and the built-in apps in `builtin-apps/`. `pnpm generate:types` refreshes the gitignored SDK types for local type checks; `pnpm build` regenerates them itself.
+- **Saga Apps**: the bridge, manifests and permissions in `crates/saga-apps` (tests inline), the SDKs in `packages/` (the SDK CLI's tests are in `packages/saga-app-sdk/test/`, run with `pnpm --filter saga-app-sdk test`) and the built-in apps in `builtin-apps/`. `pnpm generate:types` refreshes the gitignored SDK types for local type checks; `pnpm build` regenerates them itself.
 
-Follow `.claude/rules/*.md` (imports, generated artifacts, translations, validation). Use what's already there before writing helpers: look for an existing query, endpoint, hook or component that does most of the job, and follow the neighbouring code. A feature that exists on several surfaces (the Tauri UI, RPC and `sage-cli`, WalletConnect, the Sage Apps bridge) usually needs the change on each.
+Follow `.claude/rules/*.md` (imports, generated artifacts, translations, validation). Use what's already there before writing helpers: look for an existing query, endpoint, hook or component that does most of the job, and follow the neighbouring code. A feature that exists on several surfaces (the Tauri UI, RPC and `saga-cli`, WalletConnect, the Saga Apps bridge) usually needs the change on each.
 
 Before each review round, including the first, regenerate what the change affects, check `git status --short`, and commit the output with the change that caused it, so reviewers see the real diff:
 
-- a `sage-api` type, an `endpoints*.json` entry or a Tauri command: `pnpm generate:bindings` (`src/bindings.ts`)
+- a `saga-api` type, an `endpoints*.json` entry or a Tauri command: `pnpm generate:bindings` (`src/bindings.ts`)
 - a `query!` or a migration: `cargo sqlx prepare --workspace` (`.sqlx/`)
-- a Sage Apps bridge method or capability: `pnpm generate:app-docs` (`docs/generated/`)
+- a Saga Apps bridge method or capability: `pnpm generate:app-docs` (`docs/generated/`)
 
 Read each regenerated file: a change you didn't expect usually means a mistake.
 
@@ -84,7 +84,7 @@ Each round, launch three reviewers **in parallel** with the Agent tool (`general
 
 For a small diff (roughly under 100 changed lines), one reviewer covering all three focuses is enough; three reviewers on a ten-line change mostly produce nits.
 
-Build each prompt from [references/reviewer-brief.md](references/reviewer-brief.md), which holds the template, the Sage checklist for each focus, the severities, and which choices are for the user. Give reviewers the Brief section, the base ref, and the focus, and nothing else: not your summary of the change, your reasoning about why it's correct, or the review log. They read the diff (`git diff <base>...HEAD`) and form their own view, and that independence is what makes a round worth running. From round 2 they still review the whole diff against the base, since fixes break things elsewhere; name the areas that changed since the last round so they look closely there.
+Build each prompt from [references/reviewer-brief.md](references/reviewer-brief.md), which holds the template, the Saga checklist for each focus, the severities, and which choices are for the user. Give reviewers the Brief section, the base ref, and the focus, and nothing else: not your summary of the change, your reasoning about why it's correct, or the review log. They read the diff (`git diff <base>...HEAD`) and form their own view, and that independence is what makes a round worth running. From round 2 they still review the whole diff against the base, since fixes break things elsewhere; name the areas that changed since the last round so they look closely there.
 
 The built-in `code-review` skill is an alternative for the correctness focus on a large diff (`/code-review high`), but it doesn't see the Brief, so check its findings against the goal and the Settled points yourself.
 
@@ -92,7 +92,7 @@ The built-in `code-review` skill is an alternative for the correctness focus on 
 
 Reviewers are sometimes confidently wrong. Before acting on a finding, check it:
 
-- For a claimed bug, reproduce it: write a failing test that shows it, in the places section 2 names for that area (`sage-rpc` tests for endpoints, the `sage-wallet` simulator, `sage-database`, `sage-apps`, or Vitest for the frontend). A finding you can't reproduce is rejected unless you can see from the code that it's right. Don't launch the Sage GUI to check a claim.
+- For a claimed bug, reproduce it: write a failing test that shows it, in the places section 2 names for that area (`saga-rpc` tests for endpoints, the `saga-wallet` simulator, `saga-database`, `saga-apps`, or Vitest for the frontend). A finding you can't reproduce is rejected unless you can see from the code that it's right. Don't launch the Saga GUI to check a claim.
 - For a claimed missing test, check whether an existing case already covers it.
 - For a simplification, check that the suggested helper does what the reviewer thinks.
 - For a finding marked "for the user", it's confirmed if the choice really is open: neither the source nor Settled answers it. Handle it as in section 5.
@@ -131,7 +131,7 @@ pnpm install --frozen-lockfile
 pnpm prettier:check
 ```
 
-If anything the Rust build reads changed: `Cargo.toml`, `Cargo.lock`, `migrations/`, `.sqlx/`, or any file under `crates/`, `src-tauri/` (other than `gen/`) or `tauri-plugin-sage/`, since JSON and TOML there are compiled in with `include_str!`. `SQLX_OFFLINE=true` stops a local `.env` database from standing in for `.sqlx/` in crates that recompile, but it doesn't rebuild crates already compiled online, so `cargo sqlx prepare --workspace --check` below is what proves `.sqlx/` is current:
+If anything the Rust build reads changed: `Cargo.toml`, `Cargo.lock`, `migrations/`, `.sqlx/`, or any file under `crates/`, `src-tauri/` (other than `gen/`) or `tauri-plugin-saga/`, since JSON and TOML there are compiled in with `include_str!`. `SQLX_OFFLINE=true` stops a local `.env` database from standing in for `.sqlx/` in crates that recompile, but it doesn't rebuild crates already compiled online, so `cargo sqlx prepare --workspace --check` below is what proves `.sqlx/` is current:
 
 ```bash
 SQLX_OFFLINE=true cargo clippy --workspace --all-features --all-targets -- -D warnings
@@ -149,10 +149,10 @@ pnpm test:unit
 ```
 
 - If you changed a `query!` or a migration, check that `cargo sqlx prepare --workspace --check` passes, so the committed `.sqlx/` matches.
-- If you changed a type in `sage-api` or a Tauri command, check that `pnpm generate:bindings` leaves `src/bindings.ts` unchanged after your commit.
-- If you changed the Sage Apps bridge, check that `pnpm generate:app-docs` leaves `docs/generated/` unchanged.
-- If you changed `packages/sage-app-sdk`, run `pnpm --filter sage-app-sdk test`; CI doesn't.
-- CI's desktop builds also run `pnpm build` (SDKs, builtin apps and the frontend; mobile runs `build:frontend`). Run it if you changed `crates/sage-apps`, `packages/`, `builtin-apps/` or the build scripts, and say in the report if you didn't.
+- If you changed a type in `saga-api` or a Tauri command, check that `pnpm generate:bindings` leaves `src/bindings.ts` unchanged after your commit.
+- If you changed the Saga Apps bridge, check that `pnpm generate:app-docs` leaves `docs/generated/` unchanged.
+- If you changed `packages/saga-app-sdk`, run `pnpm --filter saga-app-sdk test`; CI doesn't.
+- CI's desktop builds also run `pnpm build` (SDKs, builtin apps and the frontend; mobile runs `build:frontend`). Run it if you changed `crates/saga-apps`, `packages/`, `builtin-apps/` or the build scripts, and say in the report if you didn't.
 - Local clippy only compiles for the host platform. If you changed `cfg(mobile)`, `cfg(not(mobile))` or other platform-gated code, say in the report that it wasn't checked locally.
 - If these checks led to changes beyond formatting, say so in the report, since no reviewer saw them.
 - Report any check that failed for reasons unrelated to the change rather than calling the run clean.

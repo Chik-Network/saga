@@ -1,6 +1,6 @@
-import { commands, type SageAppRuntimeRecordView } from '@/bindings';
+import { commands, type SagaAppRuntimeRecordView } from '@/bindings';
 
-type GetRuntimes = () => SageAppRuntimeRecordView[];
+type GetRuntimes = () => SagaAppRuntimeRecordView[];
 
 interface DevMessage {
   type?: string;

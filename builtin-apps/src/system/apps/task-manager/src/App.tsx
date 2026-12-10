@@ -7,7 +7,7 @@ import {
   onRuntimesChanged,
   type RuntimeRecord,
 } from './taskManagerApi';
-import type { SageAppRuntimeRecordView } from 'sage-system-app-sdk';
+import type { SagaAppRuntimeRecordView } from 'saga-system-app-sdk';
 
 function formatDuration(ms: number) {
   const s = Math.floor(Math.max(0, ms) / 1000);
@@ -28,19 +28,19 @@ function formatTime(value: number) {
   }).format(new Date(value));
 }
 
-function runtimeAppId(runtime: SageAppRuntimeRecordView) {
+function runtimeAppId(runtime: SagaAppRuntimeRecordView) {
   return runtime.app.common.identity.id;
 }
 
-function runtimeAppName(runtime: SageAppRuntimeRecordView) {
+function runtimeAppName(runtime: SagaAppRuntimeRecordView) {
   return runtime.app.common.activeSnapshot.manifest.name;
 }
 
-function runtimeKind(runtime: SageAppRuntimeRecordView) {
+function runtimeKind(runtime: SagaAppRuntimeRecordView) {
   return runtime.app.kind === 'user' ? 'User' : 'System';
 }
 
-function runtimeVisible(runtime: SageAppRuntimeRecordView) {
+function runtimeVisible(runtime: SagaAppRuntimeRecordView) {
   return runtime.visibility === 'Visible';
 }
 

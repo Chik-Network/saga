@@ -108,7 +108,7 @@ describe('address book WalletConnect methods', () => {
   });
 
   it('bounds what one approval can share', () => {
-    expect(parseCommand('chia_getContacts', { limit: 100 })).toEqual({
+    expect(parseCommand('chik_getContacts', { limit: 100 })).toEqual({
       limit: 100,
     });
 
@@ -118,7 +118,7 @@ describe('address book WalletConnect methods', () => {
       { limit: 1.5 },
       { offset: -1 },
     ]) {
-      expect(() => parseCommand('chia_getContacts', params)).toThrow();
+      expect(() => parseCommand('chik_getContacts', params)).toThrow();
     }
   });
 
@@ -126,10 +126,10 @@ describe('address book WalletConnect methods', () => {
     const cats = '🐱'.repeat(64);
 
     expect(
-      parseCommand('chia_addContact', { name: cats, recipient: '@alice' }).name,
+      parseCommand('chik_addContact', { name: cats, recipient: '@alice' }).name,
     ).toBe(cats);
     expect(() =>
-      parseCommand('chia_addContact', {
+      parseCommand('chik_addContact', {
         name: `${cats}x`,
         recipient: '@alice',
       }),

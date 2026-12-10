@@ -34,7 +34,7 @@ vi.mock('@/bindings', () => ({
       Promise.resolve({
         token: {
           asset_id: null,
-          name: 'Chia',
+          name: 'Chik',
           ticker: 'XCH',
           precision: 12,
           balance: '10000000000000',
@@ -477,7 +477,7 @@ describe('AssetSelector pickers', () => {
 
       const options = () => screen.getAllByRole('option');
       expect(options()).toHaveLength(50);
-      expect(options()[0].textContent).toMatch(/^Chia/);
+      expect(options()[0].textContent).toMatch(/^Chik/);
       expect(options()[1].textContent).toMatch(/Token 081/);
 
       fireEvent.click(screen.getByRole('button', { name: 'Show more' }));
@@ -529,7 +529,7 @@ describe('AssetSelector row edits', () => {
     const setAssets = renderOffering(tokens('cat1', '5'));
 
     fireEvent.click(screen.getByRole('button', { name: 'Change token' }));
-    fireEvent.click(await screen.findByRole('option', { name: /^Chia/ }));
+    fireEvent.click(await screen.findByRole('option', { name: /^Chik/ }));
     expect(setAssets).toHaveBeenCalledWith(tokens(null, ''));
   });
 

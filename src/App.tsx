@@ -96,7 +96,7 @@ function ThemeAwareToastContainer() {
 }
 
 const currentPlatform = platform();
-const supportsSageApps =
+const supportsSagaApps =
   currentPlatform !== 'android' && currentPlatform !== 'ios';
 
 const router = createHashRouter(
@@ -149,7 +149,7 @@ const router = createHashRouter(
         <Route
           index
           element={
-            supportsSageApps ? <Apps /> : <Navigate to='/wallet' replace />
+            supportsSagaApps ? <Apps /> : <Navigate to='/wallet' replace />
           }
         />
       </Route>

@@ -12,7 +12,7 @@ export interface AddressLabelsProps {
 }
 
 /**
- * The labels Sage shows next to an address it displays: the names it's saved
+ * The labels Saga shows next to an address it displays: the names it's saved
  * as in the address book, then the handles known to resolve to it. Every
  * surface which shows an address renders this beside it.
  *

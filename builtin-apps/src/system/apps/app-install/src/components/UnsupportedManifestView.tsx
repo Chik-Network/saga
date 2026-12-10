@@ -1,4 +1,4 @@
-import { AppModalShell } from 'sage-app-ui';
+import { AppModalShell } from 'saga-app-ui';
 import { closeSelf } from '../api';
 import type { InstallSource } from '../types';
 
@@ -15,7 +15,7 @@ export function UnsupportedManifestView({
 
   return (
     <AppModalShell
-      appName={partial?.manifest_header.name ?? 'Sage app'}
+      appName={partial?.manifest_header.name ?? 'Saga app'}
       title='App cannot be installed'
       footer={
         <div className='flex justify-end'>
@@ -32,9 +32,9 @@ export function UnsupportedManifestView({
         {partial ? (
           <>
             <div className='text-muted-foreground'>
-              Requires Sage {partial.manifest_header.sageVersion.min}
-              {partial.manifest_header.sageVersion.testedMax
-                ? ` · tested up to ${partial.manifest_header.sageVersion.testedMax}`
+              Requires Saga {partial.manifest_header.sagaVersion.min}
+              {partial.manifest_header.sagaVersion.testedMax
+                ? ` · tested up to ${partial.manifest_header.sagaVersion.testedMax}`
                 : null}
             </div>
 
@@ -44,7 +44,7 @@ export function UnsupportedManifestView({
           </>
         ) : (
           <div className='text-destructive'>
-            This app manifest cannot be installed by this Sage version.
+            This app manifest cannot be installed by this Saga version.
           </div>
         )}
 

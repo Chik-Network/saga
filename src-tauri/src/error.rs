@@ -1,6 +1,6 @@
 use std::fmt;
 
-use sage_api::{ErrorKind, HandleErrorCode, RecipientError};
+use saga_api::{ErrorKind, HandleErrorCode, RecipientError};
 use serde::{Deserialize, Serialize};
 use specta::Type;
 
@@ -29,8 +29,8 @@ impl Error {
     }
 }
 
-impl From<sage::Error> for Error {
-    fn from(error: sage::Error) -> Self {
+impl From<saga::Error> for Error {
+    fn from(error: saga::Error) -> Self {
         Self {
             kind: error.kind(),
             reason: error.to_string(),

@@ -17,7 +17,7 @@ const cachePath = join(
   repoRoot,
   'node_modules',
   '.cache',
-  'sage',
+  'saga',
   'dev-prepare.json',
 );
 const ignoredInputNames = new Set([
@@ -170,21 +170,21 @@ const appSdkHash = await runCachedTask({
   label: 'app SDK',
   inputs: [
     'Cargo.lock',
-    'crates/sage-apps/Cargo.toml',
-    'crates/sage-apps/src',
-    'packages/sage-app-sdk/cli',
-    'packages/sage-app-sdk/package.json',
-    'packages/sage-app-sdk/scripts',
-    'packages/sage-app-sdk/src',
-    'packages/sage-app-sdk/tsconfig.json',
-    'packages/sage-app-sdk/tsup.config.ts',
+    'crates/saga-apps/Cargo.toml',
+    'crates/saga-apps/src',
+    'packages/saga-app-sdk/cli',
+    'packages/saga-app-sdk/package.json',
+    'packages/saga-app-sdk/scripts',
+    'packages/saga-app-sdk/src',
+    'packages/saga-app-sdk/tsconfig.json',
+    'packages/saga-app-sdk/tsup.config.ts',
     'pnpm-lock.yaml',
   ],
   outputs: [
-    'packages/sage-app-sdk/dist/index.js',
-    'packages/sage-app-sdk/src/generated-types.ts',
+    'packages/saga-app-sdk/dist/index.js',
+    'packages/saga-app-sdk/src/generated-types.ts',
   ],
-  run: () => runPnpm(['--filter', 'sage-app-sdk', 'build']),
+  run: () => runPnpm(['--filter', 'saga-app-sdk', 'build']),
 });
 await saveCache();
 
@@ -209,22 +209,22 @@ const [, systemSdkHash] = await Promise.all([
     label: 'system app SDK',
     inputs: [
       'Cargo.lock',
-      'crates/sage-apps/Cargo.toml',
-      'crates/sage-apps/src',
-      'packages/sage-system-app-sdk/package.json',
-      'packages/sage-system-app-sdk/scripts',
-      'packages/sage-system-app-sdk/src',
-      'packages/sage-system-app-sdk/tsconfig.build.json',
-      'packages/sage-system-app-sdk/tsconfig.json',
-      'packages/sage-system-app-sdk/tsup.config.ts',
+      'crates/saga-apps/Cargo.toml',
+      'crates/saga-apps/src',
+      'packages/saga-system-app-sdk/package.json',
+      'packages/saga-system-app-sdk/scripts',
+      'packages/saga-system-app-sdk/src',
+      'packages/saga-system-app-sdk/tsconfig.build.json',
+      'packages/saga-system-app-sdk/tsconfig.json',
+      'packages/saga-system-app-sdk/tsup.config.ts',
       'pnpm-lock.yaml',
     ],
     outputs: [
-      'packages/sage-system-app-sdk/dist/index.js',
-      'packages/sage-system-app-sdk/src/generated-types.ts',
+      'packages/saga-system-app-sdk/dist/index.js',
+      'packages/saga-system-app-sdk/src/generated-types.ts',
     ],
     dependencies: [appSdkHash],
-    run: () => runPnpm(['--filter', 'sage-system-app-sdk', 'build']),
+    run: () => runPnpm(['--filter', 'saga-system-app-sdk', 'build']),
   }),
 ]);
 await saveCache();
@@ -233,15 +233,15 @@ const appUiHash = await runCachedTask({
   name: 'app-ui',
   label: 'app UI',
   inputs: [
-    'packages/sage-app-ui/package.json',
-    'packages/sage-app-ui/src',
-    'packages/sage-app-ui/tsconfig.json',
-    'packages/sage-app-ui/tsup.config.ts',
+    'packages/saga-app-ui/package.json',
+    'packages/saga-app-ui/src',
+    'packages/saga-app-ui/tsconfig.json',
+    'packages/saga-app-ui/tsup.config.ts',
     'pnpm-lock.yaml',
   ],
-  outputs: ['packages/sage-app-ui/dist/index.js'],
+  outputs: ['packages/saga-app-ui/dist/index.js'],
   dependencies: [systemSdkHash],
-  run: () => runPnpm(['--filter', 'sage-app-ui', 'build']),
+  run: () => runPnpm(['--filter', 'saga-app-ui', 'build']),
 });
 await saveCache();
 
@@ -268,7 +268,7 @@ for (const appName of systemAppNames) {
   );
   const outputs = [
     `builtin-apps/build/dist/system/${appName}/index.html`,
-    `builtin-apps/build/dist/system/${appName}/sage-manifest.json`,
+    `builtin-apps/build/dist/system/${appName}/saga-manifest.json`,
   ];
 
   systemAppHashes.set(taskName, nextFingerprint);

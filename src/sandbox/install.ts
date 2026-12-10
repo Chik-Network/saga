@@ -1,5 +1,5 @@
 /**
- * Runs Sage's UI in a normal browser against the sandbox backend from `pnpm sandbox`.
+ * Runs Saga's UI in a normal browser against the sandbox backend from `pnpm sandbox`.
  *
  * Vite only injects this script in sandbox mode, ahead of `main.tsx`, so it never ships in a build.
  * It replaces Tauri's IPC with HTTP calls to the sandbox bridge and gives the plugins the UI uses
@@ -8,12 +8,12 @@
 
 import { mockIPC, mockWindows } from '@tauri-apps/api/mocks';
 
-declare const __SAGE_SANDBOX_VERSION__: string;
+declare const __SAGA_SANDBOX_VERSION__: string;
 
 declare global {
   interface Window {
     /** Inspection hooks for agents driving the sandbox through a browser. */
-    __SAGE_SANDBOX__?: SandboxGlobals;
+    __SAGA_SANDBOX__?: SandboxGlobals;
   }
 }
 
@@ -50,7 +50,7 @@ const sandbox: SandboxGlobals = {
   unsupported: [],
 };
 
-window.__SAGE_SANDBOX__ = sandbox;
+window.__SAGA_SANDBOX__ = sandbox;
 
 const platform = osPlatform();
 
@@ -117,9 +117,9 @@ async function pluginCommand(
 ): Promise<unknown> {
   switch (cmd) {
     case 'plugin:app|version':
-      return __SAGE_SANDBOX_VERSION__;
+      return __SAGA_SANDBOX_VERSION__;
     case 'plugin:app|name':
-      return 'Sage';
+      return 'Saga';
     case 'plugin:clipboard-manager|write_text': {
       const text = String(args.text ?? '');
       sandbox.clipboard = text;
@@ -210,4 +210,4 @@ events.onmessage = (message) => {
   emitEvent('sync-event', JSON.parse(message.data));
 };
 
-document.title = `Sage sandbox (${sandbox.wallet})`;
+document.title = `Saga sandbox (${sandbox.wallet})`;

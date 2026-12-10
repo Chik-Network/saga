@@ -38,21 +38,21 @@ export function StartupError({ error }: StartupErrorProps) {
             <CardTitle className='flex items-center gap-2'>
               <AlertTriangleIcon className='h-5 w-5 text-destructive' />
               {alreadyRunning ? (
-                <Trans>Sage is already running</Trans>
+                <Trans>Saga is already running</Trans>
               ) : (
-                <Trans>Sage could not start</Trans>
+                <Trans>Saga could not start</Trans>
               )}
             </CardTitle>
             <CardDescription>
               {alreadyRunning ? (
                 <Trans>
-                  Another instance of Sage is already using this wallet data.
+                  Another instance of Saga is already using this wallet data.
                   Close this one and use the other instance instead.
                 </Trans>
               ) : (
                 <Trans>
                   An error occurred while loading your wallet data. Resolve the
-                  problem below, then reopen Sage.
+                  problem below, then reopen Saga.
                 </Trans>
               )}
             </CardDescription>
@@ -71,7 +71,7 @@ export function StartupError({ error }: StartupErrorProps) {
                   commands.quit().catch((e) => addError(toCustomError(e)))
                 }
               >
-                <Trans>Quit Sage</Trans>
+                <Trans>Quit Saga</Trans>
               </Button>
             </CardFooter>
           )}

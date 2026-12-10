@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { getCurrentWindow } from '@tauri-apps/api/window';
 import { toast } from 'react-toastify';
 
-import { commands, type UserSageAppView } from '@/bindings';
+import { commands, type UserSagaAppView } from '@/bindings';
 import { useApps } from '@/contexts/AppsContext.tsx';
 
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
@@ -88,7 +88,7 @@ export function Apps() {
       )
     : false;
 
-  const activeApp: UserSageAppView | null =
+  const activeApp: UserSagaAppView | null =
     activeRuntimeAppId && activeRuntimeExists
       ? (getApp(activeRuntimeAppId) ?? null)
       : null;
@@ -204,9 +204,9 @@ export function Apps() {
       activePendingUpdate.kind !== 'none' ? (
         <Alert className='shrink-0 rounded-none border-x-0 border-t-0'>
           <AlertTitle>
-            {activePendingUpdate.kind === 'requiresNewerSage'
-              ? 'Update requires newer Sage'
-              : activePendingUpdate.kind === 'untestedNewerSage'
+            {activePendingUpdate.kind === 'requiresNewerSaga'
+              ? 'Update requires newer Saga'
+              : activePendingUpdate.kind === 'untestedNewerSaga'
                 ? 'Update compatibility warning'
                 : activePendingUpdate.kind === 'requiresReview'
                   ? 'Update needs review'
@@ -215,10 +215,10 @@ export function Apps() {
 
           <AlertDescription className='flex items-center justify-between gap-4'>
             <span>
-              {activePendingUpdate.kind === 'requiresNewerSage'
-                ? `This update requires Sage ${activePendingUpdate.minimumVersion} or newer. You are running Sage ${activePendingUpdate.currentVersion}.`
-                : activePendingUpdate.kind === 'untestedNewerSage'
-                  ? `This update has only been tested through Sage ${activePendingUpdate.testedMaxVersion}. You are running Sage ${activePendingUpdate.currentVersion}.`
+              {activePendingUpdate.kind === 'requiresNewerSaga'
+                ? `This update requires Saga ${activePendingUpdate.minimumVersion} or newer. You are running Saga ${activePendingUpdate.currentVersion}.`
+                : activePendingUpdate.kind === 'untestedNewerSaga'
+                  ? `This update has only been tested through Saga ${activePendingUpdate.testedMaxVersion}. You are running Saga ${activePendingUpdate.currentVersion}.`
                   : activePendingUpdate.kind === 'requiresReview'
                     ? `An update is available for ${activeApp.common.activeSnapshot.manifest.name} and needs review before it can be applied.`
                     : `An update is ready to apply for ${activeApp.common.activeSnapshot.manifest.name}.`}
@@ -234,9 +234,9 @@ export function Apps() {
                 void handleApplyActiveUpdate(activePendingUpdate.manifestHash);
               }}
             >
-              {activePendingUpdate.kind === 'requiresNewerSage'
+              {activePendingUpdate.kind === 'requiresNewerSaga'
                 ? 'View requirements'
-                : activePendingUpdate.kind === 'untestedNewerSage'
+                : activePendingUpdate.kind === 'untestedNewerSaga'
                   ? 'Review update'
                   : activePendingUpdate.kind === 'requiresReview'
                     ? 'Review update'

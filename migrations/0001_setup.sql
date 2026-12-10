@@ -45,7 +45,7 @@ BEGIN
 END;
 
 /*
- * A single table that represents all kinds of supported assets on the Chia blockchain:
+ * A single table that represents all kinds of supported assets on the Chik blockchain:
  * Token = 0
  * NFT = 1
  * DID = 2
@@ -68,7 +68,7 @@ CREATE TABLE assets (
 );
 
 INSERT INTO assets (id, kind, hash, name, ticker, precision, description, icon_url, is_visible, hidden_puzzle_hash) 
-VALUES (0, 0, x'0000000000000000000000000000000000000000000000000000000000000000', 'Chia', 'XCH', 12, 'The primary asset on the Chia blockchain.', 'https://icons.dexie.space/xch.webp', TRUE, NULL);
+VALUES (0, 0, x'0000000000000000000000000000000000000000000000000000000000000000', 'Chik', 'XCH', 12, 'The primary asset on the Chik blockchain.', 'https://icons.dexie.space/xch.webp', TRUE, NULL);
 
 CREATE TRIGGER trigger_prevent_delete_xch_asset
     BEFORE DELETE ON assets

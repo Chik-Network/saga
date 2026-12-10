@@ -34,7 +34,7 @@ export function ViewOfferDialog({
           </DialogTitle>
           <DialogDescription>
             <Trans>
-              (Dexie, OfferCo.de, chia-offer.com URLs are supported)
+              (Dexie, OfferCo.de URLs are supported)
             </Trans>
           </DialogDescription>
         </DialogHeader>

@@ -18,15 +18,15 @@ import {
 } from 'react';
 import { useLocalStorage } from 'usehooks-ts';
 
-export const UPDATE_CHECKS_STORAGE_KEY = 'sage-update-checks';
+export const UPDATE_CHECKS_STORAGE_KEY = 'saga-update-checks';
 /**
  * The last version the user has seen, by dismissing its toast, opening the release or turning checks
  * off, so each release only pops up once.
  */
-export const UPDATE_NOTIFIED_STORAGE_KEY = 'sage-update-notified-version';
+export const UPDATE_NOTIFIED_STORAGE_KEY = 'saga-update-notified-version';
 
 const CHECK_INTERVAL_MS = 6 * 60 * 60 * 1000;
-/** How soon to try again after a check fails, such as when Sage starts before the network is up. */
+/** How soon to try again after a check fails, such as when Saga starts before the network is up. */
 const RETRY_INTERVAL_MS = 15 * 60 * 1000;
 
 export type UpdateStatus =
@@ -35,7 +35,7 @@ export type UpdateStatus =
 export interface UpdateContextType {
   /** Whether this platform gets update notices. App stores update the mobile apps. */
   supported: boolean;
-  /** Whether Sage checks for updates on its own. */
+  /** Whether Saga checks for updates on its own. */
   enabled: boolean;
   setEnabled: (enabled: boolean) => void;
   currentVersion: string | null;

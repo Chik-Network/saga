@@ -1,6 +1,6 @@
 # Running a dev session
 
-Both dev skills (`dev-fresh-wallets` and `dev-my-wallets`) follow the steps below. The only difference is the `SAGE_ROOT` the launch gets, plus the preflight checks each skill adds. In the commands, `$S` is the session directory, `<scratchpad>/dev-session/<YYYYMMDD-HHMMSS>/`, and `$REPO` is the worktree root. Shell state doesn't carry between Bash calls, so write the full paths into every command instead of relying on variables.
+Both dev skills (`dev-fresh-wallets` and `dev-my-wallets`) follow the steps below. The only difference is the `SAGA_ROOT` the launch gets, plus the preflight checks each skill adds. In the commands, `$S` is the session directory, `<scratchpad>/dev-session/<YYYYMMDD-HHMMSS>/`, and `$REPO` is the worktree root. Shell state doesn't carry between Bash calls, so write the full paths into every command instead of relying on variables.
 
 The user wants to try the app by hand. Your job while it runs is to stay out of the way, watch the logs, and help when something goes wrong.
 
@@ -19,7 +19,7 @@ The work stays paused until the user says to continue or closes the app (section
 Run these in one go:
 
 - **What's being built.** Get the branch, `git rev-parse --short HEAD`, and `git status --short`. Uncommitted changes are part of the build, so tell the user up front if there are any.
-- **Ports.** Vite needs 1420 and the system-apps watcher needs 1421, and both use strict ports: `lsof -nP -iTCP:1420 -iTCP:1421 -sTCP:LISTEN`. If either is taken, find out what holds it (`lsof -a -p <pid> -d cwd`). It's usually a dev session running from another Sage worktree. Tell the user and ask before stopping it. Never kill a process you didn't start without asking.
+- **Ports.** Vite needs 1420 and the system-apps watcher needs 1421, and both use strict ports: `lsof -nP -iTCP:1420 -iTCP:1421 -sTCP:LISTEN`. If either is taken, find out what holds it (`lsof -a -p <pid> -d cwd`). It's usually a dev session running from another Saga worktree. Tell the user and ask before stopping it. Never kill a process you didn't start without asking.
 - **Dependencies.** If `node_modules` is missing, or `pnpm-lock.yaml` is newer than `node_modules/.modules.yaml`, run `pnpm install --frozen-lockfile` first. If that fails with `ERR_PNPM_LOCKFILE_CONFIG_MISMATCH`, the global pnpm is older than the one `packageManager` in `package.json` pins, and it ignores the overrides in `pnpm-workspace.yaml`. Install with the pinned version instead (`CI=true npx -y pnpm@<version> install --frozen-lockfile`), and never let an install rewrite `pnpm-lock.yaml`.
 
 ## 3. Launch
@@ -44,12 +44,12 @@ Then start two watchers:
    ```bash
    tail -n +1 -F "$S/dev.log" \
      | perl -pe 'BEGIN { $| = 1 } s/\e\[[0-9;?]*[A-Za-z]//g' \
-     | grep -E --line-buffered ' (ERROR|WARN) |panicked|^error(\[E[0-9]+\])?:|Running `|Rebuilding|Sage wallet initialized|Internal server error|Pre-transform error|already in use|ELIFECYCLE|Error:'
+     | grep -E --line-buffered ' (ERROR|WARN) |panicked|^error(\[E[0-9]+\])?:|Running `|Rebuilding|Saga wallet initialized|Internal server error|Pre-transform error|already in use|ELIFECYCLE|Error:'
    ```
 
    When it expires, re-arm it with `tail -n 0 -F` so lines you've already seen aren't sent again. If a line keeps repeating and floods the monitor, re-arm with a `grep -v` for it. Still count it in the final report. The usual causes are peer connection warnings and `Hash mismatch` warnings, which appear when an NFT's metadata or license link points at a page that has changed since minting.
 
-Tell the user that the build is starting, what's being built (branch, HEAD, whether the tree is dirty), the root it's using, and that you'll report when they close the app. Then end your turn. A worktree's first build compiles everything and can take ten minutes or more; later builds only recompile what changed. `dev:prepare` runs helper binaries first, which log `Running` lines for `target/debug/export_bridge_types`. Those don't mean the window is up. It's up when the `Running` line is for `target/debug/sage-tauri`, so tell the user then.
+Tell the user that the build is starting, what's being built (branch, HEAD, whether the tree is dirty), the root it's using, and that you'll report when they close the app. Then end your turn. A worktree's first build compiles everything and can take ten minutes or more; later builds only recompile what changed. `dev:prepare` runs helper binaries first, which log `Running` lines for `target/debug/export_bridge_types`. Those don't mean the window is up. It's up when the `Running` line is for `target/debug/saga-tauri`, so tell the user then.
 
 ## 4. While it runs
 
@@ -68,8 +68,8 @@ When the user asks for changes while the app is running, make them in this workt
 - Frontend changes (`src/`) hot-reload in place.
 - Rust changes in `src-tauri` or the workspace crates rebuild the app and restart it. A restart closes and reopens the window and locks the wallet again, so tell the user before you save a Rust change. Batch the edits so the app restarts once, not once per file.
 - Built-in system apps and the app SDK packages are rebuilt by the `dev:system-apps` watcher.
-- `dev:prepare` runs only at launch, so it won't pick up changes to `builtin-apps/src/runtime`, `builtin-apps/src/sandbox-test` or the app SDK's generated types (from `crates/sage-apps`). If you change those, run `pnpm dev:prepare` yourself; don't restart the dev command.
-- If a command signature changes, run `pnpm generate:bindings`. It doesn't launch Sage.
+- `dev:prepare` runs only at launch, so it won't pick up changes to `builtin-apps/src/runtime`, `builtin-apps/src/sandbox-test` or the app SDK's generated types (from `crates/saga-apps`). If you change those, run `pnpm dev:prepare` yourself; don't restart the dev command.
+- If a command signature changes, run `pnpm generate:bindings`. It doesn't launch Saga.
 
 After each batch, watch the monitor for the result (an HMR update, `Rebuilding` followed by `Running`, or a compile error). Tell the user when the change is live. If it broke the build, fix it, because you caused it. Running the validation checks is fine. Run Rust checks after the rebuild finishes, since they contend for the same build lock.
 

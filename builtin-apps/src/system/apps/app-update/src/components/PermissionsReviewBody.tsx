@@ -5,13 +5,13 @@ import {
   AppPermissionEditor,
   inputToGrantedPermissionsView,
   WalletScopeEditor,
-} from 'sage-app-ui';
+} from 'saga-app-ui';
 import {
-  formatSageError,
-  getSageSystemClient,
-  type SageAppWalletScope,
-  type SageGrantedPermissionsInput,
-} from 'sage-system-app-sdk';
+  formatSagaError,
+  getSagaSystemClient,
+  type SagaAppWalletScope,
+  type SagaGrantedPermissionsInput,
+} from 'saga-system-app-sdk';
 import type { LoadState } from '../types';
 
 type PermissionsReadyState = Extract<
@@ -30,14 +30,14 @@ export function PermissionsReviewBody({
   const [error, setError] = useState<string | null>(null);
 
   const [grantedPermissions, setGrantedPermissions] =
-    useState<SageGrantedPermissionsInput>(state.app.common.grantedPermissions);
+    useState<SagaGrantedPermissionsInput>(state.app.common.grantedPermissions);
 
-  const [walletScope, setWalletScope] = useState<SageAppWalletScope>(
+  const [walletScope, setWalletScope] = useState<SagaAppWalletScope>(
     state.app.common.walletScope,
   );
 
   async function close() {
-    const client = await getSageSystemClient();
+    const client = await getSagaSystemClient();
     await client.runtimeManager.closeSelf();
   }
 
@@ -46,7 +46,7 @@ export function PermissionsReviewBody({
     setError(null);
 
     try {
-      const client = await getSageSystemClient();
+      const client = await getSagaSystemClient();
 
       await client.appPermissions.applyPermissions({
         appId: state.app.common.identity.id,
@@ -56,7 +56,7 @@ export function PermissionsReviewBody({
 
       await close();
     } catch (err) {
-      setError(formatSageError(err));
+      setError(formatSagaError(err));
     } finally {
       setSubmitting(false);
     }

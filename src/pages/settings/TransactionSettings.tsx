@@ -18,11 +18,11 @@ import { useEffect, useState } from 'react';
 import { commands, WalletDefaults } from '../../bindings';
 import { SettingItem, SettingsSection, TimeInput } from './SettingsSection';
 
-// Matches `DEFAULT_TRANSACTION_EXPIRATION` in `sage-config`, and is used when the
+// Matches `DEFAULT_TRANSACTION_EXPIRATION` in `saga-config`, and is used when the
 // setting is switched back on without a duration.
 const DEFAULT_TRANSACTION_EXPIRATION = 3600;
 
-// Matches `MIN_TRANSACTION_EXPIRATION` in `sage-config`.
+// Matches `MIN_TRANSACTION_EXPIRATION` in `saga-config`.
 const MIN_TRANSACTION_EXPIRATION = 5 * 60;
 
 export function TransactionSettings() {

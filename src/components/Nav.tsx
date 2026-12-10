@@ -221,7 +221,7 @@ export function BottomNav({ isCollapsed }: NavProps) {
           message={t`Update Available`}
           customTooltip={
             <Trans>
-              Sage {updateVersion} is available. Open its release page to
+              Saga {updateVersion} is available. Open its release page to
               download it.
             </Trans>
           }

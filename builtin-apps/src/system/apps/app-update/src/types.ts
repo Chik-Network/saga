@@ -1,10 +1,10 @@
 import type {
   AppPermissionsReviewContext,
   AppUpdateReviewContext,
-  SageAppCapabilityDefinitionView,
+  SagaAppCapabilityDefinitionView,
   SystemWalletView,
-  UserSageAppView,
-} from 'sage-system-app-sdk';
+  UserSagaAppView,
+} from 'saga-system-app-sdk';
 
 export type Mode = 'review-update' | 'review-permissions';
 
@@ -14,10 +14,10 @@ export type LoadState =
   | {
       kind: 'ready';
       mode: 'review-permissions';
-      app: UserSageAppView;
+      app: UserSagaAppView;
       updateContext: null;
       permissionsContext: AppPermissionsReviewContext;
-      definitions: SageAppCapabilityDefinitionView[];
+      definitions: SagaAppCapabilityDefinitionView[];
       wallets: SystemWalletView[];
     }
   | {
@@ -25,6 +25,6 @@ export type LoadState =
       mode: 'review-update';
       updateContext: AppUpdateReviewContext;
       permissionsContext: null;
-      definitions: SageAppCapabilityDefinitionView[];
+      definitions: SagaAppCapabilityDefinitionView[];
       wallets: SystemWalletView[];
     };

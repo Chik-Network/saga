@@ -1,0 +1,63 @@
+use async_trait::async_trait;
+use saga_api::GetSecretKey;
+use serde::Deserialize;
+
+use crate::{
+    BridgeApprovalRequestResult, BridgeContext, BridgeHandleResult, BridgeMethod,
+    BridgeMethodCapability, BridgeMethodHandleError, BridgeTools, RustBridgeApprovalBody,
+    RustBridgeApprovalRequest, RustBridgeRequest, UserBridgeCapability, current_scoped_wallet,
+    parse_optional_params,
+};
+
+#[derive(Debug, Clone, Copy)]
+pub struct WalletGetSecretKey;
+
+#[derive(Debug, Clone, Copy, Default, Deserialize)]
+#[serde(deny_unknown_fields)]
+pub struct WalletGetSecretKeyParams {}
+
+#[async_trait]
+impl BridgeMethod for WalletGetSecretKey {
+    fn name(&self) -> &'static str {
+        "wallet.getSecretKey"
+    }
+
+    fn capability(&self) -> BridgeMethodCapability {
+        BridgeMethodCapability::user(UserBridgeCapability::WalletGetSecretKey)
+    }
+
+    async fn prepare_approval(
+        &self,
+        ctx: BridgeContext<'_>,
+        tools: BridgeTools<'_>,
+        request: &RustBridgeRequest,
+    ) -> BridgeApprovalRequestResult {
+        let _params: WalletGetSecretKeyParams = parse_optional_params(self, request)?;
+        let saga = tools.app_state.read().await;
+        let (_, fingerprint) = current_scoped_wallet(&ctx, &saga)?;
+
+        Ok(Some(RustBridgeApprovalRequest {
+            body: RustBridgeApprovalBody::GetSecretKey { fingerprint },
+        }))
+    }
+
+    async fn handle(
+        &self,
+        ctx: BridgeContext<'_>,
+        tools: BridgeTools<'_>,
+        request: &RustBridgeRequest,
+    ) -> BridgeHandleResult {
+        let _params: WalletGetSecretKeyParams = parse_optional_params(self, request)?;
+
+        let saga = tools.app_state.read().await;
+        let (_, fingerprint) = current_scoped_wallet(&ctx, &saga)?;
+
+        let response = saga
+            .get_secret_key(GetSecretKey { fingerprint })
+            .map_err(|err| {
+                BridgeMethodHandleError::internal_error(format!("{} failed: {err}", self.name()))
+            })?;
+
+        Ok(Box::new(response))
+    }
+}

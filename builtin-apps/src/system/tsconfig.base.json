@@ -1,7 +1,7 @@
 {
   "compilerOptions": {
     "paths": {
-      "sage-app-ui": ["../../../packages/sage-app-ui/src/index.ts"]
+      "saga-app-ui": ["../../../packages/saga-app-ui/src/index.ts"]
     },
     "target": "ES2022",
     "useDefineForClassFields": true,

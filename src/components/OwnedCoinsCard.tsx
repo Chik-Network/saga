@@ -56,7 +56,7 @@ import {
 } from '../bindings';
 import { FeeAmountInput } from './ui/masked-input';
 
-/** The most coins a split can create, as `MAX_SPLIT_OUTPUTS` in `sage-wallet` allows. */
+/** The most coins a split can create, as `MAX_SPLIT_OUTPUTS` in `saga-wallet` allows. */
 const MAX_SPLIT_OUTPUTS = 1000;
 
 interface OwnedCoinsCardProps {

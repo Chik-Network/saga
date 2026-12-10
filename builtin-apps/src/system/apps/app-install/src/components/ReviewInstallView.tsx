@@ -3,15 +3,15 @@ import {
   AppModalShell,
   AppPermissionEditor,
   WalletScopeEditor,
-} from 'sage-app-ui';
+} from 'saga-app-ui';
 import {
-  formatSageError,
-  type SageAppCapabilityDefinitionView,
-  type SageAppWalletScope,
-  type SageGrantedPermissionsInput,
+  formatSagaError,
+  type SagaAppCapabilityDefinitionView,
+  type SagaAppWalletScope,
+  type SagaGrantedPermissionsInput,
   type SystemWalletView,
   type AppInstallDownloadProgressEvent,
-} from 'sage-system-app-sdk';
+} from 'saga-system-app-sdk';
 import { closeSelf, installSource, listWallets } from '../api';
 import type { InstallSource } from '../types';
 import { resolveInstallIcon } from '../utils/icons';
@@ -31,7 +31,7 @@ export function ReviewInstallView({
   definitions,
 }: {
   source: InstallSource;
-  definitions: SageAppCapabilityDefinitionView[];
+  definitions: SagaAppCapabilityDefinitionView[];
 }) {
   const manifest = installManifest(source);
   const reviewsPermissions = manifest
@@ -50,12 +50,12 @@ export function ReviewInstallView({
   const [walletsLoading, setWalletsLoading] = useState(true);
   const [permissionsViewed, setPermissionsViewed] = useState(false);
 
-  const [walletScope, setWalletScope] = useState<SageAppWalletScope>({
+  const [walletScope, setWalletScope] = useState<SagaAppWalletScope>({
     kind: 'allWallets',
   });
 
   const [grantedPermissions, setGrantedPermissions] =
-    useState<SageGrantedPermissionsInput>(() =>
+    useState<SagaGrantedPermissionsInput>(() =>
       manifest
         ? initialGrantedPermissions(manifest, definitions)
         : emptyGrantedPermissions(),
@@ -74,7 +74,7 @@ export function ReviewInstallView({
         }
       } catch (err) {
         if (!disposed) {
-          setError(formatSageError(err));
+          setError(formatSagaError(err));
         }
       } finally {
         if (!disposed) {
@@ -98,7 +98,7 @@ export function ReviewInstallView({
   const canInstall =
     !installing &&
     !walletsLoading &&
-    compatibility.status.kind !== 'requiresNewerSage' &&
+    compatibility.status.kind !== 'requiresNewerSaga' &&
     compatibility.status.kind !== 'invalid' &&
     (walletScope.kind === 'allWallets' || walletScope.fingerprints.length > 0);
 
@@ -118,7 +118,7 @@ export function ReviewInstallView({
       );
       await closeSelf();
     } catch (err) {
-      setError(formatSageError(err));
+      setError(formatSagaError(err));
     } finally {
       setInstalling(false);
     }
@@ -129,7 +129,7 @@ export function ReviewInstallView({
   }
 
   if (
-    compatibility.status.kind === 'requiresNewerSage' ||
+    compatibility.status.kind === 'requiresNewerSaga' ||
     compatibility.status.kind === 'invalid'
   ) {
     return (
@@ -150,14 +150,14 @@ export function ReviewInstallView({
       >
         <div className='space-y-3 text-sm'>
           <h1 className='text-lg font-semibold'>
-            {compatibility.status.kind === 'requiresNewerSage'
-              ? 'Requires a newer Sage'
-              : 'Invalid Sage version requirement'}
+            {compatibility.status.kind === 'requiresNewerSaga'
+              ? 'Requires a newer Saga'
+              : 'Invalid Saga version requirement'}
           </h1>
-          {compatibility.status.kind === 'requiresNewerSage' ? (
+          {compatibility.status.kind === 'requiresNewerSaga' ? (
             <p className='text-muted-foreground'>
-              This app requires Sage {compatibility.status.minimumVersion} or
-              newer. You are running Sage {compatibility.currentVersion}.
+              This app requires Saga {compatibility.status.minimumVersion} or
+              newer. You are running Saga {compatibility.currentVersion}.
             </p>
           ) : (
             <p className='text-destructive'>{compatibility.status.reason}</p>
@@ -231,10 +231,10 @@ export function ReviewInstallView({
       }
     >
       <div className='space-y-5'>
-        {compatibility.status.kind === 'untestedNewerSage' ? (
+        {compatibility.status.kind === 'untestedNewerSaga' ? (
           <div className='rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-sm text-amber-700 dark:text-amber-300'>
-            This app has only been tested through Sage{' '}
-            {compatibility.status.testedMaxVersion}. You are running Sage{' '}
+            This app has only been tested through Saga{' '}
+            {compatibility.status.testedMaxVersion}. You are running Saga{' '}
             {compatibility.currentVersion}, so some features may not work as
             expected.
           </div>

@@ -33,7 +33,7 @@ import {
   TRANSACTION_VIEW_MODE_STORAGE_KEY,
 } from '@/hooks/useTransactionsParams';
 
-export const SIDEBAR_COLLAPSED_STORAGE_KEY = 'sage-wallet-sidebar-collapsed';
+export const SIDEBAR_COLLAPSED_STORAGE_KEY = 'saga-wallet-sidebar-collapsed';
 
 /** How lists are shown: sorting, filters, page and card sizes, view modes, and the sidebar. */
 const VIEW_PREFERENCE_KEYS = [

@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { basename, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export function defineSageSystemAppConfig(importMetaUrl: string) {
+export function defineSagaSystemAppConfig(importMetaUrl: string) {
   const dir = dirname(fileURLToPath(importMetaUrl));
   const appName = basename(dir);
   const workspaceRoot = resolve(dir, '../../../../..');

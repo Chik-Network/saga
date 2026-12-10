@@ -1,15 +1,15 @@
 import './bridge.js';
-import { getSageClient } from './sdk.js';
+import { getSagaClient } from './sdk.js';
 
-const log = (...args) => window.__SAGE_TEST__?.log?.(...args);
+const log = (...args) => window.__SAGA_TEST__?.log?.(...args);
 
 (async () => {
   log('start', window.location.href);
 
-  const sage = await getSageClient();
-  log('getSageClient ok');
+  const saga = await getSagaClient();
+  log('getSagaClient ok');
 
-  const ping = await sage.app.bridgePing();
+  const ping = await saga.app.bridgePing();
   log('bridgePing ok', ping);
 
   const params = new URLSearchParams(window.location.search);
@@ -129,7 +129,7 @@ const log = (...args) => window.__SAGE_TEST__?.log?.(...args);
 
   async function reportWrite(data) {
     log('bridgeSend persistence_write start', data);
-    const result = await sage.app.bridgeSend({
+    const result = await saga.app.bridgeSend({
       kind: 'sandbox_report',
       report: {
         type: 'persistence_write',
@@ -141,7 +141,7 @@ const log = (...args) => window.__SAGE_TEST__?.log?.(...args);
 
   async function reportRead(data) {
     log('bridgeSend persistence_read start', data);
-    const result = await sage.app.bridgeSend({
+    const result = await saga.app.bridgeSend({
       kind: 'sandbox_report',
       report: {
         type: 'persistence_read',
@@ -215,7 +215,7 @@ const log = (...args) => window.__SAGE_TEST__?.log?.(...args);
   log('fatal', err instanceof Error ? err.message : String(err));
 
   try {
-    const sage = await getSageClient();
+    const saga = await getSagaClient();
     const params = new URLSearchParams(window.location.search);
     const phase = params.get('phase');
 
@@ -229,7 +229,7 @@ const log = (...args) => window.__SAGE_TEST__?.log?.(...args);
 
       log('fallback bridgeSend persistence_write start', payload);
 
-      const result = await sage.app.bridgeSend({
+      const result = await saga.app.bridgeSend({
         kind: 'sandbox_report',
         report: {
           type: 'persistence_write',
@@ -250,7 +250,7 @@ const log = (...args) => window.__SAGE_TEST__?.log?.(...args);
 
     log('fallback bridgeSend persistence_read start', payload);
 
-    const result = await sage.app.bridgeSend({
+    const result = await saga.app.bridgeSend({
       kind: 'sandbox_report',
       report: {
         type: 'persistence_read',

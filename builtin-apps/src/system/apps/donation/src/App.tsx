@@ -1,10 +1,10 @@
-import { AppModalShell } from 'sage-app-ui';
+import { AppModalShell } from 'saga-app-ui';
 import {
-  formatSageError,
-  useSageSystemClient,
+  formatSagaError,
+  useSagaSystemClient,
   type DonationDetails,
   type EnvironmentGetNetworkResult,
-} from 'sage-system-app-sdk';
+} from 'saga-system-app-sdk';
 import { CheckCircle2 } from 'lucide-react';
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { AmountPicker } from './components/AmountPicker';
@@ -28,7 +28,7 @@ import {
 type DonationStep = 'edit' | 'confirm' | 'complete';
 
 export function App() {
-  const sage = useSageSystemClient();
+  const saga = useSagaSystemClient();
 
   const [details, setDetails] = useState<DonationDetails | null>(null);
   const [network, setNetwork] = useState<EnvironmentGetNetworkResult | null>(
@@ -51,7 +51,7 @@ export function App() {
   const loadPrice = useCallback(async () => {
     try {
       setPriceLoading(true);
-      const price = await sage.wallet.getXchUsdPrice();
+      const price = await saga.wallet.getXchUsdPrice();
 
       setPriceUsd(price.usd);
     } catch {
@@ -60,7 +60,7 @@ export function App() {
     } finally {
       setPriceLoading(false);
     }
-  }, [sage]);
+  }, [saga]);
 
   useEffect(() => {
     let disposed = false;
@@ -72,8 +72,8 @@ export function App() {
         }
 
         const [nextDetails, nextNetwork] = await Promise.all([
-          sage.donations.getDetails({ appId: targetAppId }),
-          sage.environment.getNetwork(),
+          saga.donations.getDetails({ appId: targetAppId }),
+          saga.environment.getNetwork(),
         ]);
 
         if (!disposed) {
@@ -82,7 +82,7 @@ export function App() {
         }
       } catch (err) {
         if (!disposed) {
-          setError(formatSageError(err));
+          setError(formatSagaError(err));
         }
       } finally {
         if (!disposed) {
@@ -96,7 +96,7 @@ export function App() {
     return () => {
       disposed = true;
     };
-  }, [sage, targetAppId]);
+  }, [saga, targetAppId]);
 
   useEffect(() => {
     if (network?.kind !== 'mainnet') {
@@ -108,7 +108,7 @@ export function App() {
     async function load() {
       try {
         setPriceLoading(true);
-        const price = await sage.wallet.getXchUsdPrice();
+        const price = await saga.wallet.getXchUsdPrice();
 
         if (!disposed) {
           setPriceUsd(price.usd);
@@ -130,7 +130,7 @@ export function App() {
     return () => {
       disposed = true;
     };
-  }, [sage, network?.kind]);
+  }, [saga, network?.kind]);
 
   const derived = useMemo(() => {
     if (mode === 'usd') {
@@ -226,7 +226,7 @@ export function App() {
     setError(null);
 
     try {
-      const currentNetwork = await sage.environment.getNetwork();
+      const currentNetwork = await saga.environment.getNetwork();
       setNetwork(currentNetwork);
 
       if (currentNetwork.kind !== 'mainnet') {
@@ -235,7 +235,7 @@ export function App() {
         return;
       }
 
-      await sage.wallet.sendXch({
+      await saga.wallet.sendXch({
         address: review.donationAddress,
         amount: review.amountMojos,
         fee: review.feeMojos,
@@ -244,7 +244,7 @@ export function App() {
 
       setStep('complete');
     } catch (err) {
-      setError(formatSageError(err));
+      setError(formatSagaError(err));
     } finally {
       setSending(false);
     }
@@ -272,7 +272,7 @@ export function App() {
           <div className='flex justify-end'>
             <button
               type='button'
-              onClick={() => void sage.runtimeManager.closeSelf()}
+              onClick={() => void saga.runtimeManager.closeSelf()}
               className='rounded-md border border-border px-3 py-1.5 text-sm hover:bg-muted'
             >
               Close
@@ -294,7 +294,7 @@ export function App() {
       <MainnetRequired
         details={details}
         network={network}
-        onClose={() => void sage.runtimeManager.closeSelf()}
+        onClose={() => void saga.runtimeManager.closeSelf()}
       />
     );
   }
@@ -374,7 +374,7 @@ export function App() {
           <div className='flex justify-end'>
             <button
               type='button'
-              onClick={() => void sage.runtimeManager.closeSelf()}
+              onClick={() => void saga.runtimeManager.closeSelf()}
               className='rounded-md bg-primary px-3 py-1.5 text-sm font-medium text-primary-foreground hover:opacity-90'
             >
               Close
@@ -407,7 +407,7 @@ export function App() {
         <div className='flex justify-end gap-2'>
           <button
             type='button'
-            onClick={() => void sage.runtimeManager.closeSelf()}
+            onClick={() => void saga.runtimeManager.closeSelf()}
             className='rounded-md border border-border px-3 py-1.5 text-sm hover:bg-muted'
           >
             Cancel

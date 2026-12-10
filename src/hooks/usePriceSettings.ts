@@ -20,11 +20,11 @@ export type FiatCurrency = (typeof FIAT_CURRENCIES)[number];
 
 export function usePriceSettings() {
   const [storedCurrency, setCurrency] = useLocalStorage<FiatCurrency>(
-    'sage-fiat-currency',
+    'saga-fiat-currency',
     'USD',
   );
   const [pricesEnabled, setPricesEnabled] = useLocalStorage<boolean>(
-    'sage-price-lookups',
+    'saga-price-lookups',
     true,
   );
 

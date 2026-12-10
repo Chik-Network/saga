@@ -1,6 +1,6 @@
-@import 'sage-app-sdk/theme.css' layer(base);
+@import 'saga-app-sdk/theme.css' layer(base);
 @import 'tailwindcss' source('../');
-@source '../../../../../../packages/sage-app-ui/src';
+@source '../../../../../../packages/saga-app-ui/src';
 
 @theme {
   --color-background: var(--background);

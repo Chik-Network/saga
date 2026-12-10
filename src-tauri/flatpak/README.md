@@ -27,7 +27,7 @@ copied from that Ubuntu build. A binary built on a newer distribution may
 require libraries newer than the Flatpak runtime provides; the package checks
 reject unresolved libraries and symbols before producing a bundle.
 
-Output: `target/release/bundle/flatpak/Sage_<version>_x64.flatpak`.
+Output: `target/release/bundle/flatpak/Saga_<version>_x64.flatpak`.
 The version comes from the input DEB. Build files stay under `target/flatpak/`.
 The Linux x64 CI job packages its existing DEB and uploads the Flatpak alongside
 the other artifacts, including tagged GitHub releases.
@@ -35,27 +35,27 @@ the other artifacts, including tagged GitHub releases.
 ## Install and update
 
 ```sh
-flatpak install --user ./Sage_<version>_x64.flatpak
-flatpak run com.rigidnetwork.sage
+flatpak install --user ./Saga_<version>_x64.flatpak
+flatpak run com.rigidnetwork.saga
 ```
 
-Flatpak downloads the GNOME runtime from Flathub if needed. Sage itself does
+Flatpak downloads the GNOME runtime from Flathub if needed. Saga itself does
 not need a Flathub listing. Install the next downloaded bundle with the same
 command to update; this distribution does not configure an application update
 repository.
 
-Wallet data is stored under `~/.var/app/com.rigidnetwork.sage/`, separately from
-native installations. Import wallets through Sage's UI when needed. The sandbox
+Wallet data is stored under `~/.var/app/com.rigidnetwork.saga/`, separately from
+native installations. Import wallets through Saga's UI when needed. The sandbox
 allows networking and graphics; file import/export uses desktop portals.
 
 ## NVIDIA and Wayland
 
-Sage sets `__NV_DISABLE_EXPLICIT_SYNC=1` inside its Flatpak to avoid WebKitGTK
+Saga sets `__NV_DISABLE_EXPLICIT_SYNC=1` inside its Flatpak to avoid WebKitGTK
 exiting with Wayland Error 71 on NVIDIA. This uses Flatpak's environment settings.
 To test without the workaround:
 
 ```sh
-flatpak run --env=__NV_DISABLE_EXPLICIT_SYNC=0 com.rigidnetwork.sage
+flatpak run --env=__NV_DISABLE_EXPLICIT_SYNC=0 com.rigidnetwork.saga
 ```
 
 See [Tauri's Linux graphics guidance](https://v2.tauri.app/develop/debug/linux-graphics/).

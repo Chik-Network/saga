@@ -1,7 +1,7 @@
 # Testing The UI
 
 - To check a UI change in a browser, run `pnpm sandbox` in the background and open the URLs from
-  `.sandbox/instance.json` with the browser preview tools. Never launch the Sage desktop app for this.
+  `.sandbox/instance.json` with the browser preview tools. Never launch the Saga desktop app for this.
 - This repo asks for browser checks of UI changes, so use the preview tools for them even when you
   weren't asked to. Open the sandbox with `open: true` so the user can watch, and leave the tab open
   when you reply, so they can look at the result.

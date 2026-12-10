@@ -1,6 +1,6 @@
-"""Compare the migrations a Sage root's databases have applied with the ones this checkout builds.
+"""Compare the migrations a Saga root's databases have applied with the ones this checkout builds.
 
-Sage treats any migration error as an outdated database and offers to delete and resync it, so
+Saga treats any migration error as an outdated database and offers to delete and resync it, so
 this finds every case that would cause one before a dev build opens the databases:
 
 - a database has applied a migration this checkout doesn't have, or a different version of one
@@ -10,7 +10,7 @@ this finds every case that would cause one before a dev build opens the database
 
 It never writes to the databases or creates them. Opening one read-only can still create or
 update its `-shm` file, as any SQLite reader does. Run it with `python3 -I`, from the repository
-root, while no Sage instance is using the root.
+root, while no Saga instance is using the root.
 
 Launching opens the apps database, and the active wallet's database and shared database on the
 active wallet's network, so a problem in one of those blocks the launch. Other databases are only
@@ -30,9 +30,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-DEFAULT_ROOT = Path.home() / "Library/Application Support/com.rigidnetwork.sage"
+DEFAULT_ROOT = Path.home() / "Library/Application Support/com.rigidnetwork.saga"
 WALLET_MIGRATIONS = "migrations"
-APPS_MIGRATIONS = "crates/sage-apps/src/db/migrations"
+APPS_MIGRATIONS = "crates/saga-apps/src/db/migrations"
 
 
 def checkout_migrations(directory):
@@ -94,7 +94,7 @@ def read(path):
 def launch_databases(root):
     """
     The active wallet's fingerprint, and the wallet and shared databases a launch opens for it.
-    This follows `wallet_db_path` and `shared_db_path` in `crates/sage/src/sage.rs`: the wallet's
+    This follows `wallet_db_path` and `shared_db_path` in `crates/saga/src/saga.rs`: the wallet's
     network in wallets.toml, or else the default network. For a custom network, whose ID can differ
     from its name, the shared database's name is a guess.
     """
@@ -113,7 +113,7 @@ def launch_databases(root):
         network_sections = toml_section(config, "network")
         network = toml_value(network_sections[0], "default_network") if network_sections else None
     if network is None:
-        # The default in `sage-config`, used when config.toml doesn't set one.
+        # The default in `saga-config`, used when config.toml doesn't set one.
         network = "mainnet"
 
     return fingerprint, {
@@ -126,7 +126,7 @@ def release_has_shared_databases(tag):
     """Whether a release has the per-network shared databases, which came after v0.13.0."""
     return (
         subprocess.run(
-            ["git", "grep", "--quiet", "shared_db_path", tag, "--", "crates/sage/src/sage.rs"],
+            ["git", "grep", "--quiet", "shared_db_path", tag, "--", "crates/saga/src/saga.rs"],
             capture_output=True,
         ).returncode
         == 0
@@ -188,7 +188,7 @@ def main():
         release = None
 
     active, opened = launch_databases(args.root)
-    opened.add(args.root / "sage-apps.sqlite3")
+    opened.add(args.root / "saga-apps.sqlite3")
     print(f"active wallet: {active or 'none'}")
 
     wallet_databases = set((args.root / "wallets").glob("*/*.sqlite"))
@@ -197,7 +197,7 @@ def main():
     wallet_databases |= {path for path in opened if path.name.endswith(".sqlite")}
     sets = [
         (WALLET_MIGRATIONS, sorted(wallet_databases)),
-        (APPS_MIGRATIONS, [args.root / "sage-apps.sqlite3"]),
+        (APPS_MIGRATIONS, [args.root / "saga-apps.sqlite3"]),
     ]
 
     # A release without shared databases never opens them, so they can't fail in it.

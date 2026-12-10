@@ -1,0 +1,43 @@
+[package]
+name = "saga-wallet"
+version = "0.14.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "The driver code and sync logic for Saga wallet."
+authors = ["Rigidity <me@rigidnetwork.com>"]
+repository = "https://github.com/rigidity/saga"
+readme = { workspace = true }
+keywords = { workspace = true }
+categories = { workspace = true }
+
+[lints]
+workspace = true
+
+[dependencies]
+chik-wallet-sdk = { workspace = true }
+chik_streamable_macro = { workspace = true }
+chik-traits = { workspace = true }
+chik-sha2 = { workspace = true }
+saga-database = { workspace = true }
+saga-assets = { workspace = true }
+saga-config = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true, features = ["time"] }
+itertools = { workspace = true }
+futures-util = { workspace = true }
+futures-lite = { workspace = true }
+reqwest = { workspace = true, default-features = false, features = ["http2", "rustls-tls-webpki-roots", "json"] }
+indexmap = { workspace = true }
+rand = { workspace = true }
+hex = { workspace = true }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+anyhow = { workspace = true }
+sqlx = { workspace = true, features = ["runtime-tokio"] }
+test-log = { workspace = true, features = ["trace"] }
+tokio = { workspace = true }
+hex-literal = { workspace = true }
+tokio-tungstenite = { workspace = true }

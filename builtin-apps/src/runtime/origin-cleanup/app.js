@@ -1,7 +1,7 @@
 import './bridge.js';
-import { getSageClient } from './sdk.js';
+import { getSagaClient } from './sdk.js';
 
-const log = (...args) => window.__SAGE_TEST__?.log?.(...args);
+const log = (...args) => window.__SAGA_TEST__?.log?.(...args);
 
 async function deleteIndexedDb(name) {
   return await new Promise((resolve) => {
@@ -69,7 +69,7 @@ async function clearOriginData() {
   return errors;
 }
 
-async function report(sage, cleanupId, ok, errors) {
+async function report(saga, cleanupId, ok, errors) {
   const payload = {
     kind: 'originCleanup.completed',
     cleanupId,
@@ -79,7 +79,7 @@ async function report(sage, cleanupId, ok, errors) {
 
   log('bridgeSend originCleanup.completed start', payload);
 
-  const result = await sage.app.bridgeSend(payload);
+  const result = await saga.app.bridgeSend(payload);
 
   log('bridgeSend originCleanup.completed ok', result);
 }
@@ -87,10 +87,10 @@ async function report(sage, cleanupId, ok, errors) {
 (async () => {
   log('start', window.location.href);
 
-  const sage = await getSageClient();
-  log('getSageClient ok');
+  const saga = await getSagaClient();
+  log('getSagaClient ok');
 
-  const ping = await sage.app.bridgePing();
+  const ping = await saga.app.bridgePing();
   log('bridgePing ok', ping);
 
   const params = new URLSearchParams(window.location.search);
@@ -102,16 +102,16 @@ async function report(sage, cleanupId, ok, errors) {
 
   const errors = await clearOriginData();
 
-  await report(sage, cleanupId, errors.length === 0, errors);
+  await report(saga, cleanupId, errors.length === 0, errors);
 })().catch(async (err) => {
   log('fatal', err instanceof Error ? err.message : String(err));
 
   try {
-    const sage = await getSageClient();
+    const saga = await getSagaClient();
     const params = new URLSearchParams(window.location.search);
     const cleanupId = params.get('cleanupId') ?? '';
 
-    await report(sage, cleanupId, false, [
+    await report(saga, cleanupId, false, [
       err instanceof Error ? err.message : String(err),
     ]);
   } catch (fallbackErr) {

@@ -1,30 +1,30 @@
 import type {
-  SageAppCapabilityDefinitionView,
-  SageAppCompatibility,
-  SageAppPackageManifestPreview,
-  SageAppUrlPreview,
-} from 'sage-system-app-sdk';
+  SagaAppCapabilityDefinitionView,
+  SagaAppCompatibility,
+  SagaAppPackageManifestPreview,
+  SagaAppUrlPreview,
+} from 'saga-system-app-sdk';
 
 export type InstallSource =
   | {
       kind: 'zip';
       zipPath: string;
-      preview: SageAppPackageManifestPreview;
-      compatibility: SageAppCompatibility;
+      preview: SagaAppPackageManifestPreview;
+      compatibility: SagaAppCompatibility;
     }
   | {
       kind: 'url';
       appUrl: string;
-      preview: SageAppUrlPreview;
-      compatibility: SageAppCompatibility;
+      preview: SagaAppUrlPreview;
+      compatibility: SagaAppCompatibility;
     };
 
 export type LoadState =
   | { kind: 'loading' }
-  | { kind: 'selecting'; definitions: SageAppCapabilityDefinitionView[] }
+  | { kind: 'selecting'; definitions: SagaAppCapabilityDefinitionView[] }
   | {
       kind: 'review';
-      definitions: SageAppCapabilityDefinitionView[];
+      definitions: SagaAppCapabilityDefinitionView[];
       source: InstallSource;
     }
   | { kind: 'error'; error: string };

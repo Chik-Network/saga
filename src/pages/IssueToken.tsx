@@ -191,7 +191,7 @@ export default function IssueToken() {
                 </AlertTitle>
                 <AlertDescription>
                   <Trans>
-                    Only issue a revocable CAT if you understand the risks. Sage
+                    Only issue a revocable CAT if you understand the risks. Saga
                     cannot revoke it; revocation currently requires external
                     tools.
                   </Trans>

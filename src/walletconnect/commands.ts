@@ -229,7 +229,7 @@ export const walletConnectCommands = {
     }),
     confirm: false,
   },
-  chia_takeOffer: {
+  chik_takeOffer: {
     paramsType: z.object({
       offer: z.string(),
       fee: safeAmount.optional(),
@@ -239,7 +239,7 @@ export const walletConnectCommands = {
     }),
     confirm: true,
   },
-  chia_createOffer: {
+  chik_createOffer: {
     paramsType: z.object({
       offerAssets: z.array(assetAmount),
       requestAssets: z.array(assetAmount),
@@ -251,7 +251,7 @@ export const walletConnectCommands = {
     }),
     confirm: true,
   },
-  chia_cancelOffer: {
+  chik_cancelOffer: {
     paramsType: z.object({
       id: z.string(),
       fee: safeAmount.optional(),
@@ -262,7 +262,7 @@ export const walletConnectCommands = {
     returnType: z.object({}),
     confirm: true,
   },
-  chia_getNfts: {
+  chik_getNfts: {
     paramsType: z.object({
       limit: z.number().optional(),
       offset: z.number().optional(),
@@ -273,7 +273,7 @@ export const walletConnectCommands = {
     }),
     confirm: false,
   },
-  chia_getWalletBalances: {
+  chik_getWalletBalances: {
     paramsType: z.object({
       // The tokens to report, with null for XCH. A token the wallet doesn't
       // hold is reported with zero balances. Leave it out (or send null) to
@@ -292,7 +292,7 @@ export const walletConnectCommands = {
     }),
     confirm: false,
   },
-  chia_send: {
+  chik_send: {
     paramsType: z.object({
       assetId: z.string().optional(),
       amount: safeAmount,
@@ -303,7 +303,7 @@ export const walletConnectCommands = {
     returnType: z.object({}),
     confirm: true,
   },
-  chia_bulkMintNfts: {
+  chik_bulkMintNfts: {
     paramsType: z.object({
       did: z.string(),
       nfts: z.array(nftMint),
@@ -314,14 +314,14 @@ export const walletConnectCommands = {
     }),
     confirm: true,
   },
-  chia_getAddress: {
+  chik_getAddress: {
     paramsType: z.object({}),
     returnType: z.object({
       address: z.string(),
     }),
     confirm: false,
   },
-  chia_signMessageByAddress: {
+  chik_signMessageByAddress: {
     paramsType: z.object({
       message: z.string(),
       address: z.string(),
@@ -344,12 +344,12 @@ export const walletConnectCommands = {
   // the same reason, handle records sent to sites without asking the user say
   // whether a handle changed hands, but leave out the addresses it was used
   // with before (previousAddress, lastSentAddress and changedFrom are null).
-  chia_resolveHandle: {
+  chik_resolveHandle: {
     paramsType: z.object({ handle: z.string() }),
     returnType: handleRecord,
     confirm: false,
   },
-  chia_getHandle: {
+  chik_getHandle: {
     paramsType: z.object({ handle: z.string() }),
     returnType: z.object({
       handle: handleRecord,
@@ -365,8 +365,8 @@ export const walletConnectCommands = {
     confirm: false,
   },
   // Verified handles whose owner NFT or DID is in this wallet. Other handles
-  // Sage knows about aren't shared with sites.
-  chia_getOwnedHandles: {
+  // Saga knows about aren't shared with sites.
+  chik_getOwnedHandles: {
     paramsType: z
       .object({
         limit: z.number().optional(),
@@ -382,10 +382,10 @@ export const walletConnectCommands = {
   // The address book. Contacts are personal, so the user approves every read,
   // and there is no reverse lookup for sites. A site can suggest a contact, which
   // the user reviews before it's saved, but can't change or delete contacts.
-  // Handle contacts carry the mapping Sage last verified, with its verification
+  // Handle contacts carry the mapping Saga last verified, with its verification
   // state and any change warning; it's read from the local store, so resolve
   // the handle before relying on its address.
-  chia_getContacts: {
+  chik_getContacts: {
     paramsType: z
       .object({
         search: z.string().optional(),
@@ -400,7 +400,7 @@ export const walletConnectCommands = {
     }),
     confirm: true,
   },
-  chia_addContact: {
+  chik_addContact: {
     paramsType: z.object({
       // Lengths are in characters, as the backend counts them, not UTF-16
       // code units.
@@ -422,7 +422,7 @@ export const walletConnectCommands = {
   // Update the display name, ticker, icon and description of a CAT this wallet
   // already holds (the same record update_cat edits). Nothing is signed; the user
   // reviews the suggestion against the asset id and approves or rejects it.
-  chia_updateCat: {
+  chik_updateCat: {
     paramsType: z.object({
       assetId: z
         .string()

@@ -14,7 +14,7 @@ vi.mock('react-toastify', () => ({
 }));
 
 const xch = {
-  name: 'Chia',
+  name: 'Chik',
   ticker: 'XCH',
   asset_id: null,
   balance: '1500000000000',
@@ -53,7 +53,7 @@ describe('exportTokens', () => {
       'Type',
     ]);
     expect(row).toEqual([
-      'Chia',
+      'Chik',
       'XCH',
       '',
       '1500000000000',
@@ -76,7 +76,7 @@ describe('exportTokens', () => {
       'Type',
     ]);
     expect(row).toEqual([
-      'Chia',
+      'Chik',
       'XCH',
       '',
       '1500000000000',

@@ -7,7 +7,7 @@ paths:
 
 For Rust files:
 
-- `crates/sage-apps/src/lib.rs` is exempt from this rule.
+- `crates/saga-apps/src/lib.rs` is exempt from this rule.
 - Group imports as `std`, external crates, then `crate`, with blank lines between groups.
 - Put `mod` groups first, then `pub use`, then less-visible `use` groups.
 - Within each `mod`/`use` group, don't add blank lines; only separate groups.
@@ -27,7 +27,7 @@ pub use registry::*;
 
 use std::fmt;
 
-use crate::SageApp;
+use crate::SagaApp;
 
 impl fmt::Display for Error {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {

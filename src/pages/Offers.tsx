@@ -31,7 +31,7 @@ import {
 } from 'lucide-react';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { getNdefPayloads, isNdefAvailable } from 'tauri-plugin-sage';
+import { getNdefPayloads, isNdefAvailable } from 'tauri-plugin-saga';
 
 export function Offers() {
   const navigate = useNavigate();

@@ -14,7 +14,7 @@ const fetchMock = vi.fn();
 
 function respond(url: string) {
   const body = url.includes('coingecko')
-    ? { chia: { usd: 20, eur: 18 } }
+    ? { chik: { usd: 20, eur: 18 } }
     : { tickers: [] };
   return Promise.resolve(new Response(JSON.stringify(body)));
 }
@@ -43,7 +43,7 @@ afterEach(() => {
 
 describe('PriceProvider', () => {
   it('looks up the XCH price in the chosen currency', async () => {
-    window.localStorage.setItem('sage-fiat-currency', '"EUR"');
+    window.localStorage.setItem('saga-fiat-currency', '"EUR"');
 
     const { result } = renderHook(() => usePrices(), { wrapper });
 
@@ -55,7 +55,7 @@ describe('PriceProvider', () => {
   });
 
   it('falls back to USD for an unsupported stored currency', async () => {
-    window.localStorage.setItem('sage-fiat-currency', '"XYZ"');
+    window.localStorage.setItem('saga-fiat-currency', '"XYZ"');
 
     const { result } = renderHook(() => usePrices(), { wrapper });
 
@@ -67,7 +67,7 @@ describe('PriceProvider', () => {
   });
 
   it('makes no requests while price lookups are off', async () => {
-    window.localStorage.setItem('sage-price-lookups', 'false');
+    window.localStorage.setItem('saga-price-lookups', 'false');
 
     const { result } = renderHook(() => usePrices(), { wrapper });
 

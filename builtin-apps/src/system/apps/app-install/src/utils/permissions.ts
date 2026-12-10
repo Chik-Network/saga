@@ -2,13 +2,13 @@ import {
   emptyGrantedPermissionsInput,
   initialGrantedPermissionsInput,
   inputToGrantedPermissionsView,
-} from 'sage-app-ui';
+} from 'saga-app-ui';
 import type {
-  SageAppCapabilityDefinitionView,
-  SageAppPackageManifest,
-  SageGrantedPermissionsInput,
-  UserSageAppView,
-} from 'sage-system-app-sdk';
+  SagaAppCapabilityDefinitionView,
+  SagaAppPackageManifest,
+  SagaGrantedPermissionsInput,
+  UserSagaAppView,
+} from 'saga-system-app-sdk';
 import type { InstallSource } from '../types';
 
 export const emptyGrantedPermissions = emptyGrantedPermissionsInput;
@@ -16,7 +16,7 @@ export const initialGrantedPermissions = initialGrantedPermissionsInput;
 
 export function installManifest(
   source: InstallSource,
-): SageAppPackageManifest | null {
+): SagaAppPackageManifest | null {
   const preview =
     source.kind === 'zip' ? source.preview : source.preview.manifest;
 
@@ -25,8 +25,8 @@ export function installManifest(
 }
 
 export function hasRequiredPermissions(
-  manifest: SageAppPackageManifest,
-  definitions: SageAppCapabilityDefinitionView[],
+  manifest: SagaAppPackageManifest,
+  definitions: SagaAppCapabilityDefinitionView[],
 ): boolean {
   const permissions = initialGrantedPermissions(manifest, definitions);
 
@@ -40,9 +40,9 @@ export function hasRequiredPermissions(
 }
 
 export function buildPreviewApp(
-  manifest: SageAppPackageManifest,
-  grantedPermissions: SageGrantedPermissionsInput,
-): UserSageAppView {
+  manifest: SagaAppPackageManifest,
+  grantedPermissions: SagaGrantedPermissionsInput,
+): UserSagaAppView {
   return {
     common: {
       identity: {

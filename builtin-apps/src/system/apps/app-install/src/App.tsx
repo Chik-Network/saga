@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { formatSageError, getSageSystemClient } from 'sage-system-app-sdk';
+import { formatSagaError, getSagaSystemClient } from 'saga-system-app-sdk';
 import { previewUrl } from './api';
 import { ErrorState } from './components/ErrorState';
 import { LoadingState } from './components/LoadingState';
@@ -15,7 +15,7 @@ export function App() {
 
     async function load() {
       try {
-        const client = await getSageSystemClient();
+        const client = await getSagaSystemClient();
 
         const definitions = await client.capabilities.listUserDefinitions();
 
@@ -42,7 +42,7 @@ export function App() {
         }
       } catch (err) {
         if (!cancelled) {
-          setState({ kind: 'error', error: formatSageError(err) });
+          setState({ kind: 'error', error: formatSagaError(err) });
         }
       }
     }

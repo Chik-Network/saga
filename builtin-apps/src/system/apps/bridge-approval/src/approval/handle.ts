@@ -1,4 +1,4 @@
-import type { RustBridgeApprovalRequest } from 'sage-system-app-sdk';
+import type { RustBridgeApprovalRequest } from 'saga-system-app-sdk';
 
 type SendXchApproval = Extract<RustBridgeApprovalRequest, { kind: 'sendXch' }>;
 
@@ -16,7 +16,7 @@ export interface SendXchHandleState {
 }
 
 /**
- * Sage resolves a handle recipient when the approval is requested. A handle
+ * Saga resolves a handle recipient when the approval is requested. A handle
  * which now resolves to a different address than before, or than the one last
  * sent to, may have changed hands, and has to be acknowledged.
  */

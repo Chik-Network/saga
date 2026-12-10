@@ -9,15 +9,15 @@ updates:
         patterns:
           - '*'
     ignore:
-      # Must match the chia_rs version used by chia-wallet-sdk, so these are
+      # Must match the chik_rs version used by chik-wallet-sdk, so these are
       # bumped alongside it rather than independently.
-      - dependency-name: 'chia_streamable_macro'
+      - dependency-name: 'chik_streamable_macro'
         update-types:
           ['version-update:semver-major', 'version-update:semver-minor']
-      - dependency-name: 'chia-traits'
+      - dependency-name: 'chik-traits'
         update-types:
           ['version-update:semver-major', 'version-update:semver-minor']
-      - dependency-name: 'chia-sha2'
+      - dependency-name: 'chik-sha2'
         update-types:
           ['version-update:semver-major', 'version-update:semver-minor']
       # tauri-runtime, tauri-runtime-wry, tauri-utils and wry are patched to

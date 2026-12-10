@@ -16,7 +16,7 @@ vi.mock('@tauri-apps/plugin-opener', () => ({ openUrl: vi.fn() }));
 
 const release = {
   version: '0.14.0',
-  url: 'https://github.com/xch-dev/sage/releases/tag/v0.14.0',
+  url: 'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
 };
 
 i18n.loadAndActivate({ locale: 'en', messages: {} });
@@ -57,7 +57,7 @@ describe('showUpdateToast', () => {
     const [content, options] = vi.mocked(toast.info).mock.calls[0];
     // The toast renders outside Lingui's provider, so its content has to render without one.
     render(content as ReactElement);
-    expect(screen.getByText('Sage 0.14.0 is available.')).toBeDefined();
+    expect(screen.getByText('Saga 0.14.0 is available.')).toBeDefined();
 
     options?.onClick?.({} as never);
 

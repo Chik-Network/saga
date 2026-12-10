@@ -6,7 +6,7 @@ import { t } from '@lingui/core/macro';
 import { Params, Return } from '../commands';
 import { toRecord } from './xchandles';
 
-type WalletConnectContact = Return<'chia_addContact'>;
+type WalletConnectContact = Return<'chik_addContact'>;
 
 function toContact(contact: ContactRecord): WalletConnectContact {
   return {
@@ -23,8 +23,8 @@ function toContact(contact: ContactRecord): WalletConnectContact {
 }
 
 export async function handleGetContacts(
-  params: Params<'chia_getContacts'>,
-): Promise<Return<'chia_getContacts'>> {
+  params: Params<'chik_getContacts'>,
+): Promise<Return<'chik_getContacts'>> {
   const data = await commands.getContacts({
     search: params?.search ?? null,
     // Builds without XCHandles only show address contacts, so sites only get
@@ -41,10 +41,10 @@ export async function handleGetContacts(
 }
 
 export async function handleAddContact(
-  params: Params<'chia_addContact'>,
-): Promise<Return<'chia_addContact'>> {
+  params: Params<'chik_addContact'>,
+): Promise<Return<'chik_addContact'>> {
   if (!xchandlesEnabled && isHandleInput(params.recipient)) {
-    throw new Error(t`XCHandles is not enabled in this build of Sage`);
+    throw new Error(t`XCHandles is not enabled in this build of Saga`);
   }
 
   const data = await commands.addContact({

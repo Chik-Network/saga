@@ -2,21 +2,21 @@ import { AppIcon } from '@/components/apps/AppIcon';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { commands, CorruptedInstalledSageApp } from '@/bindings';
+import { commands, CorruptedInstalledSagaApp } from '@/bindings';
 import { formatAppError } from '@/lib/apps/formatAppError';
 import { RefreshCw, Trash2, TriangleAlert } from 'lucide-react';
 import { useState } from 'react';
 
 interface Props {
-  app: CorruptedInstalledSageApp;
+  app: CorruptedInstalledSagaApp;
   onRemove: () => Promise<void>;
 }
 
-function appDisplayName(app: CorruptedInstalledSageApp): string {
+function appDisplayName(app: CorruptedInstalledSagaApp): string {
   return app.manifestHeader?.name ?? app.id;
 }
 
-function compatibilityCopy(app: CorruptedInstalledSageApp): {
+function compatibilityCopy(app: CorruptedInstalledSagaApp): {
   badge: string;
   title: string;
   description: string;
@@ -28,37 +28,37 @@ function compatibilityCopy(app: CorruptedInstalledSageApp): {
       badge: 'unable to load',
       title: 'This app needs attention',
       description:
-        'Sage could not read this app’s installed manifest. Check for an update that Sage can load.',
+        'Saga could not read this app’s installed manifest. Check for an update that Saga can load.',
     };
   }
 
   switch (compatibility.status.kind) {
     case 'compatible': {
-      const minimumVersion = app.manifestHeader?.sageVersion?.min;
+      const minimumVersion = app.manifestHeader?.sagaVersion?.min;
       return {
         badge: 'needs update',
         title: 'The installed app could not be loaded',
         description: minimumVersion
-          ? `This app requires Sage ${minimumVersion} or newer, and you are running Sage ${compatibility.currentVersion}. Its version requirement is compatible, but part of the installed manifest could not be read. Check for an app update that restores compatibility.`
-          : `This app’s version requirement is compatible with Sage ${compatibility.currentVersion}, but part of the installed manifest could not be read. Check for an app update that restores compatibility.`,
+          ? `This app requires Saga ${minimumVersion} or newer, and you are running Saga ${compatibility.currentVersion}. Its version requirement is compatible, but part of the installed manifest could not be read. Check for an app update that restores compatibility.`
+          : `This app’s version requirement is compatible with Saga ${compatibility.currentVersion}, but part of the installed manifest could not be read. Check for an app update that restores compatibility.`,
       };
     }
-    case 'requiresNewerSage':
+    case 'requiresNewerSaga':
       return {
-        badge: 'requires newer Sage',
-        title: `Requires Sage ${compatibility.status.minimumVersion} or newer`,
-        description: `You are running Sage ${compatibility.currentVersion}. You can still check whether the app publisher has released a compatible update.`,
+        badge: 'requires newer Saga',
+        title: `Requires Saga ${compatibility.status.minimumVersion} or newer`,
+        description: `You are running Saga ${compatibility.currentVersion}. You can still check whether the app publisher has released a compatible update.`,
       };
-    case 'untestedNewerSage':
+    case 'untestedNewerSaga':
       return {
         badge: 'compatibility warning',
-        title: `Tested through Sage ${compatibility.status.testedMaxVersion}`,
-        description: `You are running Sage ${compatibility.currentVersion}, and the installed manifest could not be loaded. Check for a newer app version.`,
+        title: `Tested through Saga ${compatibility.status.testedMaxVersion}`,
+        description: `You are running Saga ${compatibility.currentVersion}, and the installed manifest could not be loaded. Check for a newer app version.`,
       };
     case 'invalid':
       return {
         badge: 'invalid requirement',
-        title: 'Invalid Sage version requirement',
+        title: 'Invalid Saga version requirement',
         description:
           'The compatibility information in this app is invalid. A newer app version may correct it.',
       };

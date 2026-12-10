@@ -1,5 +1,5 @@
 import { Handshake } from 'lucide-react';
-import type { RustBridgeApprovalRequest } from 'sage-system-app-sdk';
+import type { RustBridgeApprovalRequest } from 'saga-system-app-sdk';
 import { formatMojos, parseMojos } from './fee';
 import { ApprovalDetailRow, ApprovalMetaPill } from './shared';
 

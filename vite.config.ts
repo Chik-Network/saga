@@ -8,12 +8,12 @@ import { defineConfig, type Plugin } from 'vite';
 const host = process.env.TAURI_DEV_HOST;
 
 // Set by `pnpm sandbox` (scripts/sandbox.mjs), which runs the UI in a browser. See docs/sandbox.md.
-const sandboxBridge = process.env.SAGE_SANDBOX_BRIDGE;
+const sandboxBridge = process.env.SAGA_SANDBOX_BRIDGE;
 
 /** Loads the Tauri IPC stand-in before the app, so that it never ships outside the sandbox. */
 function sandboxPlugin(): Plugin {
   return {
-    name: 'sage-sandbox',
+    name: 'saga-sandbox',
     apply: 'serve',
     configureServer(server) {
       // Read on every request, so that a change to the CSP applies without restarting.
@@ -72,7 +72,7 @@ export default defineConfig({
     ...(sandboxBridge ? [sandboxPlugin()] : []),
   ],
   define: sandboxBridge
-    ? { __SAGE_SANDBOX_VERSION__: JSON.stringify(appVersion()) }
+    ? { __SAGA_SANDBOX_VERSION__: JSON.stringify(appVersion()) }
     : undefined,
   // The sandbox doesn't build the mini-apps, so keep Vite from scanning their entry points.
   optimizeDeps: sandboxBridge ? { entries: ['index.html'] } : undefined,

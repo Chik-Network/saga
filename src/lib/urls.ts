@@ -85,18 +85,6 @@ export function mintGardenApiUrl(path: string, isTestnet: boolean): string {
   return `${mintGardenApiBase(isTestnet)}/${path}`;
 }
 
-// ── ChiaOffer — API ─────────────────────────────────────────────────────────
-// `id` is the offer id.
-
-export function chiaOfferApiUrl(id: string, isTestnet: boolean): string {
-  if (isTestnet) {
-    console.warn(
-      'ChiaOffer.com does not have a testnet API, but isTestnet was set to true. Proceeding with mainnet URL.',
-    );
-  }
-  return `https://api.chia-offer.com/get-offer.php?id=${id}`;
-}
-
 // ── OfferCo — API ─────────────────────────────────────────────────────────
 
 export function offerCoApiUrl(isTestnet: boolean): string {
@@ -110,10 +98,10 @@ export function offerCoApiUrl(isTestnet: boolean): string {
 
 // ── GitHub ──────────────────────────────────────────────────────────────────
 
-/** Sage's latest release. It leaves out drafts and prereleases. */
-export const sageLatestReleaseApiUrl =
-  'https://api.github.com/repos/xch-dev/sage/releases/latest';
+/** Saga's latest release. It leaves out drafts and prereleases. */
+export const sagaLatestReleaseApiUrl =
+  'https://api.github.com/repos/xch-dev/saga/releases/latest';
 
-export function sageReleasePageUrl(tag: string): string {
-  return `https://github.com/xch-dev/sage/releases/tag/${encodeURIComponent(tag)}`;
+export function sagaReleasePageUrl(tag: string): string {
+  return `https://github.com/xch-dev/saga/releases/tag/${encodeURIComponent(tag)}`;
 }

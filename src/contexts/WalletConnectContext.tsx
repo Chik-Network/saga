@@ -44,7 +44,7 @@ import {
 } from '@/walletconnect/commands';
 import { WalletConnectError } from '@/walletconnect/errors';
 import { handleCommand } from '@/walletconnect/handler';
-import { approveChiaNamespace } from '@/walletconnect/namespaces';
+import { approveChikNamespace } from '@/walletconnect/namespaces';
 import { t } from '@lingui/core/macro';
 import { Trans } from '@lingui/react/macro';
 import { getCurrentWindow, UserAttentionType } from '@tauri-apps/api/window';
@@ -93,11 +93,11 @@ export function WalletConnectProvider({ children }: { children: ReactNode }) {
       projectId: '7a11dea2c7ab88dc4597d5d44eb79a18',
       relayUrl: 'wss://relay.walletconnect.org',
       metadata: {
-        name: 'Sage Wallet',
-        description: 'Sage Wallet',
-        url: 'https://sagewallet.net',
+        name: 'Saga Wallet',
+        description: 'Saga Wallet',
+        url: 'https://sagawallet.net',
         icons: [
-          'https://github.com/xch-dev/sage/blob/main/src-tauri/icons/icon.png?raw=true',
+          'https://github.com/xch-dev/saga/blob/main/src-tauri/icons/icon.png?raw=true',
         ],
       },
     }).then((client) => {
@@ -201,7 +201,7 @@ export function WalletConnectProvider({ children }: { children: ReactNode }) {
           throw new Error('Pairing topic not found');
         }
 
-        const { methods, events } = approveChiaNamespace(
+        const { methods, events } = approveChikNamespace(
           requiredNamespaces,
           optionalNamespaces,
         );
@@ -212,11 +212,11 @@ export function WalletConnectProvider({ children }: { children: ReactNode }) {
           throw new Error('No active wallet');
         }
 
-        const account = `chia:${network.kind}:${wallet.fingerprint}`;
+        const account = `chik:${network.kind}:${wallet.fingerprint}`;
         const { acknowledged } = await signClient.approve({
           id: proposal.id,
           namespaces: {
-            chia: {
+            chik: {
               accounts: [account],
               methods,
               events,
@@ -602,7 +602,7 @@ function SignMessageDialog({
 
 function SignMessageByAddressDialog({
   params,
-}: CommandDialogProps<'chia_signMessageByAddress'>) {
+}: CommandDialogProps<'chik_signMessageByAddress'>) {
   return (
     <div className='space-y-4 p-4'>
       <div className='space-y-2'>
@@ -619,7 +619,7 @@ function SignMessageByAddressDialog({
 function TakeOfferDialog({
   params,
   onFeeChange,
-}: CommandDialogProps<'chia_takeOffer'>) {
+}: CommandDialogProps<'chik_takeOffer'>) {
   const [offer, setOffer] = useState<OfferSummary | null>(null);
   const [handleNfts, setHandleNfts] = useState<OfferHandleNft[]>([]);
   const { addError } = useErrors();
@@ -654,7 +654,7 @@ function TakeOfferDialog({
 function CreateOfferDialog({
   params,
   onFeeChange,
-}: CommandDialogProps<'chia_createOffer'>) {
+}: CommandDialogProps<'chik_createOffer'>) {
   const walletState = useWalletState();
   // Check if any requested assets are revocable
   const hasRevocableAssets = params.requestAssets?.some(
@@ -726,7 +726,7 @@ function CreateOfferDialog({
 function CancelOfferDialog({
   params,
   onFeeChange,
-}: CommandDialogProps<'chia_cancelOffer'>) {
+}: CommandDialogProps<'chik_cancelOffer'>) {
   const [record, setRecord] = useState<OfferRecord | null>(null);
   const { addError } = useErrors();
 
@@ -763,7 +763,7 @@ function CancelOfferDialog({
   );
 }
 
-function SendDialog({ params, onFeeChange }: CommandDialogProps<'chia_send'>) {
+function SendDialog({ params, onFeeChange }: CommandDialogProps<'chik_send'>) {
   const walletState = useWalletState();
 
   return (
@@ -802,7 +802,7 @@ function SendDialog({ params, onFeeChange }: CommandDialogProps<'chia_send'>) {
   );
 }
 
-function UpdateCatDialog({ params }: CommandDialogProps<'chia_updateCat'>) {
+function UpdateCatDialog({ params }: CommandDialogProps<'chik_updateCat'>) {
   const [token, setToken] = useState<TokenRecord | null | undefined>(undefined);
   const { addError } = useErrors();
   const assetId = normalizeAssetId(params.assetId ?? '');
@@ -874,7 +874,7 @@ function UpdateCatDialog({ params }: CommandDialogProps<'chia_updateCat'>) {
   );
 }
 
-function GetContactsDialog({ params }: CommandDialogProps<'chia_getContacts'>) {
+function GetContactsDialog({ params }: CommandDialogProps<'chik_getContacts'>) {
   const search = params?.search;
 
   return (
@@ -899,7 +899,7 @@ function GetContactsDialog({ params }: CommandDialogProps<'chia_getContacts'>) {
   );
 }
 
-function AddContactDialog({ params }: CommandDialogProps<'chia_addContact'>) {
+function AddContactDialog({ params }: CommandDialogProps<'chik_addContact'>) {
   return (
     <div className='space-y-4 p-4'>
       <div className='rounded-lg bg-amber-50 dark:bg-amber-950 p-4 border border-amber-200 dark:border-amber-800'>
@@ -965,22 +965,22 @@ const COMMAND_COMPONENTS: {
 } = {
   chip0002_signCoinSpends: SignCoinSpendsDialog,
   chip0002_signMessage: SignMessageDialog,
-  chia_takeOffer: TakeOfferDialog,
-  chia_createOffer: CreateOfferDialog,
-  chia_cancelOffer: CancelOfferDialog,
-  chia_send: SendDialog,
-  chia_signMessageByAddress: SignMessageByAddressDialog,
-  chia_updateCat: UpdateCatDialog,
-  chia_getContacts: GetContactsDialog,
-  chia_addContact: AddContactDialog,
+  chik_takeOffer: TakeOfferDialog,
+  chik_createOffer: CreateOfferDialog,
+  chik_cancelOffer: CancelOfferDialog,
+  chik_send: SendDialog,
+  chik_signMessageByAddress: SignMessageByAddressDialog,
+  chik_updateCat: UpdateCatDialog,
+  chik_getContacts: GetContactsDialog,
+  chik_addContact: AddContactDialog,
 };
 
 const COMMANDS_WITH_FEE = new Set<string>([
-  'chia_send',
-  'chia_createOffer',
-  'chia_cancelOffer',
-  'chia_takeOffer',
-  // 'chia_bulkMintNfts',  // not implemented yet, but will require fee override support when it is
+  'chik_send',
+  'chik_createOffer',
+  'chik_cancelOffer',
+  'chik_takeOffer',
+  // 'chik_bulkMintNfts',  // not implemented yet, but will require fee override support when it is
 ]);
 
 const COMMAND_METADATA: Partial<
@@ -1000,31 +1000,31 @@ const COMMAND_METADATA: Partial<
     title: 'Sign Message',
     description: 'Sign a message with your private key',
   },
-  chia_takeOffer: {
+  chik_takeOffer: {
     title: 'Accept Offer',
     description: 'Review and accept the offer',
   },
-  chia_createOffer: {
+  chik_createOffer: {
     title: 'Create Offer',
     description: 'Review and create the offer',
   },
-  chia_cancelOffer: {
+  chik_cancelOffer: {
     title: 'Cancel Offer',
     description: 'Review and cancel the offer',
   },
-  chia_signMessageByAddress: {
+  chik_signMessageByAddress: {
     title: 'Sign Message',
     description: "Sign a message with your address's private key",
   },
-  chia_updateCat: {
+  chik_updateCat: {
     title: 'Update Token',
     description: 'A site suggests how this token is shown in your wallet',
   },
-  chia_getContacts: {
+  chik_getContacts: {
     title: 'Share Address Book',
     description: 'A site wants to read your contacts',
   },
-  chia_addContact: {
+  chik_addContact: {
     title: 'Add Contact',
     description: 'A site suggests a contact for your address book',
   },
@@ -1062,8 +1062,8 @@ function RequestDialog({
 
   // Deleting an offer locally doesn't create a transaction, so there's no fee.
   const isOffChainCancel =
-    method === 'chia_cancelOffer' &&
-    (parsedParams as Params<'chia_cancelOffer'>).offChain === true;
+    method === 'chik_cancelOffer' &&
+    (parsedParams as Params<'chik_cancelOffer'>).offChain === true;
 
   const hasFee = COMMANDS_WITH_FEE.has(method) && !isOffChainCancel;
 

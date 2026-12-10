@@ -1,4 +1,4 @@
-import type { SageAppPackageManifest } from 'sage-system-app-sdk';
+import type { SagaAppPackageManifest } from 'saga-system-app-sdk';
 
 export function formatBytes(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes < 0) return 'Unknown';
@@ -17,6 +17,6 @@ export function formatBytes(bytes: number): string {
   return `${value.toFixed(digits)} ${units[unitIndex]}`;
 }
 
-export function manifestSize(manifest: SageAppPackageManifest): number {
+export function manifestSize(manifest: SagaAppPackageManifest): number {
   return manifest.files.reduce((sum, file) => sum + (file.size ?? 0), 0);
 }

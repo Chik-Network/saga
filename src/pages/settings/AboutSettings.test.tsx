@@ -51,7 +51,7 @@ describe('UpdateSettings', () => {
   it('checks on request when there is no update', () => {
     renderWith({ status: 'up-to-date' });
 
-    expect(screen.getByText('Sage is up to date.')).toBeDefined();
+    expect(screen.getByText('Saga is up to date.')).toBeDefined();
     fireEvent.click(screen.getByRole('button', { name: 'Check Now' }));
 
     expect(updates.checkNow).toHaveBeenCalledTimes(1);
@@ -71,11 +71,11 @@ describe('UpdateSettings', () => {
   it('opens the release page when an update is available', () => {
     const update = {
       version: '0.14.0',
-      url: 'https://github.com/xch-dev/sage/releases/tag/v0.14.0',
+      url: 'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
     };
     renderWith({ status: 'available', update });
 
-    expect(screen.getByText('Sage 0.14.0 is available.')).toBeDefined();
+    expect(screen.getByText('Saga 0.14.0 is available.')).toBeDefined();
     fireEvent.click(screen.getByRole('button', { name: 'View Release' }));
 
     expect(updates.openRelease).toHaveBeenCalledTimes(1);

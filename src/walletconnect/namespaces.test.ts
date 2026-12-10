@@ -1,101 +1,101 @@
 import { describe, expect, it } from 'vitest';
-import { approveChiaNamespace } from './namespaces';
+import { approveChikNamespace } from './namespaces';
 
-const chains = ['chia:mainnet'];
+const chains = ['chik:mainnet'];
 
-describe('approveChiaNamespace', () => {
-  it('approves only the methods Sage implements from a current client', () => {
+describe('approveChikNamespace', () => {
+  it('approves only the methods Saga implements from a current client', () => {
     // WalletConnect 2.x clients move every required namespace into the
     // optional ones before proposing a session.
     expect(
-      approveChiaNamespace(
+      approveChikNamespace(
         {},
         {
-          chia: {
+          chik: {
             chains,
             methods: [
               'chip0002_getAssetBalance',
-              'chia_getWalletBalance',
-              'chia_createOffer',
+              'chik_getWalletBalance',
+              'chik_createOffer',
             ],
             events: [],
           },
         },
       ).methods,
-    ).toEqual(['chip0002_getAssetBalance', 'chia_createOffer']);
+    ).toEqual(['chip0002_getAssetBalance', 'chik_createOffer']);
   });
 
-  it('approves only the optional methods Sage implements', () => {
+  it('approves only the optional methods Saga implements', () => {
     expect(
-      approveChiaNamespace(
-        { chia: { chains, methods: ['chip0002_getAssetBalance'], events: [] } },
+      approveChikNamespace(
+        { chik: { chains, methods: ['chip0002_getAssetBalance'], events: [] } },
         {
-          chia: {
+          chik: {
             chains,
-            methods: ['chia_getNfts', 'chia_notAMethod', 'toString'],
+            methods: ['chik_getNfts', 'chik_notAMethod', 'toString'],
             events: [],
           },
         },
       ).methods,
-    ).toEqual(['chip0002_getAssetBalance', 'chia_getNfts']);
+    ).toEqual(['chip0002_getAssetBalance', 'chik_getNfts']);
   });
 
-  it('approves every required method, even one Sage lacks', () => {
+  it('approves every required method, even one Saga lacks', () => {
     // The WalletConnect client refuses an approval missing a required method.
     expect(
-      approveChiaNamespace(
+      approveChikNamespace(
         {
-          chia: {
+          chik: {
             chains,
-            methods: ['chia_notAMethod', 'chip0002_chainId'],
+            methods: ['chik_notAMethod', 'chip0002_chainId'],
             events: ['chainChanged'],
           },
         },
         {},
       ),
     ).toEqual({
-      methods: ['chia_notAMethod', 'chip0002_chainId'],
+      methods: ['chik_notAMethod', 'chip0002_chainId'],
       events: ['chainChanged'],
     });
   });
 
   it('lists a method asked for twice once', () => {
     expect(
-      approveChiaNamespace(
-        { chia: { chains, methods: ['chia_getNfts'], events: [] } },
-        { chia: { chains, methods: ['chia_getNfts'], events: [] } },
+      approveChikNamespace(
+        { chik: { chains, methods: ['chik_getNfts'], events: [] } },
+        { chik: { chains, methods: ['chik_getNfts'], events: [] } },
       ).methods,
-    ).toEqual(['chia_getNfts']);
+    ).toEqual(['chik_getNfts']);
   });
 
   it('filters a proposal with only optional methods', () => {
     expect(
-      approveChiaNamespace(
+      approveChikNamespace(
         {},
         {
-          chia: {
-            chains: ['chia:testnet'],
-            methods: ['chia_getAddress', 'chia_notAMethod'],
+          chik: {
+            chains: ['chik:testnet'],
+            methods: ['chik_getAddress', 'chik_notAMethod'],
             events: ['chainChanged'],
           },
         },
       ),
-    ).toEqual({ methods: ['chia_getAddress'], events: [] });
+    ).toEqual({ methods: ['chik_getAddress'], events: [] });
   });
 
-  it('rejects a proposal without a chia namespace', () => {
+  it('rejects a proposal without a chik namespace', () => {
     expect(() =>
-      approveChiaNamespace(
+      approveChikNamespace(
         { eip155: { chains: ['eip155:1'], methods: [], events: [] } },
         undefined,
       ),
-    ).toThrow('Missing required chia namespace');
+    ).toThrow('Missing required chik namespace');
   });
 
-  it('rejects a chain Sage does not support', () => {
+  it('rejects a chain Saga does not support', () => {
     expect(() =>
-      approveChiaNamespace(
-        { chia: { chains: ['chia:other'], methods: [], events: [] } },
+      approveChikNamespace(
+        { chik: { chains: ['chik:other'], methods: [], events: [] } },
         {},
       ),
     ).toThrow('Chain not supported');

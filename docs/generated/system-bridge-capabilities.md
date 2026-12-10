@@ -4,7 +4,7 @@
 
 **List app runtimes**
 
-Allows the system app to inspect running Sage app runtimes.
+Allows the system app to inspect running Saga app runtimes.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -18,7 +18,7 @@ Allows the system app to inspect running Sage app runtimes.
 
 **Focus taskbar app runtime**
 
-Allows the system app to focus running Sage taskbar app runtime.
+Allows the system app to focus running Saga taskbar app runtime.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -32,7 +32,7 @@ Allows the system app to focus running Sage taskbar app runtime.
 
 **Hide app runtime**
 
-Allows the system app to hide running Sage app runtime.
+Allows the system app to hide running Saga app runtime.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -46,7 +46,7 @@ Allows the system app to hide running Sage app runtime.
 
 **Kill app runtime**
 
-Allows the system app to stop running Sage app runtime.
+Allows the system app to stop running Saga app runtime.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -60,7 +60,7 @@ Allows the system app to stop running Sage app runtime.
 
 **Get active runtime**
 
-Allows the system app to retrieve the currently active Sage app runtime.
+Allows the system app to retrieve the currently active Saga app runtime.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -74,7 +74,7 @@ Allows the system app to retrieve the currently active Sage app runtime.
 
 **Observe runtime changes**
 
-Allows the system app to receive events when Sage app runtimes change.
+Allows the system app to receive events when Saga app runtimes change.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -88,7 +88,7 @@ Allows the system app to receive events when Sage app runtimes change.
 
 **Observe active runtime changes**
 
-Allows the system app to receive events when the active Sage app runtime changes.
+Allows the system app to receive events when the active Saga app runtime changes.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -130,7 +130,7 @@ Allows the system app to close its own runtime.
 
 **Read capability definitions**
 
-Allows the system app to read Sage capability definitions.
+Allows the system app to read Saga capability definitions.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -186,7 +186,7 @@ Allows the system app to preview URL and ZIP app installations.
 
 **Install apps**
 
-Allows the system app to install Sage apps after review.
+Allows the system app to install Saga apps after review.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -200,7 +200,7 @@ Allows the system app to install Sage apps after review.
 
 **Read app update review context**
 
-Allows the system app to read update information for installed Sage apps.
+Allows the system app to read update information for installed Saga apps.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -214,7 +214,7 @@ Allows the system app to read update information for installed Sage apps.
 
 **Apply app updates**
 
-Allows the system app to download and apply approved Sage app updates.
+Allows the system app to download and apply approved Saga app updates.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -228,7 +228,7 @@ Allows the system app to download and apply approved Sage app updates.
 
 **Observe listed apps changes**
 
-Allows the system app to receive events when installed/listed Sage apps change.
+Allows the system app to receive events when installed/listed Saga apps change.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -312,7 +312,7 @@ Allows the system app to retrieve details to send donation.
 
 **Read sandbox state**
 
-Allows the system app to read Sage app sandbox test state.
+Allows the system app to read Saga app sandbox test state.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -326,7 +326,7 @@ Allows the system app to read Sage app sandbox test state.
 
 **Re-run sandbox tests**
 
-Allows the system app to re-run Sage app sandbox tests.
+Allows the system app to re-run Saga app sandbox tests.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |
@@ -354,7 +354,7 @@ Allows the system app to receive events when sandbox test state changes.
 
 **List wallets**
 
-Allows the system app to list wallets available in Sage.
+Allows the system app to list wallets available in Saga.
 
 | Flag                      | Value   |
 | ------------------------- | ------- |

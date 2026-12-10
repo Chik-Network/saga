@@ -17,8 +17,8 @@ describe('resetViewPreferences', () => {
   it('removes the view preferences and leaves other settings alone', () => {
     window.localStorage.setItem(TOKEN_SORT_STORAGE_KEY, '"balance"');
     window.localStorage.setItem(SIDEBAR_COLLAPSED_STORAGE_KEY, 'true');
-    window.localStorage.setItem('sage-fiat-currency', '"EUR"');
-    window.localStorage.setItem('sage-price-lookups', 'false');
+    window.localStorage.setItem('saga-fiat-currency', '"EUR"');
+    window.localStorage.setItem('saga-price-lookups', 'false');
 
     resetViewPreferences();
 
@@ -26,8 +26,8 @@ describe('resetViewPreferences', () => {
     expect(
       window.localStorage.getItem(SIDEBAR_COLLAPSED_STORAGE_KEY),
     ).toBeNull();
-    expect(window.localStorage.getItem('sage-fiat-currency')).toBe('"EUR"');
-    expect(window.localStorage.getItem('sage-price-lookups')).toBe('false');
+    expect(window.localStorage.getItem('saga-fiat-currency')).toBe('"EUR"');
+    expect(window.localStorage.getItem('saga-price-lookups')).toBe('false');
   });
 
   it('puts mounted preferences back to their defaults', () => {

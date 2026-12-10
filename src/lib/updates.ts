@@ -1,4 +1,4 @@
-import { sageLatestReleaseApiUrl, sageReleasePageUrl } from '@/lib/urls';
+import { sagaLatestReleaseApiUrl, sagaReleasePageUrl } from '@/lib/urls';
 
 const REQUEST_TIMEOUT_MS = 15_000;
 
@@ -43,13 +43,13 @@ export function isNewerVersion(latest: string, current: string): boolean {
   return a.prerelease === null && b.prerelease !== null;
 }
 
-/** Asks GitHub for Sage's latest release. */
+/** Asks GitHub for Saga's latest release. */
 export async function fetchLatestRelease(): Promise<LatestRelease> {
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS);
 
   try {
-    const response = await fetch(sageLatestReleaseApiUrl, {
+    const response = await fetch(sagaLatestReleaseApiUrl, {
       headers: { Accept: 'application/vnd.github+json' },
       signal: controller.signal,
     });
@@ -69,10 +69,10 @@ export async function fetchLatestRelease(): Promise<LatestRelease> {
     }
 
     // The page is built from the tag rather than taken from the response, so the app only ever
-    // opens Sage's own releases page.
+    // opens Saga's own releases page.
     return {
       version: tag.replace(/^v/, ''),
-      url: sageReleasePageUrl(tag),
+      url: sagaReleasePageUrl(tag),
     };
   } finally {
     clearTimeout(timeout);

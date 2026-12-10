@@ -139,7 +139,7 @@ export function useNftData(params: NftDataParams) {
             const minterDids: DidRecord[] = uniqueMinterDids.did_ids.map(
               (did) =>
                 createDefaultDidRecord(
-                  `${did.replace('did:chia:', '').slice(0, 16)}...`,
+                  `${did.replace('did:chik:', '').slice(0, 16)}...`,
                   did,
                 ),
             );

@@ -108,7 +108,7 @@ describe('groupSentAssets', () => {
     ]);
 
     expect(groups).toEqual([
-      { badge: 'Chia', total: xchTotal, recipients: ['alice', 'bob'] },
+      { badge: 'Chik', total: xchTotal, recipients: ['alice', 'bob'] },
       { badge: 'CAT Token', total: catTotal, recipients: ['alice', 'bob'] },
     ]);
   });
@@ -141,7 +141,7 @@ describe('groupSentAssets', () => {
     ]);
 
     expect(groups).toEqual([
-      { badge: 'Chia', total: '1 XCH', recipients: ['alice'] },
+      { badge: 'Chik', total: '1 XCH', recipients: ['alice'] },
     ]);
   });
 
@@ -155,7 +155,7 @@ describe('groupSentAssets', () => {
     ]);
 
     expect(groups).toEqual([
-      { badge: 'Chia', total: '1 XCH', recipients: ['Permanently Burned'] },
+      { badge: 'Chik', total: '1 XCH', recipients: ['Permanently Burned'] },
     ]);
   });
 
@@ -169,7 +169,7 @@ describe('groupSentAssets', () => {
     ]);
 
     expect(groups.map((group) => group.badge)).toEqual([
-      'Chia',
+      'Chik',
       'CAT Token',
       'NFT',
     ]);

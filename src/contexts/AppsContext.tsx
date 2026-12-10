@@ -13,31 +13,31 @@ import { getCurrentWindow } from '@tauri-apps/api/window';
 import {
   type AppLaunchGateResult,
   commands,
-  type ListedSageAppView,
-  type SageAppRuntimeRecordView,
+  type ListedSagaAppView,
+  type SagaAppRuntimeRecordView,
   type SandboxStateView,
-  type SystemSageAppView,
-  type UserSageAppView,
+  type SystemSagaAppView,
+  type UserSagaAppView,
 } from '@/bindings';
 
-type UserInstalledEntry = { kind: 'user' } & UserSageAppView;
-type SystemInstalledEntry = { kind: 'system' } & SystemSageAppView;
+type UserInstalledEntry = { kind: 'user' } & UserSagaAppView;
+type SystemInstalledEntry = { kind: 'system' } & SystemSagaAppView;
 type InstalledEntry = UserInstalledEntry | SystemInstalledEntry;
 
-const SAGE_RUNTIME_EVENT_NAME = 'apps:runtime-event';
+const SAGA_RUNTIME_EVENT_NAME = 'apps:runtime-event';
 
 export type PendingUpdateStatusView =
   | { kind: 'none' }
   | { kind: 'readyToApply'; manifestHash: string }
   | { kind: 'requiresReview'; manifestHash: string }
   | {
-      kind: 'requiresNewerSage';
+      kind: 'requiresNewerSaga';
       manifestHash: string;
       currentVersion: string;
       minimumVersion: string;
     }
   | {
-      kind: 'untestedNewerSage';
+      kind: 'untestedNewerSaga';
       manifestHash: string;
       currentVersion: string;
       testedMaxVersion: string;
@@ -46,7 +46,7 @@ export type PendingUpdateStatusView =
 interface RuntimeManagerRuntimesChangedEvent {
   type: 'runtimeManager.runtimesChanged';
   payload: {
-    runtimes: SageAppRuntimeRecordView[];
+    runtimes: SagaAppRuntimeRecordView[];
   };
 }
 
@@ -62,7 +62,7 @@ interface ActiveTaskbarRuntimeChangedEvent {
 interface ListedAppsChangedEvent {
   type: 'appRegistry.listedAppsChanged';
   payload: {
-    apps: ListedSageAppView[];
+    apps: ListedSagaAppView[];
   };
 }
 
@@ -81,7 +81,7 @@ interface PendingUpdateChangedEvent {
   };
 }
 
-type SageRuntimeEvent =
+type SagaRuntimeEvent =
   | RuntimeManagerRuntimesChangedEvent
   | ActiveTaskbarRuntimeChangedEvent
   | ListedAppsChangedEvent
@@ -94,9 +94,9 @@ type ActiveTaskbarRuntime = {
 } | null;
 
 interface AppsContextValue {
-  apps: ListedSageAppView[];
-  runtimes: SageAppRuntimeRecordView[];
-  taskbarRuntimes: SageAppRuntimeRecordView[];
+  apps: ListedSagaAppView[];
+  runtimes: SagaAppRuntimeRecordView[];
+  taskbarRuntimes: SagaAppRuntimeRecordView[];
   loading: boolean;
   error: string | null;
   busyAppIds: Record<string, boolean>;
@@ -104,15 +104,15 @@ interface AppsContextValue {
   sandboxState: SandboxStateView | null;
   launchGatesByAppId: Record<string, AppLaunchGateResult>;
 
-  getApp: (appId: string) => UserSageAppView | undefined;
+  getApp: (appId: string) => UserSagaAppView | undefined;
   getListedApp: (appId: string) => InstalledEntry | undefined;
   getLaunchGate: (appId: string) => AppLaunchGateResult | null;
-  getTaskbarRuntime: (appId: string) => SageAppRuntimeRecordView | null;
+  getTaskbarRuntime: (appId: string) => SagaAppRuntimeRecordView | null;
 
   refresh: () => Promise<void>;
   refreshInstalledApps: () => Promise<void>;
   refreshRuntimes: () => Promise<void>;
-  refreshLaunchGates: (listed: ListedSageAppView[]) => Promise<void>;
+  refreshLaunchGates: (listed: ListedSagaAppView[]) => Promise<void>;
   setBusy: (appId: string, busy: boolean) => void;
 
   uninstallApp: (appId: string) => Promise<void>;
@@ -133,7 +133,7 @@ function formatError(err: unknown): string {
   }
 }
 
-function isInstalledEntry(entry: ListedSageAppView): entry is InstalledEntry {
+function isInstalledEntry(entry: ListedSagaAppView): entry is InstalledEntry {
   return entry.kind === 'user' || entry.kind === 'system';
 }
 
@@ -141,27 +141,27 @@ function installedAppId(app: InstalledEntry): string {
   return app.common.identity.id;
 }
 
-function runtimeAppId(runtime: SageAppRuntimeRecordView): string {
+function runtimeAppId(runtime: SagaAppRuntimeRecordView): string {
   return runtime.app.common.identity.id;
 }
 
 function isUserListedApp(
-  entry: ListedSageAppView,
-): entry is { kind: 'user' } & UserSageAppView {
+  entry: ListedSagaAppView,
+): entry is { kind: 'user' } & UserSagaAppView {
   return entry.kind === 'user';
 }
 
-function isTaskbarRuntime(runtime: SageAppRuntimeRecordView): boolean {
+function isTaskbarRuntime(runtime: SagaAppRuntimeRecordView): boolean {
   return runtime.presentation.kind === 'Taskbar';
 }
 
 export function AppsProvider({ children }: { children: ReactNode }) {
-  const [apps, setApps] = useState<ListedSageAppView[]>([]);
-  const appsRef = useRef<ListedSageAppView[]>([]);
+  const [apps, setApps] = useState<ListedSagaAppView[]>([]);
+  const appsRef = useRef<ListedSagaAppView[]>([]);
 
-  const [runtimes, setRuntimes] = useState<SageAppRuntimeRecordView[]>([]);
+  const [runtimes, setRuntimes] = useState<SagaAppRuntimeRecordView[]>([]);
   const [taskbarRuntimes, setTaskbarRuntimes] = useState<
-    SageAppRuntimeRecordView[]
+    SagaAppRuntimeRecordView[]
   >([]);
   const [activeTaskbarRuntime, setActiveTaskbarRuntime] =
     useState<ActiveTaskbarRuntime>(null);
@@ -197,7 +197,7 @@ export function AppsProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const refreshLaunchGates = useCallback(
-    async (listed: ListedSageAppView[]) => {
+    async (listed: ListedSagaAppView[]) => {
       const installed = listed.filter(isInstalledEntry);
 
       const results = await Promise.allSettled(
@@ -261,8 +261,8 @@ export function AppsProvider({ children }: { children: ReactNode }) {
 
     const setup = async () => {
       try {
-        unsubscribe = await listen<SageRuntimeEvent>(
-          SAGE_RUNTIME_EVENT_NAME,
+        unsubscribe = await listen<SagaRuntimeEvent>(
+          SAGA_RUNTIME_EVENT_NAME,
           (event) => {
             if (isCancelled) return;
 
@@ -388,9 +388,9 @@ export function AppsProvider({ children }: { children: ReactNode }) {
   );
 
   const getApp = useCallback(
-    (appId: string): UserSageAppView | undefined => {
+    (appId: string): UserSagaAppView | undefined => {
       return apps.find(
-        (item): item is { kind: 'user' } & UserSageAppView =>
+        (item): item is { kind: 'user' } & UserSagaAppView =>
           isUserListedApp(item) && item.common.identity.id === appId,
       );
     },

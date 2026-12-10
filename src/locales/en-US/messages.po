@@ -18,8 +18,8 @@ msgstr ""
 #~ msgstr "(connecting...)"
 
 #: src/components/dialogs/ViewOfferDialog.tsx:36
-msgid "(Dexie, OfferCo.de, chia-offer.com URLs are supported)"
-msgstr "(Dexie, OfferCo.de, chia-offer.com URLs are supported)"
+msgid "(Dexie, OfferCo.de, chik-offer.com URLs are supported)"
+msgstr "(Dexie, OfferCo.de, chik-offer.com URLs are supported)"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:461
 msgid "(for each offer)"
@@ -816,8 +816,8 @@ msgid "Check if an address is owned by this wallet."
 msgstr "Check if an address is owned by this wallet."
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:229
-msgid "Chia"
-msgstr "Chia"
+msgid "Chik"
+msgstr "Chik"
 
 #: src/pages/CreateWallet.tsx:187
 #: src/pages/ImportWallet.tsx:158
@@ -3062,8 +3062,8 @@ msgstr "Once issued, this token will appear in your wallet. You can then send it
 
 #: src/components/confirmations/TokenConfirmation.tsx:156
 #: src/pages/IssueToken.tsx:193
-msgid "Only issue a revocable CAT if you understand the risks. Sage cannot revoke it; revocation currently requires external tools."
-msgstr "Only issue a revocable CAT if you understand the risks. Sage cannot revoke it; revocation currently requires external tools."
+msgid "Only issue a revocable CAT if you understand the risks. Saga cannot revoke it; revocation currently requires external tools."
+msgstr "Only issue a revocable CAT if you understand the risks. Saga cannot revoke it; revocation currently requires external tools."
 
 #: src/components/OptionColumns.tsx:183
 #: src/components/TokenColumns.tsx:169
@@ -4565,8 +4565,8 @@ msgid "These options will be permanently deleted by sending them to the burn add
 msgstr "These options will be permanently deleted by sending them to the burn address. The underlying asset will still be returned to the minter, but only after the option expires."
 
 #: src/components/confirmations/OptionConfirmation.tsx:47
-msgid "These options will be transferred to the address below. Please note that only Sage supports option contracts at this time."
-msgstr "These options will be transferred to the address below. Please note that only Sage supports option contracts at this time."
+msgid "These options will be transferred to the address below. Please note that only Saga supports option contracts at this time."
+msgstr "These options will be transferred to the address below. Please note that only Saga supports option contracts at this time."
 
 #: src/components/confirmations/DidConfirmation.tsx:54
 msgid "These profiles will be normalized to ensure they are in a consistent state."
@@ -4671,8 +4671,8 @@ msgid "This option will be permanently deleted by sending it to the burn address
 msgstr "This option will be permanently deleted by sending it to the burn address. The underlying asset will still be returned to the minter, but only after the option expires."
 
 #: src/components/confirmations/OptionConfirmation.tsx:52
-msgid "This option will be transferred to the address below. Please note that only Sage supports option contracts at this time."
-msgstr "This option will be transferred to the address below. Please note that only Sage supports option contracts at this time."
+msgid "This option will be transferred to the address below. Please note that only Saga supports option contracts at this time."
+msgstr "This option will be transferred to the address below. Please note that only Saga supports option contracts at this time."
 
 #: src/components/confirmations/CreateProfileConfirmation.tsx:32
 msgid "This profile will be created on the blockchain."
@@ -4779,8 +4779,8 @@ msgid "This will make your offer(s) immediately public and takeable on {marketpl
 msgstr "This will make your offer(s) immediately public and takeable on {marketplaceName}."
 
 #: src/pages/DidList.tsx:412
-msgid "This will modify the profile's recovery info to be compatible with the Chia reference wallet."
-msgstr "This will modify the profile's recovery info to be compatible with the Chia reference wallet."
+msgid "This will modify the profile's recovery info to be compatible with the Chik reference wallet."
+msgstr "This will modify the profile's recovery info to be compatible with the Chik reference wallet."
 
 #: src/components/NftCard.tsx:715
 msgid "This will permanently delete the NFT by sending it to the burn address."
@@ -5370,8 +5370,8 @@ msgid "View {name} token details"
 msgstr "View {name} token details"
 
 #: src/components/TokenColumns.tsx:70
-#~ msgid "View Chia token details"
-#~ msgstr "View Chia token details"
+#~ msgid "View Chik token details"
+#~ msgstr "View Chik token details"
 
 #: src/components/AssetCoin.tsx:29
 #~ msgid "View coin {0} on Spacescan.io"
@@ -5603,8 +5603,8 @@ msgid "You are creating a new profile. This will generate a decentralized identi
 msgstr "You are creating a new profile. This will generate a decentralized identifier (DID) that can be used to associate NFTs and other digital assets with your identity."
 
 #: src/components/confirmations/TokenConfirmation.tsx:85
-msgid "You are issuing a new token. This will create a CAT (Chia Asset Token) that can be sent to other users and traded on exchanges."
-msgstr "You are issuing a new token. This will create a CAT (Chia Asset Token) that can be sent to other users and traded on exchanges."
+msgid "You are issuing a new token. This will create a CAT (Chik Asset Token) that can be sent to other users and traded on exchanges."
+msgstr "You are issuing a new token. This will create a CAT (Chik Asset Token) that can be sent to other users and traded on exchanges."
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:57
 msgid "You are minting a new option contract. This will lock up the underlying funds until the expiration, or until the current owner chooses to exercise it."

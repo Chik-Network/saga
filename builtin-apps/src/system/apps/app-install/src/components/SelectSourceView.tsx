@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { SystemModalShell } from 'sage-app-ui';
-import { formatSageError } from 'sage-system-app-sdk';
+import { SystemModalShell } from 'saga-app-ui';
+import { formatSagaError } from 'saga-system-app-sdk';
 import { closeSelf, previewUrl, selectAndPreviewZip } from '../api';
 import type { InstallSource } from '../types';
 
@@ -20,7 +20,7 @@ export function SelectSourceView({
     try {
       onReview(await previewUrl(urlInput.trim()));
     } catch (err) {
-      setError(formatSageError(err));
+      setError(formatSagaError(err));
     } finally {
       setWorking(false);
     }
@@ -34,7 +34,7 @@ export function SelectSourceView({
       const source = await selectAndPreviewZip();
       if (source) onReview(source);
     } catch (err) {
-      setError(formatSageError(err));
+      setError(formatSagaError(err));
     } finally {
       setWorking(false);
     }

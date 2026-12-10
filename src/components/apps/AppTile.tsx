@@ -1,10 +1,10 @@
-import type { SageAppView } from '@/bindings';
+import type { SagaAppView } from '@/bindings';
 import type { SandboxLaunchDecision } from '@/lib/apps/sandboxPolicy';
 import { AppIcon } from '@/components/apps/AppIcon.tsx';
 import React from 'react';
 
 interface Props {
-  app: SageAppView;
+  app: SagaAppView;
   launchDecision: SandboxLaunchDecision;
   onOpen: () => void;
   onContextMenu: (event: React.MouseEvent<HTMLDivElement>) => void;

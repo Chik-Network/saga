@@ -1,6 +1,6 @@
-# Sage AppsLaunchpad — Quick Start (WIP)
+# Saga AppsLaunchpad — Quick Start (WIP)
 
-This is the fastest way to get a basic Sage App running.
+This is the fastest way to get a basic Saga App running.
 
 > ⚠️ WIP: APIs are mostly stable, but expect small changes.
 
@@ -13,7 +13,7 @@ Right now the SDK is local:
 ```json
 {
   "dependencies": {
-    "sage-app-sdk": "file:../sage/packages/sage-app-sdk"
+    "saga-app-sdk": "file:../saga/packages/saga-app-sdk"
   }
 }
 ```
@@ -26,15 +26,15 @@ npm install
 
 ---
 
-## 2. Create `sage-manifest.json`
+## 2. Create `saga-manifest.json`
 
 Copy the template from the example app:
-https://github.com/Hadamcik/sage-permission-probe
+https://github.com/Hadamcik/saga-permission-probe
 
 Place it in your project root:
 
 ```
-sage-manifest.json
+saga-manifest.json
 ```
 
 Edit:
@@ -63,12 +63,12 @@ Output should go to:
 
 ## 4. Finalize manifest
 
-Generate the final manifest used by Sage:
+Generate the final manifest used by Saga:
 
 ```json
 {
   "scripts": {
-    "sage:finalize": "sage-app finalize-manifest --source ./sage-manifest.json --dist ./dist"
+    "saga:finalize": "saga-app finalize-manifest --source ./saga-manifest.json --dist ./dist"
   }
 }
 ```
@@ -76,7 +76,7 @@ Generate the final manifest used by Sage:
 Run:
 
 ```bash
-npm run sage:finalize
+npm run saga:finalize
 ```
 
 To omit files that are not individually downloadable from the deployed app URL, add
@@ -86,7 +86,7 @@ Cloudflare Pages deployment can omit its control files along with source maps:
 ```json
 {
   "scripts": {
-    "sage:finalize": "sage-app finalize-manifest --source ./sage-manifest.json --dist ./dist --exclude _headers --exclude _redirects --exclude \"**/*.map\""
+    "saga:finalize": "saga-app finalize-manifest --source ./saga-manifest.json --dist ./dist --exclude _headers --exclude _redirects --exclude \"**/*.map\""
   }
 }
 ```
@@ -96,9 +96,9 @@ manifest.
 
 ---
 
-## 5. Load into Sage
+## 5. Load into Saga
 
-Install into Sage using URL where your app is running and final `/sage-manifest.json` is accessible.
+Install into Saga using URL where your app is running and final `/saga-manifest.json` is accessible.
 
 ---
 
@@ -119,7 +119,7 @@ These define:
 
 Full working example:
 
-https://github.com/Hadamcik/sage-permission-probe
+https://github.com/Hadamcik/saga-permission-probe
 
 ---
 

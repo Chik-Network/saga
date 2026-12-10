@@ -12,7 +12,7 @@ ALTER TABLE nfts ADD COLUMN metadata_updater_kind INTEGER NOT NULL DEFAULT 2;
  * The owner-editable display name (`dn`) from XCHandles metadata. This is a display value
  * and lookup hint only, and doesn't prove ownership of a handle.
  *
- * It's backfilled for existing NFTs by the version 2 Rust migration, since parsing it requires CLVM.
+ * It's backfilled for existing NFTs by the version 2 Rust migration, since parsing it requires CLVK.
  */
 ALTER TABLE nfts ADD COLUMN display_name TEXT;
 

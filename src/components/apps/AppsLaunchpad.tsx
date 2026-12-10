@@ -9,9 +9,9 @@ import {
 import { formatSandboxLaunchDecision } from '@/lib/apps/sandboxPolicy';
 import {
   commands,
-  ListedSageAppView,
-  SystemSageAppView,
-  UserSageAppView,
+  ListedSagaAppView,
+  SystemSagaAppView,
+  UserSagaAppView,
 } from '@/bindings.ts';
 import { useApps } from '@/contexts/AppsContext.tsx';
 import { Plus, TriangleAlert } from 'lucide-react';
@@ -21,10 +21,10 @@ import { AppTile } from '@/components/apps/AppTile';
 import { formatAppError } from '@/lib/apps/formatAppError.ts';
 import { openAppPermissionsReview } from '@/lib/apps/openAppUpdate.ts';
 
-type UserInstalledEntry = { kind: 'user' } & UserSageAppView;
-type SystemInstalledEntry = { kind: 'system' } & SystemSageAppView;
+type UserInstalledEntry = { kind: 'user' } & UserSagaAppView;
+type SystemInstalledEntry = { kind: 'system' } & SystemSagaAppView;
 type InstalledEntry = UserInstalledEntry | SystemInstalledEntry;
-type CorruptedEntry = Extract<ListedSageAppView, { kind: 'corrupted' }>;
+type CorruptedEntry = Extract<ListedSagaAppView, { kind: 'corrupted' }>;
 
 type AppContextMenuState = {
   app: InstalledEntry;
@@ -32,7 +32,7 @@ type AppContextMenuState = {
   y: number;
 } | null;
 
-function isInstalledEntry(entry: ListedSageAppView): entry is InstalledEntry {
+function isInstalledEntry(entry: ListedSagaAppView): entry is InstalledEntry {
   return entry.kind === 'user' || entry.kind === 'system';
 }
 
@@ -42,7 +42,7 @@ function isUserInstalledEntry(
   return entry.kind === 'user';
 }
 
-function isCorruptedEntry(entry: ListedSageAppView): entry is CorruptedEntry {
+function isCorruptedEntry(entry: ListedSagaAppView): entry is CorruptedEntry {
   return entry.kind === 'corrupted';
 }
 
@@ -177,7 +177,7 @@ export function AppsLaunchpad() {
           allowed: true,
           warning: false,
           title: 'System app',
-          description: 'System apps are managed by Sage.',
+          description: 'System apps are managed by Saga.',
         }
       : formatSandboxLaunchDecision(
           getLaunchGate(contextMenu.app.common.identity.id),
@@ -388,7 +388,7 @@ export function AppsLaunchpad() {
         <div>
           <h1 className='text-2xl font-semibold tracking-tight'>Apps</h1>
           <p className='text-sm text-muted-foreground'>
-            Launch and manage installed Sage apps.
+            Launch and manage installed Saga apps.
           </p>
         </div>
 
@@ -466,7 +466,7 @@ export function AppsLaunchpad() {
           <Alert className='mb-6'>
             <AlertTitle>No apps installed</AlertTitle>
             <AlertDescription>
-              Install a Sage app package to get started.
+              Install a Saga app package to get started.
             </AlertDescription>
           </Alert>
         ) : null}
@@ -483,7 +483,7 @@ export function AppsLaunchpad() {
                         allowed: true,
                         warning: false,
                         title: 'System app',
-                        description: 'System apps are managed by Sage.',
+                        description: 'System apps are managed by Saga.',
                       }
                     : formatSandboxLaunchDecision(
                         getLaunchGate(app.common.identity.id),

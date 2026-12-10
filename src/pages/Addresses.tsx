@@ -147,7 +147,7 @@ export default function Addresses() {
                   {isWatchOnly ? (
                     <Trans>
                       The first address this wallet watches. Funds sent here
-                      can&apos;t be spent from Sage.
+                      can&apos;t be spent from Saga.
                     </Trans>
                   ) : (
                     <Trans>

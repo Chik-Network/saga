@@ -1,7 +1,7 @@
 {
-  "productName": "Sage",
+  "productName": "Saga",
   "version": "0.14.0",
-  "identifier": "com.rigidnetwork.sage",
+  "identifier": "com.rigidnetwork.saga",
   "build": {
     "frontendDist": "../dist",
     "devUrl": "http://localhost:1420",
@@ -13,7 +13,7 @@
     "windows": [
       {
         "create": false,
-        "title": "Sage",
+        "title": "Saga",
         "width": 1150,
         "height": 750,
         "resizable": true,

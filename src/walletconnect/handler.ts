@@ -41,12 +41,12 @@ export interface HandlerContext {
 const SIGNING_COMMANDS = new Set<WalletConnectCommand>([
   'chip0002_signCoinSpends',
   'chip0002_signMessage',
-  'chia_createOffer',
-  'chia_takeOffer',
-  'chia_cancelOffer',
-  'chia_send',
-  'chia_signMessageByAddress',
-  'chia_bulkMintNfts',
+  'chik_createOffer',
+  'chik_takeOffer',
+  'chik_cancelOffer',
+  'chik_send',
+  'chik_signMessageByAddress',
+  'chik_bulkMintNfts',
 ]);
 
 export const handleCommand = async (
@@ -56,7 +56,7 @@ export const handleCommand = async (
 ) => {
   // Cancelling an offer off-chain only deletes it locally, so nothing is signed.
   const isOffChainCancel =
-    command === 'chia_cancelOffer' &&
+    command === 'chik_cancelOffer' &&
     (params as { offChain?: unknown } | null)?.offChain === true;
 
   if (
@@ -88,38 +88,38 @@ export const handleCommand = async (
       return await handleSignMessage(parseCommand(command, params), context);
     case 'chip0002_sendTransaction':
       return await handleSendTransaction(parseCommand(command, params));
-    case 'chia_createOffer':
+    case 'chik_createOffer':
       return await handleCreateOffer(parseCommand(command, params), context);
-    case 'chia_takeOffer':
+    case 'chik_takeOffer':
       return await handleTakeOffer(parseCommand(command, params), context);
-    case 'chia_cancelOffer':
+    case 'chik_cancelOffer':
       return await handleCancelOffer(parseCommand(command, params), context);
-    case 'chia_getNfts':
+    case 'chik_getNfts':
       return await handleGetNfts(parseCommand(command, params));
-    case 'chia_getWalletBalances':
+    case 'chik_getWalletBalances':
       return await handleGetWalletBalances(parseCommand(command, params));
-    case 'chia_send':
+    case 'chik_send':
       return await handleSend(parseCommand(command, params), context);
-    case 'chia_getAddress':
+    case 'chik_getAddress':
       return await handleGetAddress();
-    case 'chia_signMessageByAddress':
+    case 'chik_signMessageByAddress':
       return await handleSignMessageByAddress(
         parseCommand(command, params),
         context,
       );
-    case 'chia_bulkMintNfts':
+    case 'chik_bulkMintNfts':
       return await handleBulkMintNfts(parseCommand(command, params), context);
-    case 'chia_updateCat':
+    case 'chik_updateCat':
       return await handleUpdateCat(parseCommand(command, params));
-    case 'chia_resolveHandle':
+    case 'chik_resolveHandle':
       return await handleResolveHandle(parseCommand(command, params));
-    case 'chia_getHandle':
+    case 'chik_getHandle':
       return await handleGetHandle(parseCommand(command, params));
-    case 'chia_getOwnedHandles':
+    case 'chik_getOwnedHandles':
       return await handleGetOwnedHandles(parseCommand(command, params));
-    case 'chia_getContacts':
+    case 'chik_getContacts':
       return await handleGetContacts(parseCommand(command, params));
-    case 'chia_addContact':
+    case 'chik_addContact':
       return await handleAddContact(parseCommand(command, params));
     default:
       throw new Error(`Unknown command: ${command}`);

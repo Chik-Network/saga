@@ -69,7 +69,7 @@ describe('UpdateProvider', () => {
     await waitFor(() => expect(result.current.status).toBe('available'));
     expect(result.current.update).toEqual({
       version: '0.14.0',
-      url: 'https://github.com/xch-dev/sage/releases/tag/v0.14.0',
+      url: 'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
     });
   });
 
@@ -197,7 +197,7 @@ describe('UpdateProvider', () => {
     act(() => result.current.openRelease());
 
     expect(openUrl).toHaveBeenCalledWith(
-      'https://github.com/xch-dev/sage/releases/tag/v0.14.0',
+      'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
     );
     expect(hideUpdateToast).toHaveBeenCalledWith('0.14.0');
     expect(storedNotifiedVersion()).toBe('0.14.0');

@@ -203,12 +203,12 @@ importers:
       react-toastify:
         specifier: ^11.2.0
         version: 11.2.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      sage-app-sdk:
+      saga-app-sdk:
         specifier: workspace:*
-        version: link:packages/sage-app-sdk
-      sage-app-ui:
+        version: link:packages/saga-app-sdk
+      saga-app-ui:
         specifier: workspace:*
-        version: link:packages/sage-app-ui
+        version: link:packages/saga-app-ui
       spoiled:
         specifier: ^0.5.1
         version: 0.5.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -221,9 +221,9 @@ importers:
       tauri-plugin-safe-area-insets:
         specifier: ^0.1.0
         version: 0.1.0
-      tauri-plugin-sage:
-        specifier: file:tauri-plugin-sage
-        version: tauri-plugin-sage-api@file:tauri-plugin-sage
+      tauri-plugin-saga:
+        specifier: file:tauri-plugin-saga
+        version: tauri-plugin-saga-api@file:tauri-plugin-saga
       theme-o-rama:
         specifier: 0.4.0
         version: 0.4.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -324,12 +324,12 @@ importers:
       react-dom:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
-      sage-app-ui:
+      saga-app-ui:
         specifier: workspace:*
-        version: link:../../../packages/sage-app-ui
-      sage-system-app-sdk:
+        version: link:../../../packages/saga-app-ui
+      saga-system-app-sdk:
         specifier: workspace:*
-        version: link:../../../packages/sage-system-app-sdk
+        version: link:../../../packages/saga-system-app-sdk
     devDependencies:
       '@tailwindcss/postcss':
         specifier: ^4.3.5
@@ -356,7 +356,7 @@ importers:
         specifier: ^8.3.8
         version: 8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)
 
-  packages/sage-app-sdk:
+  packages/saga-app-sdk:
     dependencies:
       bech32:
         specifier: ^2.0.0
@@ -372,7 +372,7 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
-  packages/sage-app-ui:
+  packages/saga-app-ui:
     dependencies:
       '@tauri-apps/plugin-os':
         specifier: ^2.3.2
@@ -383,9 +383,9 @@ importers:
       react:
         specifier: ^19.3.1
         version: 19.3.1
-      sage-system-app-sdk:
+      saga-system-app-sdk:
         specifier: workspace:*
-        version: link:../sage-system-app-sdk
+        version: link:../saga-system-app-sdk
     devDependencies:
       tsup:
         specifier: ^9.0.0
@@ -394,11 +394,11 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
-  packages/sage-system-app-sdk:
+  packages/saga-system-app-sdk:
     dependencies:
-      sage-app-sdk:
+      saga-app-sdk:
         specifier: workspace:*
-        version: link:../sage-app-sdk
+        version: link:../saga-app-sdk
     devDependencies:
       tsup:
         specifier: ^9.0.0
@@ -3868,8 +3868,8 @@ packages:
   tauri-plugin-safe-area-insets@0.1.0:
     resolution: {integrity: sha512-NhtxSQdU7+laTJiO4WZFlTB1CBzRlNE5EuHflGAGXS55fiwOkkaWztfNishFQO+eZtb9i5jLHX3Yho48lnqcRQ==}
 
-  tauri-plugin-sage-api@file:tauri-plugin-sage:
-    resolution: {directory: tauri-plugin-sage, type: directory}
+  tauri-plugin-saga-api@file:tauri-plugin-saga:
+    resolution: {directory: tauri-plugin-saga, type: directory}
 
   text-table@0.2.0:
     resolution: {integrity: sha512-N+8UisAXDGk8PFXP4HAzVR9nbfmVJ3zYLAWiTIoqC5v5isinhr+r5uaO8+7r3BMfuNIufIsA7RdpVgacC2cSpw==}
@@ -7514,7 +7514,7 @@ snapshots:
     dependencies:
       '@tauri-apps/api': 2.10.1
 
-  tauri-plugin-sage-api@file:tauri-plugin-sage:
+  tauri-plugin-saga-api@file:tauri-plugin-saga:
     dependencies:
       '@tauri-apps/api': 2.10.1
 

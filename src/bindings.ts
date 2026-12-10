@@ -9,7 +9,7 @@ async initialize() : Promise<null> {
     return await TAURI_INVOKE("initialize");
 },
 /**
- * Exits the app. This is used when initialization fails, since Sage can't continue safely.
+ * Exits the app. This is used when initialization fails, since Saga can't continue safely.
  */
 async quit() : Promise<void> {
     await TAURI_INVOKE("quit");
@@ -491,16 +491,16 @@ async appsGetAppLaunchGate(appId: string) : Promise<AppLaunchGateResult> {
 async appsRerunSandboxTests() : Promise<SandboxStateView> {
     return await TAURI_INVOKE("apps_rerun_sandbox_tests");
 },
-async appsListInstalledApps() : Promise<ListedSageAppView[]> {
+async appsListInstalledApps() : Promise<ListedSagaAppView[]> {
     return await TAURI_INVOKE("apps_list_installed_apps");
 },
 async appsUninstallApp(appId: string) : Promise<null> {
     return await TAURI_INVOKE("apps_uninstall_app", { appId });
 },
-async appsCheckAppUpdate(appId: string) : Promise<SageAppUrlPreview | null> {
+async appsCheckAppUpdate(appId: string) : Promise<SagaAppUrlPreview | null> {
     return await TAURI_INVOKE("apps_check_app_update", { appId });
 },
-async appsApplyAppUpdate(appId: string, expectedManifestHash: string) : Promise<SageAppView> {
+async appsApplyAppUpdate(appId: string, expectedManifestHash: string) : Promise<SagaAppView> {
     return await TAURI_INVOKE("apps_apply_app_update", { appId, expectedManifestHash });
 },
 async appsRecoverAppUpdate(appId: string) : Promise<null> {
@@ -509,16 +509,16 @@ async appsRecoverAppUpdate(appId: string) : Promise<null> {
 async appsClearRuntimeBrowsingData(appId: string) : Promise<null> {
     return await TAURI_INVOKE("apps_clear_runtime_browsing_data", { appId });
 },
-async appsStartSystemApp(args: StartSystemAppArgs) : Promise<SageAppRuntimeRecordView> {
+async appsStartSystemApp(args: StartSystemAppArgs) : Promise<SagaAppRuntimeRecordView> {
     return await TAURI_INVOKE("apps_start_system_app", { args });
 },
-async appsStartUserApp(args: CreateInstalledRuntimeArgs) : Promise<SageAppRuntimeRecordView> {
+async appsStartUserApp(args: CreateInstalledRuntimeArgs) : Promise<SagaAppRuntimeRecordView> {
     return await TAURI_INVOKE("apps_start_user_app", { args });
 },
-async appsListRuntimes() : Promise<SageAppRuntimeRecordView[]> {
+async appsListRuntimes() : Promise<SagaAppRuntimeRecordView[]> {
     return await TAURI_INVOKE("apps_list_runtimes");
 },
-async appsFocusTaskbarRuntime(params: RuntimeTargetParams) : Promise<SageAppRuntimeRecordView> {
+async appsFocusTaskbarRuntime(params: RuntimeTargetParams) : Promise<SagaAppRuntimeRecordView> {
     return await TAURI_INVOKE("apps_focus_taskbar_runtime", { params });
 },
 async appsClearActiveTaskbarRuntime(params: WindowTargetParams) : Promise<null> {
@@ -530,7 +530,7 @@ async appsKillTaskbarRuntime(params: RuntimeTargetParams) : Promise<SystemKillRu
 async appsReorderTaskbarRuntimes(params: ReorderTaskbarRuntimesParams) : Promise<null> {
     return await TAURI_INVOKE("apps_reorder_taskbar_runtimes", { params });
 },
-async appsDevReloadRuntime(params: RuntimeTargetParams) : Promise<SageAppRuntimeRecordView> {
+async appsDevReloadRuntime(params: RuntimeTargetParams) : Promise<SagaAppRuntimeRecordView> {
     return await TAURI_INVOKE("apps_dev_reload_runtime", { params });
 },
 async appsGetAutoUpdateEnabled() : Promise<boolean> {
@@ -1197,7 +1197,7 @@ export type ContactSkipReason =
  * A contact for a different recipient already has this name
  */
 "duplicate_name"
-export type CorruptedInstalledSageApp = { id: string; icon?: SageAppIconView | null; appDir: string; error: string; manifestHeader?: SageAppManifestRecoveryHeaderV0 | null; source?: UserSageAppSource | null; compatibility?: SageAppCompatibility | null }
+export type CorruptedInstalledSagaApp = { id: string; icon?: SagaAppIconView | null; appDir: string; error: string; manifestHeader?: SagaAppManifestRecoveryHeaderV0 | null; source?: UserSagaAppSource | null; compatibility?: SagaAppCompatibility | null }
 /**
  * Create a new DID
  */
@@ -1790,7 +1790,7 @@ pending_transfer_status: PendingTransferStatus;
  */
 pending_transfer: PendingTransferRecord | null }
 /**
- * List the handles Sage knows about
+ * List the handles Saga knows about
  */
 export type GetHandles = { 
 /**
@@ -2535,7 +2535,7 @@ export type HandleErrorCode =
  */
 export type HandleFilterMode = 
 /**
- * Every handle Sage knows about
+ * Every handle Saga knows about
  */
 "all" | 
 /**
@@ -2946,7 +2946,7 @@ innerPuzzleHash: string | null;
  * Amount
  */
 amount: Amount | null }
-export type ListedSageAppView = ({ kind: "user" } & UserSageAppView) | ({ kind: "system" } & SystemSageAppView) | ({ kind: "corrupted" } & CorruptedInstalledSageApp)
+export type ListedSagaAppView = ({ kind: "user" } & UserSagaAppView) | ({ kind: "system" } & SystemSagaAppView) | ({ kind: "corrupted" } & CorruptedInstalledSagaApp)
 export type LogFile = { name: string; text: string }
 /**
  * Login to a wallet using a fingerprint
@@ -3684,48 +3684,48 @@ export type RustBridgeErrorResponse = { bridgeVersion: string; id: string; ok: b
 export type RustBridgeInvokeResult = ({ kind: "success" } & RustBridgeSuccessResponse) | ({ kind: "error" } & RustBridgeErrorResponse) | { kind: "pending" }
 export type RustBridgeRequest = { bridgeVersion: string | null; id: string; method: string; paramsJson: string | null }
 export type RustBridgeSuccessResponse = { bridgeVersion: string; id: string; ok: boolean; resultJson: string }
-export type SageAppAuthor = { name: string; avatar: string | null }
-export type SageAppCommonView = { identity: SageAppIdentityView; grantedPermissions: SageGrantedPermissionsView; walletScope: SageAppWalletScope; activeSnapshot: SageAppSnapshotView; icon: SageAppIconView | null }
-export type SageAppCompatibility = { currentVersion: string; status: SageAppCompatibilityStatus }
-export type SageAppCompatibilityStatus = { kind: "compatible" } | { kind: "requiresNewerSage"; minimumVersion: string } | { kind: "untestedNewerSage"; testedMaxVersion: string } | { kind: "invalid"; reason: string }
-export type SageAppDonation = { address: string }
-export type SageAppIconView = { mime: string; bytes: number[] }
-export type SageAppIdentityView = { id: string; originId: string }
-export type SageAppManifestFile = { path: string; sha256: string; size: number }
-export type SageAppManifestHeaderV0 = { manifestVersion?: SageAppManifestVersion; name: string; icon?: string | null; sageVersion: SageAppManifestSageVersion }
+export type SagaAppAuthor = { name: string; avatar: string | null }
+export type SagaAppCommonView = { identity: SagaAppIdentityView; grantedPermissions: SagaGrantedPermissionsView; walletScope: SagaAppWalletScope; activeSnapshot: SagaAppSnapshotView; icon: SagaAppIconView | null }
+export type SagaAppCompatibility = { currentVersion: string; status: SagaAppCompatibilityStatus }
+export type SagaAppCompatibilityStatus = { kind: "compatible" } | { kind: "requiresNewerSaga"; minimumVersion: string } | { kind: "untestedNewerSaga"; testedMaxVersion: string } | { kind: "invalid"; reason: string }
+export type SagaAppDonation = { address: string }
+export type SagaAppIconView = { mime: string; bytes: number[] }
+export type SagaAppIdentityView = { id: string; originId: string }
+export type SagaAppManifestFile = { path: string; sha256: string; size: number }
+export type SagaAppManifestHeaderV0 = { manifestVersion?: SagaAppManifestVersion; name: string; icon?: string | null; sagaVersion: SagaAppManifestSagaVersion }
 /**
  * Minimal header used to identify and recover an installed app even when its
  * full manifest no longer matches the current manifest schema. Compatibility
  * metadata is optional here so legacy manifests still retain their identity.
  */
-export type SageAppManifestRecoveryHeaderV0 = { manifestVersion?: SageAppManifestVersion; name: string; icon?: string | null; sageVersion?: SageAppManifestSageVersion | null }
-export type SageAppManifestSageVersion = { min: string; testedMax?: string | null }
-export type SageAppManifestVersion = number
-export type SageAppPackageManifest = { manifestVersion: SageAppManifestVersion; name: string; icon: string | null; sageVersion: SageAppManifestSageVersion; version: string; permissions: SageRequestedPermissions; files: SageAppManifestFile[]; totalBytes: number; entry: string | null; author: SageAppAuthor | null; donation: SageAppDonation | null }
-export type SageAppPackageManifestPreview = { kind: "full"; manifest: SageAppPackageManifest } | { kind: "partial"; manifest_header: SageAppManifestHeaderV0; parse_error: string }
-export type SageAppRuntimeMode = "Inline" | "Windowed"
-export type SageAppRuntimeRecordView = { runtimeId: string; app: SageAppView; hostWindowLabel: string; webviewLabel: string; presentation: AppPresentation; mode: SageAppRuntimeMode; visibility: SageAppRuntimeVisibility; taskbarOrder: number; startedAt: number; lastActiveAt: number; internal: boolean }
-export type SageAppRuntimeVisibility = "Visible" | "Hidden"
-export type SageAppSnapshotView = { manifest: SageAppPackageManifest }
-export type SageAppUrl = string
-export type SageAppUrlPreview = { appUrl: SageAppUrl; manifestHash: string; manifest: SageAppPackageManifestPreview; icon: SageAppIconView | null }
-export type SageAppView = ({ kind: "system" } & SystemSageAppView) | ({ kind: "user" } & UserSageAppView)
-export type SageAppWalletScope = { kind: "allWallets" } | { kind: "selectedWallets"; fingerprints: number[] }
-export type SageAppsError = { kind: ErrorKind; reason: string }
-export type SageGrantedNetworkPermissionsView = { whitelist: SageNetworkWhitelistEntryView[]; whitelistByNetwork?: Partial<{ [key in string]: SageNetworkWhitelistEntryView[] }> }
-export type SageGrantedPermissionsView = { capabilities: UserBridgeCapability[]; network: SageGrantedNetworkPermissionsView }
-export type SageGrantedSystemPermissionsView = { capabilities: SystemBridgeCapability[] }
-export type SageNetworkWhitelistEntry = { scheme: string; host: string }
-export type SageNetworkWhitelistEntryView = { scheme: string; host: string }
-export type SageRequestedCapabilities = { required: UserBridgeCapability[]; optional: UserBridgeCapability[] }
-export type SageRequestedNetworkPermissions = { whitelist: SageRequestedNetworkWhitelist; whitelistByNetwork: Partial<{ [key in string]: SageRequestedNetworkWhitelist }> }
-export type SageRequestedNetworkWhitelist = { required: SageNetworkWhitelistEntry[]; optional: SageNetworkWhitelistEntry[] }
-export type SageRequestedPermissions = { network: SageRequestedNetworkPermissions; capabilities: SageRequestedCapabilities }
-export type SandboxCapability = "storage_isolation_from_sage" | "storage_persistence_normal" | "storage_non_persistence_incognito" | "network_allowlist_enforced"
+export type SagaAppManifestRecoveryHeaderV0 = { manifestVersion?: SagaAppManifestVersion; name: string; icon?: string | null; sagaVersion?: SagaAppManifestSagaVersion | null }
+export type SagaAppManifestSagaVersion = { min: string; testedMax?: string | null }
+export type SagaAppManifestVersion = number
+export type SagaAppPackageManifest = { manifestVersion: SagaAppManifestVersion; name: string; icon: string | null; sagaVersion: SagaAppManifestSagaVersion; version: string; permissions: SagaRequestedPermissions; files: SagaAppManifestFile[]; totalBytes: number; entry: string | null; author: SagaAppAuthor | null; donation: SagaAppDonation | null }
+export type SagaAppPackageManifestPreview = { kind: "full"; manifest: SagaAppPackageManifest } | { kind: "partial"; manifest_header: SagaAppManifestHeaderV0; parse_error: string }
+export type SagaAppRuntimeMode = "Inline" | "Windowed"
+export type SagaAppRuntimeRecordView = { runtimeId: string; app: SagaAppView; hostWindowLabel: string; webviewLabel: string; presentation: AppPresentation; mode: SagaAppRuntimeMode; visibility: SagaAppRuntimeVisibility; taskbarOrder: number; startedAt: number; lastActiveAt: number; internal: boolean }
+export type SagaAppRuntimeVisibility = "Visible" | "Hidden"
+export type SagaAppSnapshotView = { manifest: SagaAppPackageManifest }
+export type SagaAppUrl = string
+export type SagaAppUrlPreview = { appUrl: SagaAppUrl; manifestHash: string; manifest: SagaAppPackageManifestPreview; icon: SagaAppIconView | null }
+export type SagaAppView = ({ kind: "system" } & SystemSagaAppView) | ({ kind: "user" } & UserSagaAppView)
+export type SagaAppWalletScope = { kind: "allWallets" } | { kind: "selectedWallets"; fingerprints: number[] }
+export type SagaAppsError = { kind: ErrorKind; reason: string }
+export type SagaGrantedNetworkPermissionsView = { whitelist: SagaNetworkWhitelistEntryView[]; whitelistByNetwork?: Partial<{ [key in string]: SagaNetworkWhitelistEntryView[] }> }
+export type SagaGrantedPermissionsView = { capabilities: UserBridgeCapability[]; network: SagaGrantedNetworkPermissionsView }
+export type SagaGrantedSystemPermissionsView = { capabilities: SystemBridgeCapability[] }
+export type SagaNetworkWhitelistEntry = { scheme: string; host: string }
+export type SagaNetworkWhitelistEntryView = { scheme: string; host: string }
+export type SagaRequestedCapabilities = { required: UserBridgeCapability[]; optional: UserBridgeCapability[] }
+export type SagaRequestedNetworkPermissions = { whitelist: SagaRequestedNetworkWhitelist; whitelistByNetwork: Partial<{ [key in string]: SagaRequestedNetworkWhitelist }> }
+export type SagaRequestedNetworkWhitelist = { required: SagaNetworkWhitelistEntry[]; optional: SagaNetworkWhitelistEntry[] }
+export type SagaRequestedPermissions = { network: SagaRequestedNetworkPermissions; capabilities: SagaRequestedCapabilities }
+export type SandboxCapability = "storage_isolation_from_saga" | "storage_persistence_normal" | "storage_non_persistence_incognito" | "network_allowlist_enforced"
 export type SandboxCapabilityResult = { status: SandboxCapabilityStatus; checkedAt: number | null; details: string | null }
 export type SandboxCapabilityStatus = "pending" | "running" | "passed" | "failed"
 export type SandboxRunState = { runId: string; state: SandboxState }
-export type SandboxState = { overallCriticalStatus: SandboxCapabilityStatus; storageIsolationFromSage: SandboxCapabilityResult; storagePersistenceNormal: SandboxCapabilityResult; storageNonPersistenceIncognito: SandboxCapabilityResult; networkAllowlistEnforced: SandboxCapabilityResult; startedAt: number | null; finishedAt: number | null }
+export type SandboxState = { overallCriticalStatus: SandboxCapabilityStatus; storageIsolationFromSaga: SandboxCapabilityResult; storagePersistenceNormal: SandboxCapabilityResult; storageNonPersistenceIncognito: SandboxCapabilityResult; networkAllowlistEnforced: SandboxCapabilityResult; startedAt: number | null; finishedAt: number | null }
 export type SandboxStateView = { baseline: SandboxState; currentRun: SandboxRunState | null; effective: SandboxState }
 /**
  * Save a theme NFT to the wallet
@@ -4161,7 +4161,7 @@ export type SubmitTransactionResponse = Record<string, never>
 export type SyncEvent = { type: "start"; ip: string } | { type: "stop" } | { type: "subscribed" } | { type: "derivation" } | { type: "coin_state" } | { type: "transaction_failed"; transaction_id: string; error: string | null } | { type: "puzzle_batch_synced" } | { type: "cat_info" } | { type: "did_info" } | { type: "nft_data" }
 export type SystemBridgeCapability = "runtime_manager.list_runtimes" | "runtime_manager.focus_taskbar_runtime" | "runtime_manager.hide_runtime" | "runtime_manager.kill_runtime" | "runtime_manager.get_active_taskbar_runtime" | "runtime_manager.listen_runtimes_changed" | "runtime_manager.listen_active_runtime_changed" | "runtime_manager.hide_self" | "runtime_manager.close_self" | "capability_definitions.read" | "app_permissions.read" | "app_permissions.apply" | "app_install.preview" | "app_install.apply" | "app_update.read" | "app_update.apply" | "app_registry.listen_listed_apps_changed" | "file_system.select_file" | "bridge_approval.list" | "bridge_approval.resolve" | "bridge_approval.listen_changed" | "donation.get_details" | "sandbox.get_state" | "sandbox.rerun_tests" | "sandbox.listen_state_changed" | "wallet.list_wallets"
 export type SystemKillRuntimeResult = { ok: boolean; appId: string }
-export type SystemSageAppView = { common: SageAppCommonView; systemGrantedPermissions: SageGrantedSystemPermissionsView }
+export type SystemSagaAppView = { common: SagaAppCommonView; systemGrantedPermissions: SagaGrantedSystemPermissionsView }
 /**
  * Accept an offer
  */
@@ -4456,11 +4456,11 @@ visible: boolean }
  */
 export type UpdateOptionResponse = Record<string, never>
 export type UserBridgeCapability = "bridge.send" | "app.get_info" | "app.lifecycle.ready_to_stop" | "app.lifecycle.set_before_stop_listener" | "app.get_capabilities" | "app.request_capability_grant" | "app.request_network_whitelist_grant" | "app.request_permission_grants" | "wallet.get_wallet" | "wallet.get_secret_key" | "wallet.send_xch" | "wallet.send_xch_auto_submit" | "wallet.get_sync_status" | "wallet.get_version" | "wallet.get_xch_usd_price" | "wallet.check_address" | "wallet.resolve_handle" | "wallet.get_handles" | "wallet.get_contacts" | "wallet.filter_unlocked_coins" | "wallet.get_asset_coins" | "wallet.get_asset_balance" | "wallet.sign_coin_spends" | "wallet.create_offer" | "wallet.sign_message" | "wallet.send_transaction" | "wallet.get_public_keys" | "wallet.get_derivations" | "wallet.get_spendable_coin_count" | "wallet.get_coins_by_ids" | "wallet.get_coins" | "wallet.get_pending_transactions" | "wallet.get_transaction" | "wallet.get_transactions" | "wallet.listen_selected_wallet_changed" | "environment.theme.get_current" | "environment.theme.css_vars" | "environment.theme.listen_changed" | "environment.get_network" | "environment.open_external_url" | "storage.persistent_webview"
-export type UserSageAppPendingUpdateDecisionReviewView = { requiredUserGrantableCapabilities: UserBridgeCapability[]; requiredNetworkWhitelist: SageNetworkWhitelistEntry[]; requiredNetworkWhitelistByNetwork: Partial<{ [key in string]: SageNetworkWhitelistEntry[] }> }
-export type UserSageAppPendingUpdateDecisionView = { kind: "apply" } | ({ kind: "review" } & UserSageAppPendingUpdateDecisionReviewView)
-export type UserSageAppPendingUpdateView = { appUrl: SageAppUrl; manifestHash: string; manifest: SageAppPackageManifest; decision: UserSageAppPendingUpdateDecisionView }
-export type UserSageAppSource = { kind: "zip" } | { kind: "url"; app_url: SageAppUrl }
-export type UserSageAppView = { common: SageAppCommonView; source: UserSageAppSource; pendingUpdate?: UserSageAppPendingUpdateView | null }
+export type UserSagaAppPendingUpdateDecisionReviewView = { requiredUserGrantableCapabilities: UserBridgeCapability[]; requiredNetworkWhitelist: SagaNetworkWhitelistEntry[]; requiredNetworkWhitelistByNetwork: Partial<{ [key in string]: SagaNetworkWhitelistEntry[] }> }
+export type UserSagaAppPendingUpdateDecisionView = { kind: "apply" } | ({ kind: "review" } & UserSagaAppPendingUpdateDecisionReviewView)
+export type UserSagaAppPendingUpdateView = { appUrl: SagaAppUrl; manifestHash: string; manifest: SagaAppPackageManifest; decision: UserSagaAppPendingUpdateDecisionView }
+export type UserSagaAppSource = { kind: "zip" } | { kind: "url"; app_url: SagaAppUrl }
+export type UserSagaAppView = { common: SagaAppCommonView; source: UserSagaAppSource; pendingUpdate?: UserSagaAppPendingUpdateView | null }
 /**
  * View coin spends without signing
  */

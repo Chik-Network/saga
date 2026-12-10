@@ -46,7 +46,7 @@ const sbx = offered(asset({ name: 'Spacebucks', ticker: 'SBX' }), 1_500_000);
 const nft = offered(
   asset({
     asset_id: 'nft1x',
-    name: 'Chia Friends #42',
+    name: 'Chik Friends #42',
     kind: 'nft',
     precision: 0,
   }),
@@ -76,7 +76,7 @@ describe('OfferTileCard', () => {
 
     expect(screen.getByText('1.5K')).toBeTruthy();
     expect(screen.getByText('SBX')).toBeTruthy();
-    expect(screen.getByText('Chia Friends #42')).toBeTruthy();
+    expect(screen.getByText('Chik Friends #42')).toBeTruthy();
     expect(screen.queryByText('1')).toBeNull();
   });
 
@@ -185,13 +185,13 @@ describe('OfferTileCard', () => {
 describe('offerSummaryLabel', () => {
   it('describes the trade for screen readers', () => {
     expect(offerSummaryLabel(record(), NOW)).toBe(
-      'Active offer: 1,500 SBX for Chia Friends #42, expires in 3d',
+      'Active offer: 1,500 SBX for Chik Friends #42, expires in 3d',
     );
   });
 
   it('omits expiry when the offer never expires', () => {
     expect(offerSummaryLabel(record({ expiration_timestamp: null }), NOW)).toBe(
-      'Active offer: 1,500 SBX for Chia Friends #42',
+      'Active offer: 1,500 SBX for Chik Friends #42',
     );
   });
 });

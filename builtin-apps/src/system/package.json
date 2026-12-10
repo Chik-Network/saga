@@ -1,5 +1,5 @@
 {
-  "name": "sage-system-apps",
+  "name": "saga-system-apps",
   "private": true,
   "type": "module",
   "scripts": {
@@ -10,8 +10,8 @@
     "@tauri-apps/api": "^2.10.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sage-app-ui": "workspace:*",
-    "sage-system-app-sdk": "workspace:*"
+    "saga-app-ui": "workspace:*",
+    "saga-system-app-sdk": "workspace:*"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",

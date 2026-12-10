@@ -1,14 +1,14 @@
 import type {
-  SageAppCapabilityDefinitionView,
+  SagaAppCapabilityDefinitionView,
   UserBridgeCapability,
-} from 'sage-system-app-sdk';
+} from 'saga-system-app-sdk';
 
-export function definitionMap(definitions: SageAppCapabilityDefinitionView[]) {
+export function definitionMap(definitions: SagaAppCapabilityDefinitionView[]) {
   return new Map(definitions.map((d) => [d.key as UserBridgeCapability, d]));
 }
 
 export function isUserGrantable(
-  definitions: Map<UserBridgeCapability, SageAppCapabilityDefinitionView>,
+  definitions: Map<UserBridgeCapability, SagaAppCapabilityDefinitionView>,
   capability: UserBridgeCapability,
 ) {
   return definitions.get(capability)?.flags.userGrantable === true;

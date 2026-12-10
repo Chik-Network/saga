@@ -1,8 +1,8 @@
-import { AppModalShell } from 'sage-app-ui';
+import { AppModalShell } from 'saga-app-ui';
 import type {
   DonationDetails,
   EnvironmentGetNetworkResult,
-} from 'sage-system-app-sdk';
+} from 'saga-system-app-sdk';
 import { CircleAlert } from 'lucide-react';
 import { appIconFromInline } from '../utils';
 
@@ -42,11 +42,11 @@ export function MainnetRequired({ details, network, onClose }: Props) {
         <p className='mt-2 max-w-sm text-sm text-muted-foreground'>
           {network
             ? `Donations use real XCH and are only available on Mainnet. Your wallet is currently using ${network.name}.`
-            : 'Sage could not confirm that your wallet is using Mainnet, so a donation cannot be sent safely.'}
+            : 'Saga could not confirm that your wallet is using Mainnet, so a donation cannot be sent safely.'}
         </p>
         {network ? (
           <p className='mt-2 max-w-sm text-xs text-muted-foreground'>
-            Switch networks in Sage, then open this support window again.
+            Switch networks in Saga, then open this support window again.
           </p>
         ) : null}
       </div>

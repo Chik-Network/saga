@@ -3,9 +3,9 @@ src-tauri/target
 src-tauri/gen
 .sqlx/
 src/bindings.ts
-packages/sage-app-sdk/src/generated-types.ts
-packages/sage-system-app-sdk/src/generated-types.ts
-tauri-plugin-sage/permissions
-tauri-plugin-sage/dist-js
-tauri-plugin-sage/ios
-tauri-plugin-sage/android
+packages/saga-app-sdk/src/generated-types.ts
+packages/saga-system-app-sdk/src/generated-types.ts
+tauri-plugin-saga/permissions
+tauri-plugin-saga/dist-js
+tauri-plugin-saga/ios
+tauri-plugin-saga/android

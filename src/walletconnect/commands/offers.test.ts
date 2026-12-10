@@ -25,14 +25,14 @@ const context = {
   isReadOnly: false,
 };
 
-describe('chia_cancelOffer', () => {
+describe('chik_cancelOffer', () => {
   beforeEach(() => {
     vi.resetAllMocks();
   });
 
   it('cancels on-chain by default', async () => {
     await handleCancelOffer(
-      parseCommand('chia_cancelOffer', { id: 'abc', fee: 5 }),
+      parseCommand('chik_cancelOffer', { id: 'abc', fee: 5 }),
       context,
     );
 
@@ -46,7 +46,7 @@ describe('chia_cancelOffer', () => {
 
   it('only deletes the offer when offChain is set', async () => {
     await handleCancelOffer(
-      parseCommand('chia_cancelOffer', { id: 'abc', fee: 5, offChain: true }),
+      parseCommand('chik_cancelOffer', { id: 'abc', fee: 5, offChain: true }),
       context,
     );
 
@@ -58,7 +58,7 @@ describe('chia_cancelOffer', () => {
 
   it('cancels on-chain when offChain is false', async () => {
     await handleCancelOffer(
-      parseCommand('chia_cancelOffer', { id: 'abc', offChain: false }),
+      parseCommand('chik_cancelOffer', { id: 'abc', offChain: false }),
       context,
     );
 
@@ -71,7 +71,7 @@ describe('chia_cancelOffer', () => {
 
     await expect(
       handleCancelOffer(
-        parseCommand('chia_cancelOffer', { id: 'missing', offChain: true }),
+        parseCommand('chik_cancelOffer', { id: 'missing', offChain: true }),
         context,
       ),
     ).rejects.toEqual({ kind: 'not_found' });
@@ -81,7 +81,7 @@ describe('chia_cancelOffer', () => {
   it('does not delete the offer if authentication fails', async () => {
     await expect(
       handleCancelOffer(
-        parseCommand('chia_cancelOffer', { id: 'abc', offChain: true }),
+        parseCommand('chik_cancelOffer', { id: 'abc', offChain: true }),
         { ...context, promptIfEnabled: () => Promise.resolve(false) },
       ),
     ).rejects.toThrow('Authentication failed');
@@ -93,7 +93,7 @@ describe('chia_cancelOffer', () => {
     async (offChain) => {
       await expect(
         handleCommand(
-          'chia_cancelOffer',
+          'chik_cancelOffer',
           { id: 'abc', offChain },
           { ...context, isReadOnly: true },
         ),
@@ -105,7 +105,7 @@ describe('chia_cancelOffer', () => {
   it('allows off-chain cancellation from a read-only wallet', async () => {
     await expect(
       handleCommand(
-        'chia_cancelOffer',
+        'chik_cancelOffer',
         { id: 'abc', offChain: true },
         { ...context, isReadOnly: true },
       ),
@@ -113,7 +113,7 @@ describe('chia_cancelOffer', () => {
 
     await expect(
       handleCommand(
-        'chia_cancelOffer',
+        'chik_cancelOffer',
         { id: 'abc' },
         { ...context, isReadOnly: true },
       ),

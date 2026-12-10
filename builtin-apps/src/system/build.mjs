@@ -53,10 +53,10 @@ async function buildApp(app) {
 
   await runPnpm([
     'exec',
-    'sage-app',
+    'saga-app',
     'finalize-manifest',
     '--source',
-    join(app.dir, 'sage-manifest.json'),
+    join(app.dir, 'saga-manifest.json'),
     '--dist',
     join(outRoot, app.name),
   ]);

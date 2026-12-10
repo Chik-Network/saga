@@ -1,12 +1,12 @@
 # Sandbox
 
-`pnpm sandbox` runs Sage's UI in a normal browser against a real Sage backend on a simulated chain.
+`pnpm sandbox` runs Saga's UI in a normal browser against a real Saga backend on a simulated chain.
 It needs Rust and `pnpm install`, nothing else. Nothing reaches a real network, and each worktree
 gets its own ports and data, so several agents or people can run one at the same time.
 
 Use it to check a UI change by hand or with an agent's browser tools: send, receive, make and take
 offers, mint, and so on. For automated coverage of backend behavior, use the tests in
-`crates/sage-rpc/src/tests/`.
+`crates/saga-rpc/src/tests/`.
 
 ## Starting and stopping
 
@@ -14,7 +14,7 @@ offers, mint, and so on. For automated coverage of backend behavior, use the tes
 pnpm sandbox
 ```
 
-The first run builds the `sage-sandbox` binary, which takes a while. After that a start takes a few
+The first run builds the `saga-sandbox` binary, which takes a while. After that a start takes a few
 seconds. When everything is ready it prints:
 
 ```
@@ -35,19 +35,19 @@ The run writes `.sandbox/` in the worktree root. It is gitignored:
 | `logs/*.log`    | The backend's and Vite's output                                                 |
 | `ports.json`    | The ports from the last run, reused when they are still free                    |
 | `run.json`      | Process IDs, so the next start can clean up after a crashed run                 |
-| `data/`         | Each wallet's Sage data directory, wiped on every start                         |
+| `data/`         | Each wallet's Saga data directory, wiped on every start                         |
 
 Agents should read URLs from `instance.json` rather than parsing terminal output. It only exists
 while the sandbox is running.
 
 ## What runs
 
-- A `PeerSimulator` from `chia-wallet-sdk`, on testnet11's genesis. It confirms each transaction as
+- A `PeerSimulator` from `chik-wallet-sdk`, on testnet11's genesis. It confirms each transaction as
   soon as it's submitted, so there are no blocks to farm and nothing waits in a mempool.
-- Two Sage backends, `alice` and `bob`, each logged in to its own wallet and connected only to the
+- Two Saga backends, `alice` and `bob`, each logged in to its own wallet and connected only to the
   simulator. Each wallet starts with 100 TXCH in ten 10 TXCH coins. Their mnemonics are fixed, so
   fingerprints and addresses are the same on every run.
-- A bridge (`crates/sage-sandbox`) that serves both backends over plain HTTP in place of Tauri's IPC,
+- A bridge (`crates/saga-sandbox`) that serves both backends over plain HTTP in place of Tauri's IPC,
   and stands in for the XCHandles API and Coinset's fee estimates.
 - Vite, with `src/sandbox/install.ts` injected ahead of the app. It sends every Tauri command to the
   bridge, forwards sync events to the app, and gives the plugins the UI uses browser stand-ins. Vite
@@ -103,7 +103,7 @@ curl -s -X POST "$bridge/bob/invoke/issue_cat" -H 'content-type: application/jso
 
 The simulator has no mempool, so the automatic fee's speeds are priced with made-up estimates that
 the bridge serves in place of Coinset's. They start as a busy mempool: Fast 20, Standard 10 and
-Economy 2 mojos per cost, which Sage raises to the minimum of 5. Both wallets share them.
+Economy 2 mojos per cost, which Saga raises to the minimum of 5. Both wallets share them.
 
 ```bash
 # Read them.
@@ -121,7 +121,7 @@ The UI keeps fee rates for up to a minute, so reload the page to see a change at
 
 ## Inspecting the page
 
-`window.__SAGE_SANDBOX__` has:
+`window.__SAGA_SANDBOX__` has:
 
 | Field         | Contents                                                                    |
 | ------------- | --------------------------------------------------------------------------- |
@@ -137,20 +137,20 @@ The UI keeps fee rates for up to a minute, so reload the page to see a change at
 - Native features: file dialogs, biometrics, NFC, QR scanning, the share sheet, and window controls.
 - The RPC server's "Run on startup" setting. Start and Stop do run the real server, on the port set
   in the settings (9257 by default, the same as the desktop app), with the sandbox wallet's own
-  certificate, so `sage-cli` and Sage's apps can't use it. Pick a port that's in use to check how
+  certificate, so `saga-cli` and Saga's apps can't use it. Pick a port that's in use to check how
   the settings show a server that fails to start.
 - CAT names from the token registry, NFT metadata and images from their URIs, and block timestamps.
-  The backends run in Sage's test mode, which turns these background lookups off.
+  The backends run in Saga's test mode, which turns these background lookups off.
 - Mempool states. The simulator confirms transactions immediately, so a pending transaction never
   shows as pending.
 - Fiat prices still come from the real price APIs.
 
 ## Changing the sandbox
 
-- Nothing in `crates/sage-sandbox` hot-reloads. Restart `pnpm sandbox` to pick up a change there.
+- Nothing in `crates/saga-sandbox` hot-reloads. Restart `pnpm sandbox` to pick up a change there.
   Frontend changes, including to `src/sandbox/install.ts`, hot-reload as usual.
-- Tauri commands that are `sage-api` endpoints reach the bridge automatically. A command written by
-  hand in `src-tauri/src/commands.rs` needs a case in `crates/sage-sandbox/src/bridge.rs`, and a new
+- Tauri commands that are `saga-api` endpoints reach the bridge automatically. A command written by
+  hand in `src-tauri/src/commands.rs` needs a case in `crates/saga-sandbox/src/bridge.rs`, and a new
   Tauri plugin call needs a stand-in in `src/sandbox/install.ts`.
 
 ## Troubleshooting

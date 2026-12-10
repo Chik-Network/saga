@@ -2,11 +2,11 @@ import { useSearchParams } from 'react-router-dom';
 import { useLocalStorage } from 'usehooks-ts';
 
 export const TRANSACTION_PAGE_SIZE_STORAGE_KEY =
-  'sage-wallet-transaction-page-size';
+  'saga-wallet-transaction-page-size';
 export const TRANSACTION_SORT_MODE_STORAGE_KEY =
-  'sage-wallet-transaction-sort-mode';
+  'saga-wallet-transaction-sort-mode';
 export const TRANSACTION_VIEW_MODE_STORAGE_KEY =
-  'sage-wallet-transaction-view-mode';
+  'saga-wallet-transaction-view-mode';
 
 export interface TransactionParams {
   page: number;

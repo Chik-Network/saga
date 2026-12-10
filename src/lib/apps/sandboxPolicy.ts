@@ -22,14 +22,14 @@ export function formatSandboxLaunchDecision(
   }
 
   if (gate.allowed) {
-    if (gate.kind === 'sageUntested') {
+    if (gate.kind === 'sagaUntested') {
       return {
         allowed: true,
         warning: true,
         title: 'Compatibility not verified',
         description:
           gate.message ??
-          'This app has not been tested with this version of Sage.',
+          'This app has not been tested with this version of Saga.',
       };
     }
 
@@ -62,9 +62,9 @@ export function formatSandboxLaunchDecision(
     allowed: false,
     warning: false,
     title:
-      gate.kind === 'requiresNewerSage'
-        ? 'Requires newer Sage'
-        : gate.kind === 'invalidSageVersion'
+      gate.kind === 'requiresNewerSaga'
+        ? 'Requires newer Saga'
+        : gate.kind === 'invalidSagaVersion'
           ? 'Invalid version requirement'
           : capabilityLabel
             ? `${capabilityLabel} failed`

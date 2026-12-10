@@ -1,10 +1,10 @@
-import { commands, Error as SageError, HandleRecord } from '@/bindings';
+import { commands, Error as SagaError, HandleRecord } from '@/bindings';
 import { xchandlesEnabled } from '@/lib/features';
 import { t } from '@lingui/core/macro';
 import { Params, Return } from '../commands';
 import { WalletConnectError } from '../errors';
 
-type WalletConnectHandle = Return<'chia_resolveHandle'>;
+type WalletConnectHandle = Return<'chik_resolveHandle'>;
 
 // Resolving a handle contacts the XCHandles API and peers while holding the
 // wallet, so sites may only resolve a limited number of handles per minute.
@@ -32,7 +32,7 @@ function checkResolveRateLimit() {
   recentResolutions.push(now);
 }
 
-function isSageError(error: unknown): error is SageError {
+function isSagaError(error: unknown): error is SagaError {
   return typeof error === 'object' && error !== null && 'reason' in error;
 }
 
@@ -40,13 +40,13 @@ function isSageError(error: unknown): error is SageError {
 // tell an invalid or expired handle from an API that is temporarily unavailable.
 async function withHandleErrors<T>(request: () => Promise<T>): Promise<T> {
   if (!xchandlesEnabled) {
-    throw new Error(t`XCHandles is not enabled in this build of Sage`);
+    throw new Error(t`XCHandles is not enabled in this build of Saga`);
   }
 
   try {
     return await request();
   } catch (error) {
-    if (isSageError(error) && error.handle_error_code) {
+    if (isSagaError(error) && error.handle_error_code) {
       throw new WalletConnectError(error.reason, error.handle_error_code);
     }
     throw error;
@@ -96,8 +96,8 @@ export function toLookupRecord(record: HandleRecord): WalletConnectHandle {
 }
 
 export async function handleResolveHandle(
-  params: Params<'chia_resolveHandle'>,
-): Promise<Return<'chia_resolveHandle'>> {
+  params: Params<'chik_resolveHandle'>,
+): Promise<Return<'chik_resolveHandle'>> {
   return await withHandleErrors(async () => {
     checkResolveRateLimit();
     const data = await commands.resolveHandle({ handle: params.handle });
@@ -106,8 +106,8 @@ export async function handleResolveHandle(
 }
 
 export async function handleGetHandle(
-  params: Params<'chia_getHandle'>,
-): Promise<Return<'chia_getHandle'>> {
+  params: Params<'chik_getHandle'>,
+): Promise<Return<'chik_getHandle'>> {
   return await withHandleErrors(async () => {
     checkResolveRateLimit();
     const data = await commands.getHandle({ handle: params.handle });
@@ -142,8 +142,8 @@ export async function handleGetHandle(
 }
 
 export async function handleGetOwnedHandles(
-  params: Params<'chia_getOwnedHandles'>,
-): Promise<Return<'chia_getOwnedHandles'>> {
+  params: Params<'chik_getOwnedHandles'>,
+): Promise<Return<'chik_getOwnedHandles'>> {
   return await withHandleErrors(async () => {
     // Refreshing would let a site make the wallet look up handles, so only
     // handles that were already verified are listed.

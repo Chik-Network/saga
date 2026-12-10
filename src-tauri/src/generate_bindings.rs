@@ -1,6 +1,6 @@
 #[cfg(debug_assertions)]
 fn main() {
-    sage_lib::export_bindings();
+    saga_lib::export_bindings();
 }
 
 #[cfg(not(debug_assertions))]

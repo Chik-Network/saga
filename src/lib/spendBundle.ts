@@ -85,7 +85,7 @@ function parseCoinSpend(value: unknown, index: number): CoinSpendJson {
 /**
  * Parses a JSON spend bundle, accepting snake_case or camelCase keys,
  * hex with or without a 0x prefix, and an optional `spend_bundle` wrapper
- * (as used by the Chia `push_tx` RPC). A missing signature is treated as
+ * (as used by the Chik `push_tx` RPC). A missing signature is treated as
  * the identity signature.
  */
 export function parseSpendBundle(text: string): SpendBundleJson {
@@ -145,7 +145,7 @@ export function isUnsigned(signature: string): boolean {
   );
 }
 
-/** Serializes a spend bundle with numeric amounts, matching Chia tooling. */
+/** Serializes a spend bundle with numeric amounts, matching Chik tooling. */
 export function stringifySpendBundle(spendBundle: SpendBundleJson): string {
   return JSON.stringify(spendBundle, null, 2).replace(
     /"amount": "(\d+)"/g,

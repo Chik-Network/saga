@@ -1,10 +1,10 @@
 use std::sync::Arc;
 
-use sage::{RefreshDebouncer, Result, Sage, api_sync_event};
+use saga::{RefreshDebouncer, Result, Saga, api_sync_event};
 #[cfg(not(mobile))]
-use sage_apps::{AppsHostState, emit_selected_wallet_changed, process_sage_network_change};
-use sage_rpc::RpcServer;
-use sage_wallet::SyncEvent;
+use saga_apps::{AppsHostState, emit_selected_wallet_changed, process_saga_network_change};
+use saga_rpc::RpcServer;
+use saga_wallet::SyncEvent;
 #[cfg(not(mobile))]
 use tauri::Manager;
 use tauri::{AppHandle, Emitter};
@@ -17,12 +17,12 @@ pub struct Initialized(pub Mutex<Option<error::Result<()>>>);
 
 pub struct RpcServerState(pub Mutex<RpcServer>);
 
-/// Endpoints that only read `Sage` share it, and run at the same time. Spends are kept from
+/// Endpoints that only read `Saga` share it, and run at the same time. Spends are kept from
 /// conflicting by the wallet's spend lock, rather than by this lock.
-pub type AppState = Arc<RwLock<Sage>>;
+pub type AppState = Arc<RwLock<Saga>>;
 
-pub async fn initialize(app_handle: AppHandle, sage: &mut Sage) -> Result<()> {
-    let mut receiver = sage.initialize().await?;
+pub async fn initialize(app_handle: AppHandle, saga: &mut Saga) -> Result<()> {
+    let mut receiver = saga.initialize().await?;
 
     tokio::spawn(async move {
         let mut debouncer = RefreshDebouncer::default();
@@ -38,7 +38,7 @@ pub async fn initialize(app_handle: AppHandle, sage: &mut Sage) -> Result<()> {
                     if let SyncEvent::NetworkChanged { .. } = &event {
                         let apps_state = app_handle.state::<AppsHostState>();
 
-                        process_sage_network_change(&app_handle, &apps_state).await;
+                        process_saga_network_change(&app_handle, &apps_state).await;
                     }
                     #[cfg(not(mobile))]
                     if let SyncEvent::WalletChanged {

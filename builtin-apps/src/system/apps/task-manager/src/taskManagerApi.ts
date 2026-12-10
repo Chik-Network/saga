@@ -1,14 +1,14 @@
 import {
-  getSageSystemClient,
+  getSagaSystemClient,
   type RuntimeManagerRuntimesChangedEvent,
   type RuntimeTargetParams,
-  type SageAppRuntimeRecordView,
+  type SagaAppRuntimeRecordView,
   type SystemKillRuntimeResult,
-} from 'sage-system-app-sdk';
+} from 'saga-system-app-sdk';
 
-const client = await getSageSystemClient();
+const client = await getSagaSystemClient();
 
-export type { SageAppRuntimeRecordView as RuntimeRecord };
+export type { SagaAppRuntimeRecordView as RuntimeRecord };
 
 export function onRuntimesChanged(
   handler: (event: RuntimeManagerRuntimesChangedEvent) => void,
@@ -16,13 +16,13 @@ export function onRuntimesChanged(
   return client.runtimeManager.onRuntimesChanged(handler);
 }
 
-export async function listRuntimes(): Promise<SageAppRuntimeRecordView[]> {
+export async function listRuntimes(): Promise<SagaAppRuntimeRecordView[]> {
   return await client.runtimeManager.listRuntimes();
 }
 
 export async function focusRuntime(
   appId: string,
-): Promise<SageAppRuntimeRecordView> {
+): Promise<SagaAppRuntimeRecordView> {
   return await client.runtimeManager.focusRuntime({
     appId,
   } satisfies RuntimeTargetParams);
@@ -30,7 +30,7 @@ export async function focusRuntime(
 
 export async function hideRuntime(
   appId: string,
-): Promise<SageAppRuntimeRecordView> {
+): Promise<SagaAppRuntimeRecordView> {
   return await client.runtimeManager.hideRuntime({
     appId,
   } satisfies RuntimeTargetParams);

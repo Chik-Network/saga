@@ -1,0 +1,33 @@
+[package]
+name = "saga-cli"
+version = "0.14.0"
+edition = "2024"
+license = "Apache-2.0"
+description = "A CLI and RPC for Saga wallet."
+authors = ["Rigidity <me@rigidnetwork.com>"]
+repository = "https://github.com/rigidity/saga"
+readme = { workspace = true }
+keywords = { workspace = true }
+categories = { workspace = true }
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "saga"
+path = "src/main.rs"
+
+[dependencies]
+saga = { workspace = true }
+saga-api = { workspace = true }
+saga-api-macro = { workspace = true }
+saga-rpc = { workspace = true }
+saga-client = { workspace = true }
+saga-config = { workspace = true }
+tokio = { workspace = true, features = ["full"] }
+anyhow = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+rustls = { workspace = true }
+clap = { workspace = true, features = ["derive"] }
+hex = { workspace = true }

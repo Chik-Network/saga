@@ -3,12 +3,12 @@ import {
   appIconFromCommonView,
   AppModalShell,
   UpdateDecisionPermissionEditor,
-} from 'sage-app-ui';
+} from 'saga-app-ui';
 import {
-  formatSageError,
-  getSageSystemClient,
-  type SageGrantedPermissionsInput,
-} from 'sage-system-app-sdk';
+  formatSagaError,
+  getSagaSystemClient,
+  type SagaGrantedPermissionsInput,
+} from 'saga-system-app-sdk';
 import { NoUpdateBody } from './NoUpdateBody';
 import { PartialUpdateBody } from './PartialUpdateBody';
 
@@ -46,7 +46,7 @@ export function UpdateReviewBody({ state, onReload }: any) {
       : null;
 
   const additionalGrantedPermissions =
-    useMemo<SageGrantedPermissionsInput>(() => {
+    useMemo<SagaGrantedPermissionsInput>(() => {
       const decision = pendingUpdate?.decision;
 
       if (decision?.kind !== 'review') {
@@ -69,7 +69,7 @@ export function UpdateReviewBody({ state, onReload }: any) {
     }, [pendingUpdate?.decision]);
 
   async function close() {
-    const client = await getSageSystemClient();
+    const client = await getSagaSystemClient();
     await client.runtimeManager.closeSelf();
   }
 
@@ -86,7 +86,7 @@ export function UpdateReviewBody({ state, onReload }: any) {
         );
       }
 
-      const client = await getSageSystemClient();
+      const client = await getSagaSystemClient();
 
       await client.appUpdate.applyUpdate({
         appId,
@@ -96,7 +96,7 @@ export function UpdateReviewBody({ state, onReload }: any) {
 
       await close();
     } catch (err) {
-      setError(formatSageError(err));
+      setError(formatSagaError(err));
       setNeedsReload(true);
     } finally {
       setSubmitting(false);
@@ -117,7 +117,7 @@ export function UpdateReviewBody({ state, onReload }: any) {
   }
 
   if (
-    compatibility?.status.kind === 'requiresNewerSage' ||
+    compatibility?.status.kind === 'requiresNewerSaga' ||
     compatibility?.status.kind === 'invalid'
   ) {
     return (
@@ -129,14 +129,14 @@ export function UpdateReviewBody({ state, onReload }: any) {
       >
         <div className='space-y-3'>
           <h1 className='text-lg font-semibold'>
-            {compatibility.status.kind === 'requiresNewerSage'
-              ? 'Requires a newer Sage'
-              : 'Invalid Sage version requirement'}
+            {compatibility.status.kind === 'requiresNewerSaga'
+              ? 'Requires a newer Saga'
+              : 'Invalid Saga version requirement'}
           </h1>
-          {compatibility.status.kind === 'requiresNewerSage' ? (
+          {compatibility.status.kind === 'requiresNewerSaga' ? (
             <p className='text-sm text-muted-foreground'>
-              This update requires Sage {compatibility.status.minimumVersion} or
-              newer. You are running Sage {compatibility.currentVersion}. The
+              This update requires Saga {compatibility.status.minimumVersion} or
+              newer. You are running Saga {compatibility.currentVersion}. The
               currently installed version of the app has not been changed.
             </p>
           ) : (
@@ -213,10 +213,10 @@ export function UpdateReviewBody({ state, onReload }: any) {
       }
     >
       <div className='space-y-4'>
-        {compatibility?.status.kind === 'untestedNewerSage' ? (
+        {compatibility?.status.kind === 'untestedNewerSaga' ? (
           <div className='rounded-xl border border-amber-500/30 bg-amber-500/10 p-3 text-sm text-amber-700 dark:text-amber-300'>
-            This update has only been tested through Sage{' '}
-            {compatibility.status.testedMaxVersion}. You are running Sage{' '}
+            This update has only been tested through Saga{' '}
+            {compatibility.status.testedMaxVersion}. You are running Saga{' '}
             {compatibility.currentVersion}.
           </div>
         ) : null}

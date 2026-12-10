@@ -1,5 +1,5 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { sageLatestReleaseApiUrl } from './urls';
+import { sagaLatestReleaseApiUrl } from './urls';
 import { fetchLatestRelease, isNewerVersion, parseVersion } from './updates';
 
 afterEach(() => {
@@ -61,10 +61,10 @@ describe('fetchLatestRelease', () => {
 
     await expect(fetchLatestRelease()).resolves.toEqual({
       version: '0.14.0',
-      url: 'https://github.com/xch-dev/sage/releases/tag/v0.14.0',
+      url: 'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
     });
     expect(fetchMock).toHaveBeenCalledWith(
-      sageLatestReleaseApiUrl,
+      sagaLatestReleaseApiUrl,
       expect.anything(),
     );
   });

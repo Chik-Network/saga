@@ -1,5 +1,5 @@
 import { useMemo } from 'react';
-import { ListedSageAppView } from '@/bindings.ts';
+import { ListedSagaAppView } from '@/bindings.ts';
 
 export function AppIconContent({
   name,
@@ -17,7 +17,7 @@ export function AppIconContent({
   return <>{name.trim().charAt(0).toUpperCase() || 'A'}</>;
 }
 
-export function AppIcon({ app }: { app: ListedSageAppView }) {
+export function AppIcon({ app }: { app: ListedSagaAppView }) {
   const name =
     app.kind === 'corrupted'
       ? (app.manifestHeader?.name ?? app.id)
@@ -30,7 +30,7 @@ export function AppIcon({ app }: { app: ListedSageAppView }) {
   return <AppIconContent name={name} iconUrl={iconUrl} />;
 }
 
-function iconUrlFromApp(app: ListedSageAppView): string | null {
+function iconUrlFromApp(app: ListedSagaAppView): string | null {
   const icon = app.kind === 'corrupted' ? app.icon : app.common.icon;
 
   if (!icon) return null;

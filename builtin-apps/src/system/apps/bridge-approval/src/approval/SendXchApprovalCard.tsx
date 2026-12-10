@@ -1,5 +1,5 @@
 import { Wallet } from 'lucide-react';
-import type { RustBridgeApprovalRequest } from 'sage-system-app-sdk';
+import type { RustBridgeApprovalRequest } from 'saga-system-app-sdk';
 import { parseMojos, parseXchFee } from './fee';
 import { sendXchHandleState } from './handle';
 import { ApprovalDetailRow, ApprovalMetaPill } from './shared';

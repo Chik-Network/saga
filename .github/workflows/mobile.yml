@@ -19,7 +19,7 @@ jobs:
             build: 'pnpm tauri ios build --export-method app-store-connect --build-number 1'
             disable_offers: 'false'
             disable_options: 'false'
-            ipa_name: Sage_TestFlight
+            ipa_name: Saga_TestFlight
           - platform: 'macos-26'
             platform_name: iOS (App Store)
             platform_type: iOS
@@ -27,7 +27,7 @@ jobs:
             build: 'pnpm tauri ios build --export-method app-store-connect --build-number 2'
             disable_offers: 'true'
             disable_options: 'true'
-            ipa_name: Sage_AppStore
+            ipa_name: Saga_AppStore
           - platform: 'blacksmith-8vcpu-ubuntu-2404'
             platform_name: Android
             cache_key: android-ndk-r26d
@@ -130,7 +130,7 @@ jobs:
         if: matrix.platform_type == 'iOS'
         run: |
           mkdir -p artifacts/ios
-          cp src-tauri/gen/apple/build/arm64/Sage.ipa "artifacts/ios/${{ matrix.ipa_name }}.ipa"
+          cp src-tauri/gen/apple/build/arm64/Saga.ipa "artifacts/ios/${{ matrix.ipa_name }}.ipa"
 
       # On Android we need to use the NDK environment variables.
       - name: Build with NDK
@@ -169,14 +169,14 @@ jobs:
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Android'
         with:
-          name: Sage_Android.aab
+          name: Saga_Android.aab
           path: src-tauri/gen/android/app/build/outputs/bundle/universalRelease/app-universal-release.aab
 
       - name: Upload APK (Android)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Android'
         with:
-          name: Sage_Android.apk
+          name: Saga_Android.apk
           path: src-tauri/gen/android/app/build/outputs/apk/universal/release/app-universal-release.apk
 
       - name: Release (Android)

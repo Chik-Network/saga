@@ -3,7 +3,7 @@ import { Params } from '../commands';
 import { HandlerContext } from '../handler';
 
 export async function handleCreateOffer(
-  params: Params<'chia_createOffer'>,
+  params: Params<'chik_createOffer'>,
   context: HandlerContext,
 ) {
   if (!(await context.promptIfEnabled())) {
@@ -32,7 +32,7 @@ export async function handleCreateOffer(
 }
 
 export async function handleTakeOffer(
-  params: Params<'chia_takeOffer'>,
+  params: Params<'chik_takeOffer'>,
   context: HandlerContext,
 ) {
   if (!(await context.promptIfEnabled())) {
@@ -49,7 +49,7 @@ export async function handleTakeOffer(
 }
 
 export async function handleCancelOffer(
-  params: Params<'chia_cancelOffer'>,
+  params: Params<'chik_cancelOffer'>,
   context: HandlerContext,
 ) {
   if (!(await context.promptIfEnabled())) {

@@ -84,7 +84,7 @@ export function TokenConfirmation({
       message: (
         <>
           <Trans>
-            You are issuing a new token. This will create a CAT (Chia Asset
+            You are issuing a new token. This will create a CAT (Chik Asset
             Token) that can be sent to other users and traded on exchanges.
           </Trans>{' '}
           {revocable && (
@@ -167,7 +167,7 @@ export function TokenConfirmation({
           variant='warning'
         >
           <Trans>
-            Only issue a revocable CAT if you understand the risks. Sage cannot
+            Only issue a revocable CAT if you understand the risks. Saga cannot
             revoke it; revocation currently requires external tools.
           </Trans>
         </ConfirmationAlert>

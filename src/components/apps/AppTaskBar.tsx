@@ -3,10 +3,10 @@ import { Blocks, X } from 'lucide-react';
 import clsx from 'clsx';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { AppIcon } from '@/components/apps/AppIcon.tsx';
-import { ListedSageAppView } from '@/bindings.ts';
+import { ListedSagaAppView } from '@/bindings.ts';
 import { MobileNavSheet } from '@/components/MobileNavSheet.tsx';
 
-type InstalledAppView = Exclude<ListedSageAppView, { kind: 'corrupted' }>;
+type InstalledAppView = Exclude<ListedSagaAppView, { kind: 'corrupted' }>;
 
 export interface AppTaskBarTab {
   app: InstalledAppView;

@@ -1,6 +1,6 @@
-name: sage-tauri
+name: saga-tauri
 options:
-  bundleIdPrefix: com.rigidnetwork.sage
+  bundleIdPrefix: com.rigidnetwork.saga
   deploymentTarget:
     iOS: 14.0
 fileGroups: [../../src]
@@ -10,8 +10,8 @@ configs:
 settingGroups:
   app:
     base:
-      PRODUCT_NAME: Sage
-      PRODUCT_BUNDLE_IDENTIFIER: com.rigidnetwork.sage
+      PRODUCT_NAME: Saga
+      PRODUCT_BUNDLE_IDENTIFIER: com.rigidnetwork.saga
       DEVELOPMENT_TEAM: NQJQRYZZG3
 targetTemplates:
   app:
@@ -25,20 +25,20 @@ targetTemplates:
     settings:
       groups: [app]
 targets:
-  sage-tauri_iOS:
+  saga-tauri_iOS:
     type: application
     platform: iOS
     sources:
       - path: Sources
       - path: Assets.xcassets
       - path: Externals
-      - path: sage-tauri_iOS
+      - path: saga-tauri_iOS
       - path: assets
         buildPhase: resources
         type: folder
       - path: LaunchScreen.storyboard
     info:
-      path: sage-tauri_iOS/Info.plist
+      path: saga-tauri_iOS/Info.plist
       properties:
         LSRequiresIPhoneOS: true
         UILaunchStoryboardName: LaunchScreen
@@ -55,7 +55,7 @@ targets:
         CFBundleShortVersionString: 0.14.0
         CFBundleVersion: "0.14.0"
     entitlements:
-      path: sage-tauri_iOS/sage-tauri_iOS.entitlements
+      path: saga-tauri_iOS/saga-tauri_iOS.entitlements
     scheme:
       environmentVariables:
         RUST_BACKTRACE: full

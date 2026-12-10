@@ -18,7 +18,7 @@ const outRoot = join(repoRoot, 'builtin-apps/build/dist');
 const runtimeOut = join(outRoot, 'runtime');
 const testOut = join(outRoot, 'sandbox-test');
 
-const userSdkDist = join(repoRoot, 'packages/sage-app-sdk/dist');
+const userSdkDist = join(repoRoot, 'packages/saga-app-sdk/dist');
 
 function copyDirFresh(src, dst) {
   rmSync(dst, { recursive: true, force: true });
@@ -36,7 +36,7 @@ function finalizeManifest(source, dist) {
     'pnpm',
     [
       'exec',
-      'sage-app',
+      'saga-app',
       'finalize-manifest',
       '--source',
       source,
@@ -53,7 +53,7 @@ function buildRuntimeApp(name) {
 
   copyDirFresh(src, out);
   copyRuntimeBridge(out);
-  finalizeManifest(join(src, 'sage-manifest.json'), out);
+  finalizeManifest(join(src, 'saga-manifest.json'), out);
 }
 
 function buildSandboxTestVariant({
@@ -95,39 +95,39 @@ for (const name of readdirSync(runtimeSrc)) {
 
 const sandboxTests = [
   {
-    sourceDirName: 'sage-storage-isolation',
-    outDirName: 'sage-storage-isolation-persistent',
-    manifestFileName: 'sage-manifest.persistent.json',
+    sourceDirName: 'saga-storage-isolation',
+    outDirName: 'saga-storage-isolation-persistent',
+    manifestFileName: 'saga-manifest.persistent.json',
   },
   {
-    sourceDirName: 'sage-storage-isolation',
-    outDirName: 'sage-storage-isolation-incognito',
-    manifestFileName: 'sage-manifest.incognito.json',
+    sourceDirName: 'saga-storage-isolation',
+    outDirName: 'saga-storage-isolation-incognito',
+    manifestFileName: 'saga-manifest.incognito.json',
   },
   {
     sourceDirName: 'storage-persistence',
     outDirName: 'storage-persistence-persistent',
-    manifestFileName: 'sage-manifest.persistent.json',
+    manifestFileName: 'saga-manifest.persistent.json',
   },
   {
     sourceDirName: 'storage-persistence',
     outDirName: 'storage-persistence-incognito',
-    manifestFileName: 'sage-manifest.incognito.json',
+    manifestFileName: 'saga-manifest.incognito.json',
   },
   {
     sourceDirName: 'storage-persistence',
     outDirName: 'storage-clear-persistent',
-    manifestFileName: 'sage-manifest.persistent.json',
+    manifestFileName: 'saga-manifest.persistent.json',
   },
   {
     sourceDirName: 'network-allow-a',
     outDirName: 'network-allow-a',
-    manifestFileName: 'sage-manifest.json',
+    manifestFileName: 'saga-manifest.json',
   },
   {
     sourceDirName: 'network-allow-b',
     outDirName: 'network-allow-b',
-    manifestFileName: 'sage-manifest.json',
+    manifestFileName: 'saga-manifest.json',
   },
 ];
 

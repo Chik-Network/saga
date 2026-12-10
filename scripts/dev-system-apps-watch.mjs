@@ -7,10 +7,10 @@ const PORT = 1421;
 // chokidar no longer supports globs, so watch directories and filter here.
 const watchPaths = [
   'builtin-apps/src/system',
-  'packages/sage-app-sdk/cli',
-  'packages/sage-app-sdk/src',
-  'packages/sage-system-app-sdk/src',
-  'packages/sage-app-ui/src',
+  'packages/saga-app-sdk/cli',
+  'packages/saga-app-sdk/src',
+  'packages/saga-system-app-sdk/src',
+  'packages/saga-app-ui/src',
 ];
 
 const SYSTEM_ROOT = 'builtin-apps/src/system/';

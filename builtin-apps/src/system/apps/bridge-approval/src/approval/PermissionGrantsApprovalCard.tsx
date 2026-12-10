@@ -1,9 +1,9 @@
-import { PermissionEditor, type RequestedPermissionsView } from 'sage-app-ui';
+import { PermissionEditor, type RequestedPermissionsView } from 'saga-app-ui';
 import type {
   RustBridgeApprovalRequest,
-  SageGrantedPermissionsView,
-  SageNetworkWhitelistEntry,
-} from 'sage-system-app-sdk';
+  SagaGrantedPermissionsView,
+  SagaNetworkWhitelistEntry,
+} from 'saga-system-app-sdk';
 
 interface Props {
   approval: Extract<RustBridgeApprovalRequest, { kind: 'permissionGrants' }>;
@@ -14,8 +14,8 @@ export function PermissionGrantsApprovalCard({ approval }: Props) {
   const capabilityDefinitions = approval.capabilities.map(
     (item) => item.definition,
   );
-  const sharedNetworkWhitelist: SageNetworkWhitelistEntry[] = [];
-  const networkWhitelistByNetwork: Record<string, SageNetworkWhitelistEntry[]> =
+  const sharedNetworkWhitelist: SagaNetworkWhitelistEntry[] = [];
+  const networkWhitelistByNetwork: Record<string, SagaNetworkWhitelistEntry[]> =
     {};
 
   for (const target of approval.networkWhitelist) {
@@ -47,7 +47,7 @@ export function PermissionGrantsApprovalCard({ approval }: Props) {
     },
   };
 
-  const grantedPermissions: SageGrantedPermissionsView = {
+  const grantedPermissions: SagaGrantedPermissionsView = {
     capabilities,
     network: {
       whitelist: sharedNetworkWhitelist,

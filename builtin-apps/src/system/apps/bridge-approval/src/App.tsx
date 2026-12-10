@@ -1,30 +1,30 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { AppIcon, appIconFromCommonView, AppModalShell } from 'sage-app-ui';
+import { AppIcon, appIconFromCommonView, AppModalShell } from 'saga-app-ui';
 import {
-  useSageSystemClient,
+  useSagaSystemClient,
   type PendingBridgeApprovalView,
-  type SageAppRuntimeRecordView,
-} from 'sage-system-app-sdk';
+  type SagaAppRuntimeRecordView,
+} from 'saga-system-app-sdk';
 import { Clock } from 'lucide-react';
 import { AppApprovalBody } from './approval/AppApprovalBody';
 import { parseXchFee } from './approval/fee';
 import { sendXchHandleState } from './approval/handle';
 
 function appNameFromRuntime(
-  runtime: SageAppRuntimeRecordView | null,
+  runtime: SagaAppRuntimeRecordView | null,
 ): string | null {
   return runtime?.app.common.activeSnapshot.manifest.name ?? null;
 }
 
 function appIconFromRuntime(
-  runtime: SageAppRuntimeRecordView | null,
+  runtime: SagaAppRuntimeRecordView | null,
 ): AppIcon | null {
   if (!runtime) return null;
   return appIconFromCommonView(runtime.app.common);
 }
 
 function appIdFromRuntime(
-  runtime: SageAppRuntimeRecordView | null,
+  runtime: SagaAppRuntimeRecordView | null,
 ): string | null {
   return runtime?.app.common.identity.id ?? null;
 }
@@ -71,7 +71,7 @@ function MetaPill({ children }: { children: React.ReactNode }) {
 }
 
 export function App() {
-  const sage = useSageSystemClient();
+  const saga = useSagaSystemClient();
 
   const [approvals, setApprovals] = useState<PendingBridgeApprovalView[]>([]);
   const [activeAppId, setActiveAppId] = useState<string | null>(null);
@@ -90,7 +90,7 @@ export function App() {
   const [handleAck, setHandleAck] = useState<string | null>(null);
 
   async function refreshActiveRuntime() {
-    const active = await sage.runtimeManager.getActiveTaskbarRuntime();
+    const active = await saga.runtimeManager.getActiveTaskbarRuntime();
 
     setActiveAppId(appIdFromRuntime(active));
     setActiveAppName(appNameFromRuntime(active));
@@ -108,8 +108,8 @@ export function App() {
     async function refreshInitialState() {
       try {
         const [pending, active] = await Promise.all([
-          sage.bridgeApprovals.listPending(),
-          sage.runtimeManager.getActiveTaskbarRuntime(),
+          saga.bridgeApprovals.listPending(),
+          saga.runtimeManager.getActiveTaskbarRuntime(),
         ]);
 
         setApprovals(pending);
@@ -125,14 +125,14 @@ export function App() {
     }
 
     void refreshInitialState();
-  }, [sage]);
+  }, [saga]);
 
   useEffect(() => {
-    const offApprovals = sage.bridgeApprovals.onChanged((event) => {
+    const offApprovals = saga.bridgeApprovals.onChanged((event) => {
       setApprovals(event.approvals);
     });
 
-    const offActiveRuntime = sage.runtimeManager.onActiveTaskbarRuntimeChanged(
+    const offActiveRuntime = saga.runtimeManager.onActiveTaskbarRuntimeChanged(
       () => {
         void refreshActiveRuntime().catch((err) => {
           console.error('[approval] failed to refresh active runtime', err);
@@ -144,7 +144,7 @@ export function App() {
       offApprovals();
       offActiveRuntime();
     };
-  }, [sage]);
+  }, [saga]);
 
   const activeApprovals = useMemo(() => {
     if (!activeAppId) return [];
@@ -211,7 +211,7 @@ export function App() {
     setError(null);
 
     try {
-      await sage.bridgeApprovals.resolve({
+      await saga.bridgeApprovals.resolve({
         approvalId: activeApproval.approvalId,
         approved,
         reason: approved ? null : 'User denied the request',
@@ -220,7 +220,7 @@ export function App() {
               kind: 'sendXch',
               response: {
                 selectedFee: selectedFeeMojos,
-                // Sage rejects the send if the handle resolves anywhere else
+                // Saga rejects the send if the handle resolves anywhere else
                 // by the time it's submitted.
                 confirmedAddress: handle?.address ?? null,
               },
@@ -228,7 +228,7 @@ export function App() {
           : undefined,
       });
 
-      setApprovals(await sage.bridgeApprovals.listPending());
+      setApprovals(await saga.bridgeApprovals.listPending());
     } catch (err) {
       setError(err instanceof Error ? err.message : String(err));
     } finally {
@@ -251,7 +251,7 @@ export function App() {
             <button
               type='button'
               onClick={() => {
-                void sage.runtimeManager.closeSelf();
+                void saga.runtimeManager.closeSelf();
               }}
               className='rounded-md border border-border px-3 py-2 text-sm hover:bg-muted'
             >

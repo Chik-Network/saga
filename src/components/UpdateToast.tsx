@@ -17,7 +17,7 @@ export function updateToastId(version: string) {
 export function showUpdateToast(update: LatestRelease, onDismiss: () => void) {
   const updateVersion = update.version;
   // The toast renders outside Lingui's provider, so it can't use <Trans>.
-  const message = t`Sage ${updateVersion} is available.`;
+  const message = t`Saga ${updateVersion} is available.`;
   const hint = t`Click to view the release.`;
 
   toast.info(

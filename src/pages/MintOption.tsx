@@ -30,7 +30,7 @@ import { useNavigate } from 'react-router-dom';
 
 /**
  * The mojo the option itself is made of, which minting spends on top of the underlying. It's
- * `OPTION_AMOUNT` in `sage-wallet`.
+ * `OPTION_AMOUNT` in `saga-wallet`.
  */
 const OPTION_MOJOS = 1;
 

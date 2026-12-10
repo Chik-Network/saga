@@ -101,10 +101,10 @@ export function PriceProvider({ children }: { children: ReactNode }) {
       }
     };
 
-    const fetchChiaPrice = async () => {
+    const fetchChikPrice = async () => {
       try {
         const response = await fetch(
-          `https://api.coingecko.com/api/v3/simple/price?ids=chia&vs_currencies=${vsCurrency}`,
+          `https://api.coingecko.com/api/v3/simple/price?ids=chik&vs_currencies=${vsCurrency}`,
         );
 
         if (!response.ok) {
@@ -112,7 +112,7 @@ export function PriceProvider({ children }: { children: ReactNode }) {
         }
 
         const data = await response.json();
-        const newPrice = data.chia?.[vsCurrency];
+        const newPrice = data.chik?.[vsCurrency];
 
         if (cancelled) return;
 
@@ -123,7 +123,7 @@ export function PriceProvider({ children }: { children: ReactNode }) {
           // Don't update the price if it's invalid, keep the previous value
         }
       } catch (error) {
-        console.error('Failed to fetch Chia price:', error);
+        console.error('Failed to fetch Chik price:', error);
         // Don't set to 0, keep the previous value
       }
     };
@@ -131,7 +131,7 @@ export function PriceProvider({ children }: { children: ReactNode }) {
     const fetchPrices = async () => {
       setIsPriceLoading(true);
       try {
-        await Promise.all([fetchCatPrices(), fetchChiaPrice()]);
+        await Promise.all([fetchCatPrices(), fetchChikPrice()]);
       } finally {
         setIsPriceLoading(false);
       }

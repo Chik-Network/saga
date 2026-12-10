@@ -1,11 +1,11 @@
-import { SystemModalShell } from 'sage-app-ui';
+import { SystemModalShell } from 'saga-app-ui';
 import { useLoadState } from './hooks/useLoadState';
 import { UpdateReviewBody } from './components/UpdateReviewBody';
 import { PermissionsReviewBody } from './components/PermissionsReviewBody';
-import { useSageSystemClient } from 'sage-system-app-sdk';
+import { useSagaSystemClient } from 'saga-system-app-sdk';
 
 export function App() {
-  const sage = useSageSystemClient();
+  const saga = useSagaSystemClient();
   const { state, reload } = useLoadState();
 
   if (state.kind === 'loading') {

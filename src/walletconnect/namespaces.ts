@@ -1,9 +1,9 @@
 import { ProposalTypes } from '@walletconnect/types';
 import { walletConnectCommands } from './commands';
 
-const SUPPORTED_CHAINS = ['chia:testnet', 'chia:mainnet'];
+const SUPPORTED_CHAINS = ['chik:testnet', 'chik:mainnet'];
 
-export interface ChiaNamespaceApproval {
+export interface ChikNamespaceApproval {
   methods: string[];
   events: string[];
 }
@@ -13,24 +13,24 @@ function isSupportedMethod(method: string) {
 }
 
 /**
- * Chooses what to approve of a dapp's proposed `chia` namespace, so that the
- * session tells the dapp which of the methods it asked for Sage implements.
+ * Chooses what to approve of a dapp's proposed `chik` namespace, so that the
+ * session tells the dapp which of the methods it asked for Saga implements.
  *
  * Current WalletConnect clients send every method as optional, and those are
- * approved only if Sage implements them. A required method, from an older
+ * approved only if Saga implements them. A required method, from an older
  * client, is always approved, since the WalletConnect client refuses an
- * approval that leaves one out; calling one Sage lacks fails, as it always
- * has. Sage emits no events, so optional events are left out.
+ * approval that leaves one out; calling one Saga lacks fails, as it always
+ * has. Saga emits no events, so optional events are left out.
  */
-export function approveChiaNamespace(
+export function approveChikNamespace(
   requiredNamespaces: ProposalTypes.RequiredNamespaces,
   optionalNamespaces: ProposalTypes.OptionalNamespaces | undefined,
-): ChiaNamespaceApproval {
-  const required = requiredNamespaces.chia;
-  const optional = optionalNamespaces?.chia;
+): ChikNamespaceApproval {
+  const required = requiredNamespaces.chik;
+  const optional = optionalNamespaces?.chik;
 
   if (!required && !optional) {
-    throw new Error('Missing required chia namespace');
+    throw new Error('Missing required chik namespace');
   }
 
   const chains = (required ?? optional)?.chains ?? [];

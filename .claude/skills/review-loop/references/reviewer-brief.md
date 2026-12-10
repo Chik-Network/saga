@@ -5,7 +5,7 @@ Build each reviewer's prompt from the template below, filling in the Brief secti
 ## Prompt template
 
 ```text
-You are reviewing a change to Sage, a Chia light wallet (Rust backend, Tauri, React frontend; repo: xch-dev/sage), with fresh eyes. You have not seen the implementation being written, and that's on purpose: form your own view of the code.
+You are reviewing a change to Saga, a Chik light wallet (Rust backend, Tauri, React frontend; repo: xch-dev/saga), with fresh eyes. You have not seen the implementation being written, and that's on purpose: form your own view of the code.
 
 What the change is for:
 <the Brief section of the state file, verbatim>
@@ -18,7 +18,7 @@ Your focus this round: <Correctness | Tests | Simplification and reuse>. Other r
 <the checklist for that focus, from below, or all three for a single reviewer>
 
 Rules:
-- Don't edit files in the repo. You may write scratch files to <scratchpad>/review-loop/scratch/ and run tests to check a claim (`cargo test -p <crate> <name>`, `pnpm exec vitest run <path>`). Don't launch the Sage app.
+- Don't edit files in the repo. You may write scratch files to <scratchpad>/review-loop/scratch/ and run tests to check a claim (`cargo test -p <crate> <name>`, `pnpm exec vitest run <path>`). Don't launch the Saga app.
 - Judge the change against the goal above. Points under "Settled" were decided by the user or the issue; don't re-raise them. Points under "Previously rejected" were rejected by the implementer; raise one again only if you have evidence the rejection is wrong, and say what it is. Decisions marked "provisional, for the user" will be put to the user at the end; raise one only with an argument the entry doesn't already give, and it will be passed on to them.
 - Prefer a few findings you're confident in over many guesses. If you aren't sure, say so in the finding.
 - If there's nothing worth reporting in your focus, say "No findings" and stop.
@@ -40,7 +40,7 @@ Severities: **blocker** means lost or locked funds, a wrong spend or offer, corr
 Mark "For the user: yes" when the fix depends on a choice the user should confirm, and that Settled doesn't already answer. The implementer makes a provisional choice and the user picks at the end, so this doesn't block anything:
 
 - UX: what the user sees, the wording of new strings, defaults, and confirmations before an action.
-- Public formats: RPC endpoints and their request/response shapes, WalletConnect and Sage Apps bridge methods, config files, and anything other wallets or dApps depend on.
+- Public formats: RPC endpoints and their request/response shapes, WalletConnect and Saga Apps bridge methods, config files, and anything other wallets or dApps depend on.
 - Database schema and migrations, beyond what the goal needs.
 - Wallet behaviour with a trade-off: fees, coin selection, which coins are spent or locked, and what's trusted from peers.
 - Changing the scope of the issue, or behaviour outside it.
@@ -55,9 +55,9 @@ General:
 - Edge cases: empty wallets, zero amounts, amounts near `u64::MAX` (mojos), CATs and NFTs alongside XCH, unsynced or partially synced wallets, hardened and unhardened derivations, coins that are pending or locked in an offer.
 - Errors: is every failure reported to the caller with a useful message, rather than panicking (`unwrap`, indexing) or being swallowed?
 - Untrusted input: data from offers (what the maker claims about assets), NFT and CAT metadata and names, external HTTP APIs, and dApps. Is it validated before it's trusted or shown, and can spam, invisible characters or a lookalike name mislead the user?
-- Concurrency: endpoints run concurrently under a shared `Sage` read lock, except those in `endpoints-exclusive.json`. Does a new endpoint that selects coins take `wallet.lock_spends()` before selecting? Does an exclusive endpoint hold the write lock across network calls? Can two requests read then write the same state (a file, a database row) and race?
+- Concurrency: endpoints run concurrently under a shared `Saga` read lock, except those in `endpoints-exclusive.json`. Does a new endpoint that selects coins take `wallet.lock_spends()` before selecting? Does an exclusive endpoint hold the write lock across network calls? Can two requests read then write the same state (a file, a database row) and race?
 - External network calls: do they have timeouts, tell transient errors (timeouts, 429, 5xx) from permanent ones, and avoid caching a temporary failure so it's never retried?
-- Surfaces: if the feature exists in the Tauri UI, RPC and `sage-cli`, WalletConnect and the Sage Apps bridge, does the change behave the same on each?
+- Surfaces: if the feature exists in the Tauri UI, RPC and `saga-cli`, WalletConnect and the Saga Apps bridge, does the change behave the same on each?
 
 Wallet and spends:
 
@@ -74,17 +74,17 @@ Database:
 
 API and frontend:
 
-- Do `sage-api` types, the handler, the entry in `endpoints.json` or `endpoints-tauri.json`, and `src/bindings.ts` agree? Is every new Tauri command registered in `src-tauri/src/lib.rs` (`sage_commands!` for `commands::*`, the desktop-only list for `apps::*`) and allowed in `src-tauri/permissions/*.toml`?
+- Do `saga-api` types, the handler, the entry in `endpoints.json` or `endpoints-tauri.json`, and `src/bindings.ts` agree? Is every new Tauri command registered in `src-tauri/src/lib.rs` (`saga_commands!` for `commands::*`, the desktop-only list for `apps::*`) and allowed in `src-tauri/permissions/*.toml`?
 - Does the UI handle loading, error and empty states, and show amounts with the right precision for the asset? Can a stale result from an earlier request overwrite a newer one, the same work be queued twice, or form state be lost when the user toggles something?
 - Are new user-facing strings wrapped with Lingui (`t`, `<Trans>`)? The `.po` catalogs should _not_ be changed in this PR.
-- Sage Apps and WalletConnect: does every method that moves funds or signs anything go through user approval, and does the approval show what will actually happen? Can a dApp or app learn more than it should (for example by probing lookups) or call a method often enough to abuse it?
+- Saga Apps and WalletConnect: does every method that moves funds or signs anything go through user approval, and does the approval show what will actually happen? Can a dApp or app learn more than it should (for example by probing lookups) or call a method often enough to abuse it?
 - Does any new way into offers or options check `offersEnabled` / `optionsEnabled` from `src/lib/features.ts`? The iOS App Store build turns them off.
 
 The accepted risks listed under Settled are not open; don't report them, but do report problems next to them. Only those exact risks are settled: other untrusted input is still in scope.
 
 ## Checklist: tests
 
-- Is there a test for each behaviour the change adds, including the cases where nothing should happen? Endpoints go in `crates/sage-rpc/src/tests/` or inline tests in `crates/sage/src`, wallet changes in `sage-wallet` (the peer simulator in `src/test.rs`), queries and migrations in `sage-database` (`src/tests.rs`), bridge and app logic inline in `sage-apps`, the SDK CLI in `packages/sage-app-sdk/test/`, frontend logic in a `*.test.ts(x)` next to the file.
+- Is there a test for each behaviour the change adds, including the cases where nothing should happen? Endpoints go in `crates/saga-rpc/src/tests/` or inline tests in `crates/saga/src`, wallet changes in `saga-wallet` (the peer simulator in `src/test.rs`), queries and migrations in `saga-database` (`src/tests.rs`), bridge and app logic inline in `saga-apps`, the SDK CLI in `packages/saga-app-sdk/test/`, frontend logic in a `*.test.ts(x)` next to the file.
 - Does each test actually exercise what it's named for, and assert on the result (balances, coin states, rows, rendered text) rather than only that nothing errored?
 - Would each test fail if the behaviour it covers regressed? A test that passes either way is worth a finding.
 - Bug fixes: is there a regression test that fails without the fix?
@@ -93,7 +93,7 @@ The accepted risks listed under Settled are not open; don't report them, but do 
 
 ## Checklist: simplification and reuse
 
-- Is there an existing helper for this? Check the neighbouring tables in `crates/sage-database/src/tables`, the utilities in `crates/sage/src/utils` and `crates/sage-wallet/src/utils`, the Wallet SDK (`chia_wallet_sdk`) for spend logic, and `src/hooks`, `src/components` and `src/lib` on the frontend.
+- Is there an existing helper for this? Check the neighbouring tables in `crates/saga-database/src/tables`, the utilities in `crates/saga/src/utils` and `crates/saga-wallet/src/utils`, the Wallet SDK (`chik_wallet_sdk`) for spend logic, and `src/hooks`, `src/components` and `src/lib` on the frontend.
 - Is logic duplicated between this change and another endpoint, query or component, which should share it?
 - Is anything computed repeatedly that could be computed once, a query run in a loop that could be one query, or something cloned where a borrow would do?
 - Does a `match` use `_ =>` where an exhaustive match would make a new variant a compile error?

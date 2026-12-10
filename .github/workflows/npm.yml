@@ -52,5 +52,5 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Publish
-        working-directory: packages/sage-app-sdk
+        working-directory: packages/saga-app-sdk
         run: npm publish

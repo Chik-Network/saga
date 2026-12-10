@@ -1,10 +1,10 @@
 [workspace.package]
 readme = "README.md"
-keywords = ["chia", "wallet", "blockchain", "crypto"]
+keywords = ["chik", "wallet", "blockchain", "crypto"]
 categories = ["cryptography::cryptocurrencies"]
 
 [workspace]
-members = ["src-tauri", "crates/*", "crates/sage-api/macro", "tauri-plugin-sage"]
+members = ["src-tauri", "crates/*", "crates/saga-api/macro", "tauri-plugin-saga"]
 resolver = "2"
 
 [workspace.lints.rust]
@@ -47,17 +47,17 @@ result_large_err = "allow"
 assert_is_empty = "allow"
 
 [workspace.dependencies]
-sage = { path = "./crates/sage" }
-sage-api = { path = "./crates/sage-api" }
-sage-api-macro = { path = "./crates/sage-api/macro" }
-sage-client = { path = "./crates/sage-client" }
-sage-config = { path = "./crates/sage-config" }
-sage-database = { path = "./crates/sage-database" }
-sage-keychain = { path = "./crates/sage-keychain" }
-sage-wallet = { path = "./crates/sage-wallet" }
-sage-assets = { path = "./crates/sage-assets" }
-sage-apps = { path = "./crates/sage-apps" }
-sage-rpc = { path = "./crates/sage-rpc" }
+saga = { path = "./crates/saga" }
+saga-api = { path = "./crates/saga-api" }
+saga-api-macro = { path = "./crates/saga-api/macro" }
+saga-client = { path = "./crates/saga-client" }
+saga-config = { path = "./crates/saga-config" }
+saga-database = { path = "./crates/saga-database" }
+saga-keychain = { path = "./crates/saga-keychain" }
+saga-wallet = { path = "./crates/saga-wallet" }
+saga-assets = { path = "./crates/saga-assets" }
+saga-apps = { path = "./crates/saga-apps" }
+saga-rpc = { path = "./crates/saga-rpc" }
 
 # Serialization
 serde = "1.0.204"
@@ -77,7 +77,7 @@ tauri-plugin-window-state = "2.4.1"
 tauri-plugin-barcode-scanner = "2.4.5"
 tauri-plugin-biometric = "2.3.2"
 tauri-plugin-safe-area-insets = "0.1.0"
-tauri-plugin-sage = { path = "./tauri-plugin-sage" }
+tauri-plugin-saga = { path = "./tauri-plugin-saga" }
 tauri-build = "2.5.5"
 tauri-plugin = "2.5.3"
 
@@ -89,11 +89,16 @@ tauri-specta = "2.0.0-rc.21"
 # OpenAPI
 utoipa = "5.2.0"
 
-# Chia
-chia-wallet-sdk = { version = "0.39.0", features = ["rustls", "offer-compression", "peer-simulator", "action-layer"] }
-chia_streamable_macro = "0.54.0"
-chia-traits = "0.54.0"
-chia-sha2 = "0.54.0"
+# Chik
+chik-wallet-sdk = { version = "0.39.0", path = "../chik-wallet-sdk", features = [
+    "rustls",
+    "offer-compression",
+    "peer-simulator",
+    "action-layer",
+] }
+chik_streamable_macro = "0.54.0"
+chik-traits = "0.54.0"
+chik-sha2 = "0.54.0"
 bip39 = "2.0.0"
 bech32 = "0.9.1"
 rand = "0.8.5"
@@ -157,7 +162,21 @@ tower = "0.5.3"
 # debuginfo back when you need to inspect variables in a debugger.
 debug = "line-tables-only"
 
+# `chik-wallet-sdk` vendors the Rue compiler so it speaks `clvk`. Cargo only honours `[patch]`
+# in the root workspace, so the same table has to be repeated here for the path dependency.
 [patch.crates-io]
+rue-ast = { path = "../chik-wallet-sdk/vendor/rue-ast" }
+rue-clvm = { path = "../chik-wallet-sdk/vendor/rue-clvm" }
+rue-compiler = { path = "../chik-wallet-sdk/vendor/rue-compiler" }
+rue-diagnostic = { path = "../chik-wallet-sdk/vendor/rue-diagnostic" }
+rue-hir = { path = "../chik-wallet-sdk/vendor/rue-hir" }
+rue-lexer = { path = "../chik-wallet-sdk/vendor/rue-lexer" }
+rue-lint = { path = "../chik-wallet-sdk/vendor/rue-lint" }
+rue-lir = { path = "../chik-wallet-sdk/vendor/rue-lir" }
+rue-options = { path = "../chik-wallet-sdk/vendor/rue-options" }
+rue-parser = { path = "../chik-wallet-sdk/vendor/rue-parser" }
+rue-types = { path = "../chik-wallet-sdk/vendor/rue-types" }
+
 tauri-runtime = { git = "https://github.com/Rigidity/tauri.git", rev = "8b205bb844bd56b4ee027905d1b068553d867ebe" }
 tauri-runtime-wry = { git = "https://github.com/Rigidity/tauri.git", rev = "8b205bb844bd56b4ee027905d1b068553d867ebe" }
 tauri-utils = { git = "https://github.com/Rigidity/tauri.git", rev = "8b205bb844bd56b4ee027905d1b068553d867ebe" }

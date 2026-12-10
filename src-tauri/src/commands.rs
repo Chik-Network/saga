@@ -4,13 +4,12 @@ use crate::{
     app_state::{self, AppState, Initialized, RpcServerState},
     error::{Error, Result},
 };
-use reqwest::StatusCode;
-use sage_api::{wallet_connect::*, *};
-use sage_api_macro::impl_endpoints_tauri;
+use saga_api::{wallet_connect::*, *};
+use saga_api_macro::impl_endpoints_tauri;
 #[cfg(not(mobile))]
-use sage_apps::ensure_initial_sandbox_run;
-use sage_config::{NetworkConfig, Wallet, WalletDefaults};
-use serde::{Deserialize, Serialize};
+use saga_apps::ensure_initial_sandbox_run;
+use saga_config::{NetworkConfig, Wallet, WalletDefaults};
+use serde::Serialize;
 use specta::{Type, specta};
 use tauri::{AppHandle, State, command};
 use tokio::time::sleep;
@@ -32,11 +31,11 @@ pub async fn initialize(
         return result.clone();
     }
 
-    let mut sage = state.write().await;
-    let result = app_state::initialize(app_handle.clone(), &mut sage)
+    let mut saga = state.write().await;
+    let result = app_state::initialize(app_handle.clone(), &mut saga)
         .await
         .map_err(Into::into);
-    drop(sage);
+    drop(saga);
 
     *initialized = Some(result.clone());
     result?;
@@ -66,7 +65,7 @@ pub async fn initialize(
     Ok(())
 }
 
-/// Exits the app. This is used when initialization fails, since Sage can't continue safely.
+/// Exits the app. This is used when initialization fails, since Saga can't continue safely.
 #[command]
 #[specta]
 #[allow(clippy::needless_pass_by_value)] // Tauri commands can't take the handle by reference
@@ -148,9 +147,9 @@ pub async fn set_rpc_run_on_startup(
     state: State<'_, AppState>,
     run_on_startup: bool,
 ) -> Result<()> {
-    let mut sage = state.write().await;
-    sage.config.rpc.enabled = run_on_startup;
-    sage.save_config()?;
+    let mut saga = state.write().await;
+    saga.config.rpc.enabled = run_on_startup;
+    saga.save_config()?;
     Ok(())
 }
 
@@ -211,37 +210,14 @@ pub async fn move_key(state: State<'_, AppState>, fingerprint: u32, index: u32) 
 #[command]
 #[specta]
 pub async fn download_cni_offercode(code: String) -> Result<String> {
-    #[derive(Serialize)]
-    struct Request {
-        code: String,
-    }
-
-    #[derive(Deserialize)]
-    struct Response {
-        offer: String,
-    }
-
-    let response = reqwest::Client::new()
-        .post("https://offercodes.chia.net/download_offer")
-        .json(&Request { code: code.clone() })
-        .send()
-        .await?;
-
-    if response.status() != StatusCode::OK {
-        return Err(crate::error::Error {
-            kind: ErrorKind::Nfc,
-            reason: format!(
-                "Invalid offer code {code}: Server responded with code {}",
-                response.status()
-            ),
-            handle_error_code: None,
-            recipients: None,
-        });
-    }
-
-    let response = response.json::<Response>().await?.offer;
-
-    Ok(response)
+    Err(crate::error::Error {
+        kind: ErrorKind::Nfc,
+        reason: format!(
+            "Offer codes are served by a Chia-only service, so they aren't available on Chik yet (code {code})"
+        ),
+        handle_error_code: None,
+        recipients: None,
+    })
 }
 
 #[derive(Serialize, Type)]

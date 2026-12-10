@@ -1,5 +1,5 @@
-import { AppIcon, AppModalShell } from 'sage-app-ui';
-import { formatSageError } from 'sage-system-app-sdk';
+import { AppIcon, AppModalShell } from 'saga-app-ui';
+import { formatSagaError } from 'saga-system-app-sdk';
 import { useEffect, useMemo, useState } from 'react';
 import {
   closeSelf,
@@ -58,7 +58,7 @@ export function App() {
         }
       } catch (err) {
         if (!disposed) {
-          setError(formatSageError(err));
+          setError(formatSagaError(err));
         }
       } finally {
         if (!disposed) {
@@ -102,7 +102,7 @@ export function App() {
       }
     } catch (err) {
       setRunning(false);
-      setError(formatSageError(err));
+      setError(formatSagaError(err));
     }
   }
 

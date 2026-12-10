@@ -184,14 +184,14 @@ jobs:
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'MacOS'
         with:
-          name: Sage.app
+          name: Saga.app
           path: target/${{ matrix.mac_target }}/release/bundle/macos/*.app
 
       - name: Upload DMG (MacOS)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'MacOS'
         with:
-          name: Sage.dmg
+          name: Saga.dmg
           path: target/${{ matrix.mac_target }}/release/bundle/dmg/*.dmg
 
       - name: Release (MacOS)
@@ -211,28 +211,28 @@ jobs:
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Linux (x64)'
         with:
-          name: Sage_x64.flatpak
+          name: Saga_x64.flatpak
           path: target/release/bundle/flatpak/*.flatpak
 
       - name: Upload DEB (Linux x64)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Linux (x64)'
         with:
-          name: Sage_x64.deb
+          name: Saga_x64.deb
           path: target/release/bundle/deb/*.deb
 
       - name: Upload DMG (Linux x64)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Linux (x64)'
         with:
-          name: Sage_x64.rpm
+          name: Saga_x64.rpm
           path: target/release/bundle/rpm/*.rpm
 
       - name: Upload AppImage (Linux x64)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Linux (x64)'
         with:
-          name: Sage_x64.AppImage
+          name: Saga_x64.AppImage
           path: target/release/bundle/appimage/*.AppImage
 
       - name: Release (Linux x64)
@@ -250,21 +250,21 @@ jobs:
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Linux (ARM)'
         with:
-          name: Sage_ARM64.deb
+          name: Saga_ARM64.deb
           path: target/aarch64-unknown-linux-gnu/release/bundle/deb/*.deb
 
       - name: Upload DMG (Linux ARM)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Linux (ARM)'
         with:
-          name: Sage_ARM64.rpm
+          name: Saga_ARM64.rpm
           path: target/aarch64-unknown-linux-gnu/release/bundle/rpm/*.rpm
 
       - name: Upload AppImage (Linux ARM)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Linux (ARM)'
         with:
-          name: Sage_ARM64.AppImage
+          name: Saga_ARM64.AppImage
           path: target/aarch64-unknown-linux-gnu/release/bundle/appimage/*.AppImage
 
       - name: Release (Linux ARM)
@@ -281,14 +281,14 @@ jobs:
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Windows (x64)'
         with:
-          name: Sage_x64.msi
+          name: Saga_x64.msi
           path: target/release/bundle/msi/*.msi
 
       - name: Upload EXE (Windows x64)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Windows (x64)'
         with:
-          name: Sage_x64.exe
+          name: Saga_x64.exe
           path: target/release/bundle/nsis/*.exe
 
       - name: Release (Windows x64)
@@ -304,14 +304,14 @@ jobs:
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Windows (ARM)'
         with:
-          name: Sage_ARM64.msi
+          name: Saga_ARM64.msi
           path: target/aarch64-pc-windows-msvc/release/bundle/msi/*.msi
 
       - name: Upload EXE (Windows ARM)
         uses: actions/upload-artifact@v7
         if: matrix.platform_name == 'Windows (ARM)'
         with:
-          name: Sage_ARM64.exe
+          name: Saga_ARM64.exe
           path: target/aarch64-pc-windows-msvc/release/bundle/nsis/*.exe
 
       - name: Release (Windows ARM)

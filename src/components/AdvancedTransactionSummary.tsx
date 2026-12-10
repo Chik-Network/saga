@@ -168,7 +168,7 @@ export function calculateTransaction(
     if (input.asset && !input.asset.asset_id) {
       if (!isEphemeral) {
         spent.push({
-          badge: 'Chia',
+          badge: 'Chik',
           label: `${formatNumber({
             value: fromMojos(input.amount, xch.precision),
             minimumFractionDigits: 0,
@@ -191,7 +191,7 @@ export function calculateTransaction(
         };
 
         created.push({
-          badge: 'Chia',
+          badge: 'Chik',
           label: formatFungibleAmount(fungible),
           assetKey: 'xch',
           fungible,

@@ -1,4 +1,4 @@
-import type { RustBridgeApprovalRequest } from 'sage-system-app-sdk';
+import type { RustBridgeApprovalRequest } from 'saga-system-app-sdk';
 import { CapabilityGrantApprovalCard } from './CapabilityGrantApprovalCard';
 import { CreateOfferApprovalCard } from './CreateOfferApprovalCard';
 import { GetSecretKeyApprovalCard } from './GetSecretKeyApprovalCard';

@@ -1,9 +1,9 @@
 import {
-  getSageSystemClient,
+  getSagaSystemClient,
   type SandboxStateView,
-} from 'sage-system-app-sdk';
+} from 'saga-system-app-sdk';
 
-const client = await getSageSystemClient();
+const client = await getSagaSystemClient();
 
 export type { SandboxStateView };
 

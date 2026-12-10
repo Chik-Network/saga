@@ -1,5 +1,5 @@
-import type { AppIcon } from 'sage-app-ui';
-import type { SageAppIconView } from 'sage-system-app-sdk';
+import type { AppIcon } from 'saga-app-ui';
+import type { SagaAppIconView } from 'saga-system-app-sdk';
 
 export type DonationMode = 'usd' | 'xch';
 
@@ -80,7 +80,7 @@ export function formatXchAmount(value: number): string {
 }
 
 export function appIconFromInline(
-  icon: SageAppIconView | null | undefined,
+  icon: SagaAppIconView | null | undefined,
 ): AppIcon | null {
   if (!icon) return null;
 
@@ -94,7 +94,7 @@ export function appIconFromInline(
 }
 
 export function inlineImageSrc(
-  icon: SageAppIconView | null | undefined,
+  icon: SagaAppIconView | null | undefined,
 ): string | null {
   if (!icon) return null;
 

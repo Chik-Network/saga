@@ -280,7 +280,7 @@ function AssetDisplay({
                       {token.asset_id
                         ? token.displayName ||
                           `${token.asset_id.slice(0, 8)}...`
-                        : t`Chia`}
+                        : t`Chik`}
                     </span>
                   </li>
                 ))}

@@ -130,7 +130,7 @@ export default function Login() {
                   <Button
                     variant='outline'
                     onClick={openRelease}
-                    title={t`Sage ${updateVersion} is available. Open its release page to download it.`}
+                    title={t`Saga ${updateVersion} is available. Open its release page to download it.`}
                   >
                     <CircleArrowUp
                       className='h-4 w-4 mr-2 text-primary'
@@ -237,7 +237,7 @@ function Welcome() {
   return (
     <Container>
       <div className='text-center text-6xl'>
-        Sage <Trans>Wallet</Trans>
+        Saga <Trans>Wallet</Trans>
       </div>
 
       <div className='text-center mt-4'>

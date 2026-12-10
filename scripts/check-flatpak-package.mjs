@@ -13,7 +13,7 @@ const buildDir = resolve(process.argv[2]);
 const runtime = ['build', '--runtime', '--readonly', buildDir];
 const libraries = execFileSync(
   'flatpak',
-  [...runtime, 'ldd', '-r', '/app/bin/sage-tauri'],
+  [...runtime, 'ldd', '-r', '/app/bin/saga-tauri'],
   { encoding: 'utf8' },
 );
 assert.doesNotMatch(libraries, /not found|undefined symbol/, libraries);

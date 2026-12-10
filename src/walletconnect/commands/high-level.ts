@@ -6,12 +6,12 @@ import { Params, Return } from '../commands';
 import { HandlerContext } from '../handler';
 
 export async function handleUpdateCat(
-  params: Params<'chia_updateCat'>,
-): Promise<Return<'chia_updateCat'>> {
+  params: Params<'chik_updateCat'>,
+): Promise<Return<'chik_updateCat'>> {
   const assetId = normalizeAssetId(params.assetId);
   const { token } = await commands.getToken({ asset_id: assetId });
 
-  // Only a CAT the wallet already knows can be labelled: this edits Sage's own
+  // Only a CAT the wallet already knows can be labelled: this edits Saga's own
   // record of it, it does not add an asset the wallet has never seen.
   if (!token) {
     throw new Error(
@@ -34,8 +34,8 @@ export async function handleUpdateCat(
 }
 
 export async function handleGetNfts(
-  params: Params<'chia_getNfts'>,
-): Promise<Return<'chia_getNfts'>> {
+  params: Params<'chik_getNfts'>,
+): Promise<Return<'chik_getNfts'>> {
   const data = await commands.getNfts({
     limit: params.limit ?? 10,
     offset: params.offset ?? 0,
@@ -74,8 +74,8 @@ export async function handleGetNfts(
 }
 
 export async function handleGetWalletBalances(
-  params: Params<'chia_getWalletBalances'>,
-): Promise<Return<'chia_getWalletBalances'>> {
+  params: Params<'chik_getWalletBalances'>,
+): Promise<Return<'chik_getWalletBalances'>> {
   const requested = params.assetIds?.map((assetId) => {
     if (assetId === null) return null;
 
@@ -85,7 +85,7 @@ export async function handleGetWalletBalances(
       throw new Error(`Invalid asset ID: ${assetId}`);
     }
 
-    // Sage stores XCH under the all-zero asset ID.
+    // Saga stores XCH under the all-zero asset ID.
     return /^0+$/.test(normalized) ? null : normalized;
   });
 
@@ -134,9 +134,9 @@ export async function handleGetWalletBalances(
 }
 
 export async function handleSend(
-  params: Params<'chia_send'>,
+  params: Params<'chik_send'>,
   context: HandlerContext,
-): Promise<Return<'chia_send'>> {
+): Promise<Return<'chik_send'>> {
   if (!(await context.promptIfEnabled())) {
     throw new Error('Authentication failed');
   }
@@ -173,14 +173,14 @@ export async function handleSend(
   return {};
 }
 
-export async function handleGetAddress(): Promise<Return<'chia_getAddress'>> {
+export async function handleGetAddress(): Promise<Return<'chik_getAddress'>> {
   return {
     address: useWalletState.getState().sync.receive_address,
   };
 }
 
 export async function handleSignMessageByAddress(
-  params: Params<'chia_signMessageByAddress'>,
+  params: Params<'chik_signMessageByAddress'>,
   context: HandlerContext,
 ) {
   if (!(await context.promptIfEnabled())) {
@@ -191,9 +191,9 @@ export async function handleSignMessageByAddress(
 }
 
 export async function handleBulkMintNfts(
-  params: Params<'chia_bulkMintNfts'>,
+  params: Params<'chik_bulkMintNfts'>,
   context: HandlerContext,
-): Promise<Return<'chia_bulkMintNfts'>> {
+): Promise<Return<'chik_bulkMintNfts'>> {
   if (!(await context.promptIfEnabled())) {
     throw new Error('Authentication failed');
   }

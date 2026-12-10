@@ -1,6 +1,6 @@
 [[permission]]
 identifier = "main-host"
-description = "Allows the main Sage webview to call Sage host commands."
+description = "Allows the main Saga webview to call Saga host commands."
 commands.allow = [
     "initialize",
     "quit",

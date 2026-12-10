@@ -213,7 +213,7 @@ export function TokenCard({
                 <AlertDescription>
                   <Trans>This asset can be revoked by its issuer.</Trans>{' '}
                   <a
-                    href='https://github.com/Chia-Network/chips/blob/3a8460141f0935f8be103500171805439d7063fd/CHIPs/chip-0038.md'
+                    href='https://github.com/Chik-Network/chips/blob/3a8460141f0935f8be103500171805439d7063fd/CHIPs/chip-0038.md'
                     target='_blank'
                     rel='noopener noreferrer'
                     className='text-blue-500 hover:underline inline-flex items-center gap-1'
