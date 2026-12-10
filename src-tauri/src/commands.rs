@@ -207,14 +207,14 @@ pub async fn move_key(state: State<'_, AppState>, fingerprint: u32, index: u32) 
     Ok(state.write().await.move_key(fingerprint, index)?)
 }
 
+// Offer codes are resolved by a service that only exists on the other chain, so there is
+// nothing to call until an equivalent is deployed for Chik.
 #[command]
 #[specta]
 pub async fn download_cni_offercode(code: String) -> Result<String> {
     Err(crate::error::Error {
         kind: ErrorKind::Nfc,
-        reason: format!(
-            "Offer codes are served by a Chia-only service, so they aren't available on Chik yet (code {code})"
-        ),
+        reason: format!("Offer codes aren't available on this network yet (code {code})"),
         handle_error_code: None,
         recipients: None,
     })
