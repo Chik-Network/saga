@@ -1698,6 +1698,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "clvm-traits"
+version = "0.54.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8a376bd9cf2a39a57fd6631d2fdee0a05dd3900d3a123a74f5ded4745ef90489"
+dependencies = [
+ "clvmr",
+ "num-bigint",
+ "thiserror 2.0.21",
+]
+
+[[package]]
+name = "clvmr"
+version = "0.22.0"
+dependencies = [
+ "clvkr",
+]
+
+[[package]]
 name = "cmake"
 version = "0.1.58"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -6240,6 +6258,8 @@ dependencies = [
 [[package]]
 name = "rue-ast"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "300f4fed08d6a5a8e8b1ec9a6afc57c20602375301fa7b1076ebf298cae04ceb"
 dependencies = [
  "paste",
  "rue-parser",
@@ -6248,8 +6268,10 @@ dependencies = [
 [[package]]
 name = "rue-clvm"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "675df84a4522dfe29dbfec6490fe574bd603a83506da5c398e36844959be0135"
 dependencies = [
- "clvkr",
+ "clvmr",
  "hex",
  "num-bigint",
  "thiserror 2.0.21",
@@ -6258,8 +6280,10 @@ dependencies = [
 [[package]]
 name = "rue-compiler"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a39046e8cb616faf24de07c27e6cf80d79d57b7125154d877984d547b3043024"
 dependencies = [
- "clvkr",
+ "clvmr",
  "hex",
  "id-arena",
  "include_dir",
@@ -6283,6 +6307,8 @@ dependencies = [
 [[package]]
 name = "rue-diagnostic"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5f31c7f10109b6e04005a3e1806146c5b43234f2b9be589b3dcb90fec3c61d3c"
 dependencies = [
  "serde",
  "thiserror 2.0.21",
@@ -6291,6 +6317,8 @@ dependencies = [
 [[package]]
 name = "rue-hir"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6b98e696e60240c3f9543b8a38c92c4422e5f5368adcded6160106697eed1bf9"
 dependencies = [
  "derive_more",
  "hex",
@@ -6307,10 +6335,14 @@ dependencies = [
 [[package]]
 name = "rue-lexer"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "190ec193fa4b124d053d94cdc99ad5c02c28c45c5a825176d564dd5d0c4c9d84"
 
 [[package]]
 name = "rue-lint"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3583db525b3687765098f190d17d211eee9a33f88832184e14f3ab12119e1d95"
 dependencies = [
  "num-bigint",
  "rowan",
@@ -6325,9 +6357,11 @@ dependencies = [
 [[package]]
 name = "rue-lir"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "e9b75e201d6382fbb350f776518976feb9bfe7250d422edfe42a7714e4f1725c"
 dependencies = [
- "clvk-traits",
- "clvkr",
+ "clvm-traits",
+ "clvmr",
  "colored",
  "id-arena",
  "num-bigint",
@@ -6342,6 +6376,8 @@ dependencies = [
 [[package]]
 name = "rue-options"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "99b995863904453aa270a7fc2b2c6a69ba78deaf32e48849d79a43b596c8f9c6"
 dependencies = [
  "rue-diagnostic",
  "serde",
@@ -6352,6 +6388,8 @@ dependencies = [
 [[package]]
 name = "rue-parser"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "607a09624a08f83d295ec8f9abe1132cc4b93e397e31ba2280f50aa2cf714202"
 dependencies = [
  "derive_more",
  "indexmap 2.14.2",
@@ -6365,8 +6403,10 @@ dependencies = [
 [[package]]
 name = "rue-types"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "9be5567219a6123746360aff90c4c26d0d59af06d9ea947618659cd4f0810ec2"
 dependencies = [
- "clvkr",
+ "clvmr",
  "derive_more",
  "hex",
  "id-arena",
