@@ -90,7 +90,7 @@ tauri-specta = "2.0.0-rc.21"
 utoipa = "5.2.0"
 
 # Chik
-chik-wallet-sdk = { version = "0.39.0", path = "../chik-wallet-sdk", features = [
+chik-wallet-sdk = { version = "0.39.0", features = [
     "rustls",
     "offer-compression",
     "peer-simulator",

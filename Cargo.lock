@@ -1211,6 +1211,8 @@ dependencies = [
 [[package]]
 name = "chik-rue-clvk"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "5028ca1950f5901f1caa4f5c2fe16c0ca81365dfc3f2860cffc44f7af02ca317"
 dependencies = [
  "clvkr",
  "hex",
@@ -1221,6 +1223,8 @@ dependencies = [
 [[package]]
 name = "chik-rue-compiler"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "16553702e358766fc7f9eb772c23613269966818c8bea9c7cb10cc24cd4e8a28"
 dependencies = [
  "chik-rue-hir",
  "chik-rue-lint",
@@ -1246,6 +1250,8 @@ dependencies = [
 [[package]]
 name = "chik-rue-hir"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dc39f1a330a0903ca7ae14bb8eae4cbb8fc796a0d780bc1409d4a733ab80ab96"
 dependencies = [
  "chik-rue-lir",
  "chik-rue-types",
@@ -1262,6 +1268,8 @@ dependencies = [
 [[package]]
 name = "chik-rue-lint"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "3bc67ece2f403979e90de77da9d19165472e4aae0be1414408da560e7b1a52e3"
 dependencies = [
  "chik-rue-hir",
  "chik-rue-types",
@@ -1276,6 +1284,8 @@ dependencies = [
 [[package]]
 name = "chik-rue-lir"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "93b9f24bd8f6bba02275837526dfae73a795fa1145cedeefa4de56413baf5f78"
 dependencies = [
  "chik-rue-clvk",
  "clvk-traits",
@@ -1293,6 +1303,8 @@ dependencies = [
 [[package]]
 name = "chik-rue-types"
 version = "0.12.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "95be2112cef01cacdc23776a4f6d3556c081df45a712b0d92d0372fa5a42c49b"
 dependencies = [
  "clvkr",
  "derive_more",
@@ -1310,6 +1322,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-client"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "042e02e005382335391342e1aee6e9c36cb4b4500a67bf77a30662249830a919"
 dependencies = [
  "aws-lc-rs",
  "chik-protocol",
@@ -1328,6 +1342,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-coinset"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4d04c1db1cc401a7cbf2bb3b7980dbdfe6b1fbd486abdd73d9c9313779a85396"
 dependencies = [
  "chik-protocol",
  "hex",
@@ -1340,6 +1356,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-daemon"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "640c857ae895754b35ee0b5e674ed2484b4b119469f0f23cc5147d37419a84a3"
 dependencies = [
  "chik-sdk-client",
  "chik-sdk-coinset",
@@ -1356,6 +1374,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-derive"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "586ab07e23616d728d55cca7efd3d9dbe4e07ac965dd9d1faca171a6a4421c10"
 dependencies = [
  "convert_case 0.12.0",
  "quote",
@@ -1365,6 +1385,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-driver"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8a7d13744644672a7fcd8cb309f3d16507015dfea4122d2ddb384b709b8f892c"
 dependencies = [
  "bip39 3.0.0",
  "chik-bls 0.54.0",
@@ -1395,6 +1417,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-signer"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "4691d74489971ee37f437c1e14dd7faa8a26415fb85997bcca21233a0673cf14"
 dependencies = [
  "chik-bls 0.54.0",
  "chik-consensus",
@@ -1414,6 +1438,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-test"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a0966a0c389892d99ba7846ed087f4f3370b1a7838693ac8adb1ec709a3f77b6"
 dependencies = [
  "anyhow",
  "bincode 2.0.1",
@@ -1453,6 +1479,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-types"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "71426f35d9c0dd788679f9a3dbfece57d1c3b8324311dbf79cf4ab8c73033b84"
 dependencies = [
  "chik-bls 0.54.0",
  "chik-consensus",
@@ -1477,6 +1505,8 @@ dependencies = [
 [[package]]
 name = "chik-sdk-utils"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6937e48b1caa35b73f63fb5b1cab03c70fadb5f42192a405cbd0f0ca5451576f"
 dependencies = [
  "bech32 0.12.0",
  "chik-protocol",
@@ -1565,6 +1595,8 @@ dependencies = [
 [[package]]
 name = "chik-wallet-sdk"
 version = "0.39.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "a40f5613d533e2e228c33403b014b8e1780d577b389438b16bbbd2b4187e039d"
 dependencies = [
  "chik-bls 0.54.0",
  "chik-consensus",
