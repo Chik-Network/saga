@@ -475,7 +475,7 @@ fn create_main_window(
     } else {
         #[cfg(target_os = "macos")]
         if let Some(identifier) = data_store_identifier {
-            builder = builder.data_store_identifier(identifier);
+            builder = builder.profile_identifier(identifier);
         }
 
         #[cfg(not(target_os = "macos"))]
