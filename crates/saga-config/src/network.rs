@@ -125,11 +125,12 @@ impl Network {
     /// distinct from the genesis challenge. A custom network falls back to its genesis
     /// challenge, so its signatures can't be replayed elsewhere.
     pub fn agg_sig_me(&self) -> Bytes32 {
-        self.agg_sig_me.unwrap_or_else(|| match self.same_chain_as() {
-            Some(InheritedNetwork::Mainnet) => MAINNET_CONSTANTS.agg_sig_me_additional_data,
-            Some(InheritedNetwork::Testnet11) => TESTNET11_CONSTANTS.agg_sig_me_additional_data,
-            None => self.genesis_challenge,
-        })
+        self.agg_sig_me
+            .unwrap_or_else(|| match self.same_chain_as() {
+                Some(InheritedNetwork::Mainnet) => MAINNET_CONSTANTS.agg_sig_me_additional_data,
+                Some(InheritedNetwork::Testnet11) => TESTNET11_CONSTANTS.agg_sig_me_additional_data,
+                None => self.genesis_challenge,
+            })
     }
 
     pub fn dns_introducers(&self) -> Vec<String> {
@@ -281,12 +282,18 @@ mod tests {
     fn test_mainnet_matches_the_chik_chain() {
         use hex_literal::hex;
 
-        assert_eq!(MAINNET.genesis_challenge, Bytes32::new(hex!(
-            "4b8f8f2f852c0a89a0f97a1bc91f1806e1f2efd4924fc3a82bec9a7b31b61f31"
-        )));
-        assert_eq!(MAINNET.agg_sig_me(), Bytes32::new(hex!(
-            "6952ce05c863008c10b211baab87ee58e11c52fda1b9a13d0190d48d6b18354b"
-        )));
+        assert_eq!(
+            MAINNET.genesis_challenge,
+            Bytes32::new(hex!(
+                "4b8f8f2f852c0a89a0f97a1bc91f1806e1f2efd4924fc3a82bec9a7b31b61f31"
+            ))
+        );
+        assert_eq!(
+            MAINNET.agg_sig_me(),
+            Bytes32::new(hex!(
+                "6952ce05c863008c10b211baab87ee58e11c52fda1b9a13d0190d48d6b18354b"
+            ))
+        );
         assert_eq!(MAINNET.ticker, "XCK");
         assert_eq!(MAINNET.prefix(), "xck");
         assert_eq!(MAINNET.default_port, 9678);
