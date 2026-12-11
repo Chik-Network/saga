@@ -6789,6 +6789,7 @@ dependencies = [
  "saga-api",
  "saga-api-macro",
  "saga-client",
+ "saga-config",
  "saga-database",
  "saga-wallet",
  "serde",

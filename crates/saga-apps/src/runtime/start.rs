@@ -374,7 +374,7 @@ fn build_persistent_storage_target(
     match storage {
         SagaAppStorage::AppleDataStore { identifier_hex } => {
             let identifier = parse_data_store_id(&identifier_hex)?;
-            Ok(builder.data_store_identifier(identifier))
+            Ok(builder.profile_identifier(identifier))
         }
 
         SagaAppStorage::WindowsProfile { .. } | SagaAppStorage::Unmanaged => Ok(builder),

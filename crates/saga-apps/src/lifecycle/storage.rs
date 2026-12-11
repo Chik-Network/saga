@@ -83,7 +83,7 @@ pub async fn allocate_new_os_storage(app: &AppHandle) -> AnyResult<SagaAppStorag
     loop {
         let identifier = *Uuid::new_v4().as_bytes();
         let existing_ids = app
-            .fetch_data_store_identifiers()
+            .fetch_profile_identifiers()
             .await
             .map_err(|err| anyhow!("failed to fetch data store identifiers: {err}"))?;
 
@@ -191,12 +191,12 @@ pub async fn clear_app_storage_by_target(
         SagaAppStorage::AppleDataStore { identifier_hex } => {
             let target_id = parse_data_store_id(identifier_hex)?;
             let existing_ids = _app
-                .fetch_data_store_identifiers()
+                .fetch_profile_identifiers()
                 .await
                 .map_err(|e| format!("failed to fetch data store identifiers: {e}"))?;
 
             if existing_ids.contains(&target_id) {
-                _app.remove_data_store(target_id)
+                _app.remove_profile(target_id)
                     .await
                     .map_err(|e| format!("failed to remove data store: {e}"))?;
             }
