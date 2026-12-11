@@ -240,7 +240,7 @@ async fn test_contact_duplicates_and_validation() -> Result<()> {
         .unwrap_err();
     assert_status(&error, StatusCode::BAD_REQUEST);
 
-    let mainnet = Address::new(puzzle_hash(5), "xch".to_string()).encode()?;
+    let mainnet = Address::new(puzzle_hash(5), "xck".to_string()).encode()?;
 
     for (name, recipient) in [
         ("", address(5).as_str()),
@@ -473,7 +473,7 @@ async fn test_lookup_address_contacts() -> Result<()> {
     assert_eq!(names(&results[3].contacts), ["Alice", "Alice's handle"]);
 
     // Handles aren't addresses, and other networks' addresses are rejected.
-    let mainnet = Address::new(puzzle_hash(1), "xch".to_string()).encode()?;
+    let mainnet = Address::new(puzzle_hash(1), "xck".to_string()).encode()?;
     for address in ["@alice", mainnet.as_str()] {
         let error = app
             .lookup_address_contacts(LookupAddressContacts {
@@ -689,5 +689,5 @@ async fn test_contacts_and_handles_are_shared_per_network() -> Result<()> {
 }
 
 fn mainnet_address(byte: u8) -> Result<String> {
-    Ok(Address::new(puzzle_hash(byte), "xch".to_string()).encode()?)
+    Ok(Address::new(puzzle_hash(byte), "xck".to_string()).encode()?)
 }

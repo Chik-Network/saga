@@ -143,10 +143,20 @@ impl TestApp {
         let xchandles_url = xchandles.start().await?;
 
         for network in &mut saga.network_list.networks {
-            if let Some(mut config) = network.xchandles() {
-                config.api_url.clone_from(&xchandles_url);
-                network.xchandles = Some(config);
-            }
+            // Chik has no XCHandles deployment, so the built-in networks resolve to `None`. The
+            // handle tests still exercise the mock service, so give them a placeholder deployment
+            // and let the tests that assert the unsupported case clear it again.
+            let mut config = network
+                .xchandles()
+                .unwrap_or_else(|| saga_config::XchandlesConfig {
+                    registry_launcher_id: Bytes32::new([1; 32]),
+                    price_singleton_launcher_id: Bytes32::new([2; 32]),
+                    precommit_payout_puzzle_hash: Bytes32::new([3; 32]),
+                    relative_block_height: 4,
+                    api_url: String::new(),
+                });
+            config.api_url.clone_from(&xchandles_url);
+            network.xchandles = Some(config);
         }
 
         let saga = Arc::new(RwLock::new(saga));
@@ -321,7 +331,7 @@ async fn test_initial_state() -> Result<()> {
     assert_eq!(status.hardened_derivation_index, 0);
     assert_eq!(
         status.receive_address,
-        "txch19hutewzq3z4l6y3fsw5laatre79tuz5p43jlvag0yz466xx9l7vs4vnpem"
+        "txck19hutewzq3z4l6y3fsw5laatre79tuz5p43jlvag0yz466xx9l7vsa32whs"
     );
 
     Ok(())
@@ -1539,7 +1549,7 @@ async fn test_lookup_address_handles_rejects_invalid_addresses() -> Result<()> {
     let mut app = TestApp::new().await?;
     app.setup_bls(0).await?;
 
-    let mainnet = Address::new(Bytes32::new([1; 32]), "xch".to_string()).encode()?;
+    let mainnet = Address::new(Bytes32::new([1; 32]), "xck".to_string()).encode()?;
 
     // Handles are rejected rather than resolved, since lookups never use the network.
     for address in [mainnet.as_str(), "@alice", "alice", "abcd"] {

@@ -331,7 +331,7 @@ async fn watch_wallets_are_read_only() -> Result<()> {
     // A change address doesn't replace it, since watch wallets don't make change.
     app.set_change_address(SetChangeAddress {
         fingerprint: watch,
-        change_address: Some(Address::new(Bytes32::new([3; 32]), "txch".to_string()).encode()?),
+        change_address: Some(Address::new(Bytes32::new([3; 32]), "txck".to_string()).encode()?),
     })
     .await?;
     assert_eq!(
@@ -497,7 +497,7 @@ async fn rejects_invalid_watch_wallets() -> Result<()> {
 
     // Addresses for another network can be imported, and are shown on the wallet's network
     // until it's switched.
-    let mainnet = Address::new(Bytes32::new([1; 32]), "xch".to_string()).encode()?;
+    let mainnet = Address::new(Bytes32::new([1; 32]), "xck".to_string()).encode()?;
     let other = app
         .import_watch_wallet(ImportWatchWallet {
             login: false,
@@ -515,7 +515,7 @@ async fn rejects_invalid_watch_wallets() -> Result<()> {
     assert_eq!(
         wallet.kind,
         WalletKind::Watch {
-            addresses: vec![Address::new(Bytes32::new([1; 32]), "txch".to_string()).encode()?]
+            addresses: vec![Address::new(Bytes32::new([1; 32]), "txck".to_string()).encode()?]
         }
     );
 

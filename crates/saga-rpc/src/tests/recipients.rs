@@ -17,7 +17,7 @@ pub(super) fn puzzle_hash(byte: u8) -> Bytes32 {
 }
 
 pub(super) fn address(byte: u8) -> String {
-    Address::new(puzzle_hash(byte), "txch".to_string())
+    Address::new(puzzle_hash(byte), "txck".to_string())
         .encode()
         .expect("valid address")
 }
@@ -334,7 +334,7 @@ async fn test_bulk_send_reports_each_recipient() -> Result<()> {
         r#"{"code":"handle_not_found","message":"Handle not found"}"#,
     );
 
-    let mainnet_address = Address::new(puzzle_hash(5), "xch".to_string()).encode()?;
+    let mainnet_address = Address::new(puzzle_hash(5), "xck".to_string()).encode()?;
 
     let bulk = |addresses: Vec<String>| BulkSendXch {
         addresses,
@@ -392,7 +392,7 @@ async fn test_bulk_send_reports_each_recipient() -> Result<()> {
 async fn test_raw_address_errors_are_unchanged() -> Result<()> {
     let app = funded_app().await?;
 
-    let mainnet_address = Address::new(puzzle_hash(5), "xch".to_string()).encode()?;
+    let mainnet_address = Address::new(puzzle_hash(5), "xck".to_string()).encode()?;
     let error = app
         .send_xch(send(&mainnet_address, vec![], false))
         .await
