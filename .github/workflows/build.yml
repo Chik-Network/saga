@@ -64,6 +64,33 @@ jobs:
       - name: Fmt
         run: cargo fmt --all -- --files-with-diff --check
 
+  # Apple-only `cfg` branches never compile on the other runners, so a type error or a deprecated
+  # call behind them is invisible until the macOS build reaches it twenty minutes in. This checks
+  # exactly those branches, and nothing else, on a cheap runner.
+  check-apple:
+    name: Check (aarch64-apple-darwin)
+    runs-on: macos-15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Add aarch64-apple-darwin
+        run: rustup target add aarch64-apple-darwin
+
+      - name: Cache Rust dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          key: check-apple
+          save-if: ${{ github.ref == 'refs/heads/main' }}
+
+      # `cargo check` runs the app's build script, which expects the frontend output to exist. A
+      # placeholder keeps this job from installing dependencies just to produce one.
+      - name: Stub the frontend output
+        run: mkdir -p dist && printf '' > dist/index.html
+
+      - name: Check the desktop stack
+        run: cargo check -p saga-tauri --all-targets --target aarch64-apple-darwin
+
   build:
     name: ${{ matrix.platform_name }}
     runs-on: ${{ matrix.platform }}
