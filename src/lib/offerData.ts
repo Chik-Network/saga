@@ -50,7 +50,6 @@ export async function resolveOfferData(
         }
       }
     }
-
   } catch {
     throw {
       kind: 'api',

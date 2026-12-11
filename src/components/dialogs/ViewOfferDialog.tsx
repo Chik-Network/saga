@@ -33,9 +33,7 @@ export function ViewOfferDialog({
             <Trans>Enter Offer String or URL</Trans>
           </DialogTitle>
           <DialogDescription>
-            <Trans>
-              (Dexie, OfferCo.de URLs are supported)
-            </Trans>
+            <Trans>(Dexie, OfferCo.de URLs are supported)</Trans>
           </DialogDescription>
         </DialogHeader>
         <form onSubmit={onSubmit} className='flex flex-col gap-4'>
