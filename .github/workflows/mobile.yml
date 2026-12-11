@@ -28,7 +28,7 @@ jobs:
             disable_offers: 'true'
             disable_options: 'true'
             ipa_name: Saga_AppStore
-          - platform: 'blacksmith-8vcpu-ubuntu-2404'
+          - platform: 'ubuntu-24.04'
             platform_name: Android
             cache_key: android-ndk-r26d
             build: 'pnpm tauri android build'

@@ -83,7 +83,7 @@ jobs:
             platform_name: Linux (x64)
             cache_key: linux-x64
             build: 'pnpm tauri build'
-          - platform: 'linux-arm64'
+          - platform: 'ubuntu-22.04-arm'
             platform_name: Linux (ARM)
             cache_key: linux-arm64
             build: 'pnpm tauri build --target aarch64-unknown-linux-gnu'
