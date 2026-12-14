@@ -35,7 +35,7 @@ msgstr "（另加所提供资产的区块链版税）"
 
 #: src/pages/DidList.tsx:98
 msgid "{0, plural, one {You do not currently have any DID profile. Would you like to create one?} other {You do not currently have any DID profiles. Would you like to create one?}}"
-msgstr ""
+msgstr "你目前没有任何 DID 个人资料。要创建一个吗？"
 
 #: src/pages/OptionList.tsx:185
 msgid "{0, plural, one {You do not currently have any option contracts. Would you like to mint one?} other {You do not currently have any option contracts. Would you like to mint one?}}"
@@ -253,7 +253,7 @@ msgstr "已选择 {selectedCoinCount} {selectedCoinLabel}"
 
 #: src/components/OwnedCoinsCard.tsx:529
 msgid "{selectedCoinCount} {selectedCoinLabel} selected ({selectedCoinsTotal} {ticker})"
-msgstr ""
+msgstr "已选择 {selectedCoinCount} {selectedCoinLabel}（{selectedCoinsTotal} {ticker}）"
 
 #: src/components/MultiSelectActionBar.tsx:48
 msgid "{selectedCount} selected"
@@ -772,7 +772,7 @@ msgstr "该资产可被发行方撤销"
 #: src/components/AssetCoin.tsx:107
 #: src/components/selectors/TokenSelector.tsx:124
 msgid "Asset ID"
-msgstr ""
+msgstr "资产 ID"
 
 #: src/components/AssetCoin.tsx:108
 #: src/components/TokenColumns.tsx:191
@@ -822,7 +822,7 @@ msgstr "身份验证"
 
 #: src/components/OwnedCoinsCard.tsx:661
 msgid "Auto Combine {ticker}"
-msgstr ""
+msgstr "自动合并 {ticker}"
 
 #: src/pages/PeerList.tsx:105
 #: src/pages/PeerList.tsx:255
@@ -970,7 +970,7 @@ msgstr ""
 
 #: src/pages/DidList.tsx:449
 msgid "Burn DID"
-msgstr ""
+msgstr "销毁 DID"
 
 #: src/components/MultiSelectActions.tsx:341
 #: src/components/NftCard.tsx:727
@@ -1231,7 +1231,7 @@ msgstr "追回硬币"
 
 #: src/components/CoinList.tsx:246
 msgid "Clawback Expiration"
-msgstr ""
+msgstr "追回期限"
 
 #: src/pages/Send.tsx:582
 msgid "Clawback until {date}"
@@ -1239,7 +1239,7 @@ msgstr "追回期限至 {date}"
 
 #: src/components/CoinList.tsx:285
 msgid "Clawback Version"
-msgstr ""
+msgstr "追回版本"
 
 #: src/pages/Offers.tsx:329
 msgid "Clear filters"
@@ -1421,7 +1421,7 @@ msgstr "合并硬币"
 #: src/components/OwnedCoinsCard.tsx:305
 #: src/components/OwnedCoinsCard.tsx:428
 msgid "Combine Details"
-msgstr ""
+msgstr "合并详情"
 
 #: src/pages/Swap.tsx:241
 #~ msgid "Combined Swap"
@@ -2056,12 +2056,12 @@ msgstr "Dexie"
 
 #: src/components/confirmations/DidConfirmation.tsx:94
 msgid "DID ID"
-msgstr ""
+msgstr "DID ID"
 
 #: src/components/confirmations/DidConfirmation.tsx:96
 #: src/pages/DidList.tsx:296
 msgid "DID ID copied to clipboard"
-msgstr ""
+msgstr "DID ID 已复制到剪贴板"
 
 #: src/pages/CreateWallet.tsx:299
 msgid "Did you save your mnemonic?"
@@ -2255,7 +2255,7 @@ msgstr "输入备注"
 
 #: src/components/dialogs/SignMessageDialog.tsx:178
 msgid "Enter message to sign"
-msgstr ""
+msgstr "输入要签名的消息"
 
 #: src/components/ui/auto-fee-input.tsx:129
 msgid "Enter mojos per cost"
@@ -2839,7 +2839,7 @@ msgstr "不显示隐藏项"
 
 #: src/components/CoinList.tsx:383
 msgid "Hide spent coins"
-msgstr ""
+msgstr "隐藏已花费硬币"
 
 #: src/components/TokenOptions.tsx:150
 msgid "Hide Zero Balance Tokens"
@@ -3162,7 +3162,7 @@ msgstr ""
 
 #: src/components/AssetCoin.tsx:113
 msgid "Launcher ID copied to clipboard"
-msgstr ""
+msgstr "启动器 ID 已复制到剪贴板"
 
 #: src/components/TokenCard.tsx:221
 msgid "Learn more"
@@ -3276,11 +3276,11 @@ msgstr "本地报价"
 
 #: src/components/CoinList.tsx:404
 msgid "Locked"
-msgstr ""
+msgstr "已锁定"
 
 #: src/components/CoinList.tsx:403
 msgid "Locked in offer"
-msgstr ""
+msgstr "已锁定在报价中"
 
 #: src/pages/settings/AboutSettings.tsx:41
 #: src/pages/settings/AboutSettings.tsx:57
@@ -3350,11 +3350,11 @@ msgstr "市场"
 
 #: src/components/OwnedCoinsCard.tsx:711
 msgid "Maximum Coin Amount"
-msgstr ""
+msgstr "单个硬币最大金额"
 
 #: src/components/OwnedCoinsCard.tsx:696
 msgid "Maximum Number of Coins"
-msgstr ""
+msgstr "硬币数量上限"
 
 #: src/pages/Send.tsx:493
 msgid "Memo (optional)"
@@ -3370,11 +3370,11 @@ msgstr "内存池发现"
 
 #: src/components/dialogs/SignMessageDialog.tsx:159
 msgid "Message"
-msgstr ""
+msgstr "消息"
 
 #: src/components/dialogs/SignMessageDialog.tsx:186
 msgid "Message must be valid hex bytes (even length, 0-9, a-f)"
-msgstr ""
+msgstr "消息必须是合法的十六进制字节（长度为偶数，字符范围 0-9、a-f）"
 
 #: src/components/NftCard.tsx:680
 #: src/pages/Nft.tsx:272
@@ -3780,7 +3780,7 @@ msgstr "没有在 Dexie 上请求此 NFT 的报价"
 #: src/components/CoinList.tsx:301
 #: src/components/CoinList.tsx:306
 msgid "No expiration"
-msgstr ""
+msgstr "无期限"
 
 #: src/components/NftOptions.tsx:291
 #: src/components/NftOptions.tsx:295
@@ -3880,19 +3880,19 @@ msgstr "所选报价中没有仍有效的"
 #: src/pages/DidList.tsx:268
 #: src/pages/DidList.tsx:414
 msgid "Normalize"
-msgstr ""
+msgstr "规范化"
 
 #: src/pages/DidList.tsx:454
 msgid "Normalize DID"
-msgstr ""
+msgstr "规范化 DID"
 
 #: src/pages/DidList.tsx:413
 msgid "Normalize Profile"
-msgstr ""
+msgstr "规范化个人资料"
 
 #: src/components/confirmations/DidConfirmation.tsx:51
 msgid "Normalize Profiles"
-msgstr ""
+msgstr "规范化个人资料"
 
 #: src/components/ReadOnlyButton.tsx:51
 msgid "Not available for read-only wallets"
@@ -4241,7 +4241,7 @@ msgstr "已持有"
 
 #: src/components/OwnedCoinsCard.tsx:464
 msgid "Owned Coins"
-msgstr ""
+msgstr "持有的硬币"
 
 #: src/pages/Nft.tsx:427
 msgid "Owner DID"
@@ -4546,12 +4546,12 @@ msgstr "个人资料"
 
 #: src/components/dialogs/SignMessageDialog.tsx:122
 msgid "Prove that you own an address by signing a message with its key."
-msgstr ""
+msgstr "通过用地址的密钥签名一条消息，证明你拥有该地址。"
 
 #: src/components/AddressList.tsx:39
 #: src/components/dialogs/SignMessageDialog.tsx:131
 msgid "Public key"
-msgstr ""
+msgstr "公钥"
 
 #: src/components/AddressList.tsx:32
 #: src/components/dialogs/KeyDetailsDialog.tsx:89
@@ -4585,7 +4585,7 @@ msgstr "只读钱包——交易需要私钥"
 
 #: src/components/dialogs/SignMessageDialog.tsx:227
 msgid "Read-only wallets cannot sign"
-msgstr ""
+msgstr "只读钱包无法签名"
 
 #: src/components/NftCard.tsx:268
 #~ msgid "Reassign Profile"
@@ -5365,7 +5365,7 @@ msgstr ""
 
 #: src/components/CoinList.tsx:383
 msgid "Show spent coins"
-msgstr ""
+msgstr "显示已花费硬币"
 
 #: src/components/CoinList.tsx:267
 #~ msgid "Show unspent coins only"
@@ -5423,7 +5423,7 @@ msgstr "签名"
 
 #: src/components/dialogs/SignMessageDialog.tsx:214
 msgid "Sign Another"
-msgstr ""
+msgstr "再签一条"
 
 #: src/components/AddressList.tsx:60
 msgid "Sign message"
@@ -5455,15 +5455,15 @@ msgstr "已签名"
 
 #: src/components/dialogs/SignMessageDialog.tsx:193
 msgid "Signed as raw hex bytes"
-msgstr ""
+msgstr "以原始十六进制字节签名"
 
 #: src/components/dialogs/SignMessageDialog.tsx:195
 msgid "Signed as UTF-8 text"
-msgstr ""
+msgstr "以 UTF-8 文本签名"
 
 #: src/components/dialogs/SignMessageDialog.tsx:238
 msgid "Signing"
-msgstr ""
+msgstr "正在签名"
 
 #: src/components/NftOptions.tsx:190
 #: src/components/OfferOptions.tsx:268
@@ -5602,7 +5602,7 @@ msgstr "在创建报价前把硬币拆分为精确金额，使其余余额仍可
 
 #: src/components/OwnedCoinsCard.tsx:359
 msgid "Split Details"
-msgstr ""
+msgstr "拆分详情"
 
 #: src/pages/MakeOffer.tsx:305
 #: src/pages/MakeOffer.tsx:309
@@ -5716,7 +5716,7 @@ msgstr "目前对 Clawback v2 的支持有限。提交此交易前，请确认�
 
 #: src/components/OwnedCoinsCard.tsx:513
 msgid "Sweep"
-msgstr ""
+msgstr "归集"
 
 #: src/pages/Settings.tsx:288
 #~ msgid "Switch between light and dark theme"
@@ -6037,15 +6037,15 @@ msgstr "这些期权将被转移到下方地址。请注意，目前只有 Saga 
 
 #: src/components/confirmations/DidConfirmation.tsx:55
 msgid "These profiles will be normalized to ensure they are in a consistent state."
-msgstr ""
+msgstr "这些个人资料将被规范化，以确保状态一致。"
 
 #: src/components/confirmations/DidConfirmation.tsx:25
 msgid "These profiles will be permanently deleted by sending them to the burn address."
-msgstr ""
+msgstr "这些个人资料将被发送到销毁地址而永久删除。"
 
 #: src/components/confirmations/DidConfirmation.tsx:42
 msgid "These profiles will be transferred to the address below."
-msgstr ""
+msgstr "这些个人资料将被转移到下方地址。"
 
 #: src/components/TokenCard.tsx:214
 msgid "This asset can be revoked by its issuer."
@@ -6114,7 +6114,7 @@ msgstr "此别名此前解析为 <0>{changedFrom}</0>，因此现在可能属于
 
 #: src/components/dialogs/SignMessageDialog.tsx:202
 msgid "This is a read-only wallet, so it cannot sign messages."
-msgstr ""
+msgstr "这是只读钱包，无法签名消息。"
 
 #: src/pages/TokenList.tsx:252
 msgid "This is an estimate only and does not account for liquidity"
@@ -6230,15 +6230,15 @@ msgstr ""
 
 #: src/components/confirmations/DidConfirmation.tsx:60
 msgid "This profile will be normalized to ensure it is in a consistent state."
-msgstr ""
+msgstr "此个人资料将被规范化，以确保状态一致。"
 
 #: src/components/confirmations/DidConfirmation.tsx:30
 msgid "This profile will be permanently deleted by sending it to the burn address."
-msgstr ""
+msgstr "此个人资料将被发送到销毁地址而永久删除。"
 
 #: src/components/confirmations/DidConfirmation.tsx:46
 msgid "This profile will be transferred to the address below."
-msgstr ""
+msgstr "此个人资料将被转移到下方地址。"
 
 #: src/components/contacts/ContactsView.tsx:434
 msgid "This removes the contact from your address book, for all of your wallets on this network."
@@ -6334,7 +6334,7 @@ msgstr "这将把所有选中的币合并为一个."
 
 #: src/components/OwnedCoinsCard.tsx:664
 msgid "This will combine small enough coins automatically, so you don't have to manually select them."
-msgstr ""
+msgstr "这会自动合并足够小的硬币，你无需手动选择。"
 
 #: src/components/ClawbackCoinsCard.tsx:440
 msgid "This will complete the clawback for all of the selected coins, and send the funds to the original recipient (even if the recipient wallet does not support clawbacks)."
@@ -6362,7 +6362,7 @@ msgstr "这会让你的报价立即在 {marketplaceName} 上公开并可被成�
 
 #: src/pages/DidList.tsx:419
 msgid "This will modify the profile's recovery info to be compatible with the Chik reference wallet."
-msgstr ""
+msgstr "这会修改个人资料的恢复信息，使其与 Chik 参考钱包兼容。"
 
 #: src/components/NftCard.tsx:733
 msgid "This will permanently delete the NFT by sending it to the burn address."
@@ -6646,7 +6646,7 @@ msgstr "转移详情"
 
 #: src/pages/DidList.tsx:438
 msgid "Transfer DID"
-msgstr ""
+msgstr "转移 DID"
 
 #: src/components/NftCard.tsx:770
 msgid "Transfer Nft"
@@ -7061,11 +7061,11 @@ msgstr "查看并管理已连接的节点"
 
 #: src/components/CoinList.tsx:105
 msgid "View coin {coinId} on Spacescan.io"
-msgstr ""
+msgstr "在 Spacescan.io 上查看硬币 {coinId}"
 
 #: src/components/AssetCoin.tsx:33
 msgid "View coin {coinIdLabel} on Spacescan.io"
-msgstr ""
+msgstr "在 Spacescan.io 上查看硬币 {coinIdLabel}"
 
 #: src/pages/DidList.tsx:81
 msgid "View hidden"
