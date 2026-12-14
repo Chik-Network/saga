@@ -179,29 +179,33 @@ jobs:
         run: pnpm install
 
       - name: Save API key to file
-        if: matrix.platform_name == 'MacOS'
+        if: matrix.platform_name == 'MacOS' && vars.APPLE_SIGNING == 'true'
         run: |
           mkdir -p ~/private_keys
-          echo -n '${{ secrets.APPLE_API_SECRET_KEY }}' > ~/private_keys/AuthKey_${{ secrets.APPLE_API_KEY_ID }}.p8
+          key_path="$HOME/private_keys/AuthKey_${{ secrets.APPLE_API_KEY_ID }}.p8"
+          echo -n '${{ secrets.APPLE_API_SECRET_KEY }}' > "$key_path"
+          # Tauri hands APPLE_API_KEY_PATH to codesign, which does not expand `~`.
+          echo "APPLE_API_KEY_PATH=$key_path" >> "$GITHUB_ENV"
 
       - name: Bindgen CLI
         run: cargo install bindgen-cli --locked
 
-      # On MacOS we only notarize on tagged releases
+      # Signing needs valid App Store Connect material, so it follows the same switch as the iOS
+      # builds. Tagging alone is not enough: a tag with an unusable certificate used to fail here
+      # instead of shipping the unsigned bundle.
       - name: Build with secrets
-        if: matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/')
+        if: matrix.platform_name == 'MacOS' && vars.APPLE_SIGNING == 'true'
         run: ${{ matrix.build }}
         env:
           APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
           APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
           APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
           APPLE_API_KEY: ${{ secrets.APPLE_API_KEY_ID }}
-          APPLE_API_KEY_PATH: ~/private_keys/AuthKey_${{ secrets.APPLE_API_KEY_ID }}.p8
           CI: true
 
       # We don't currently do signing on other platforms
       - name: Build without secrets
-        if: ${{ !(matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/')) }}
+        if: ${{ !(matrix.platform_name == 'MacOS' && vars.APPLE_SIGNING == 'true') }}
         run: ${{ matrix.build }}
         env:
           CI: true
