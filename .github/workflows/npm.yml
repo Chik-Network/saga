@@ -53,4 +53,15 @@ jobs:
 
       - name: Publish
         working-directory: packages/saga-app-sdk
-        run: npm publish
+        env:
+          # npm won't create a package through OIDC trusted publishing; the PUT answers 404 until
+          # the name exists. Authenticate the release with a token so the first publish can claim
+          # it, then register the trusted publisher and drop this block. `setup-node` already put
+          # `//registry.npmjs.org/:_authToken=${NODE_AUTH_TOKEN}` in the .npmrc for the runner.
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          if [ -z "$NODE_AUTH_TOKEN" ]; then
+            echo "::error::The NPM_TOKEN secret is empty, so npm cannot create the package."
+            exit 1
+          fi
+          npm publish
