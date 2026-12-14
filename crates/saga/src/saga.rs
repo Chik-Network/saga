@@ -550,7 +550,11 @@ impl Saga {
             )
             .await?;
 
-        if let Err(_error) = sqlx::migrate!("../../migrations").run(&pool).await {
+        if let Err(error) = sqlx::migrate!("../../migrations").run(&pool).await {
+            // Close before reporting: an open pool keeps the SQLite file mapped, and Windows
+            // then refuses to delete or replace it, which is what the caller does next.
+            pool.close().await;
+            log::debug!("Database migration failed: {error}");
             return Err(Error::DatabaseVersionTooOld);
         }
 
