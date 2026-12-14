@@ -1,3 +1,7 @@
+// Must stay first: the WebView shipped with Android 9 (Chrome 91) lacks APIs the bundled
+// dependencies call during start-up, and the app renders a blank page without them.
+import 'core-js/stable';
+
 import { createRoot } from 'react-dom/client';
 
 import '@fontsource/roboto/300.css';
