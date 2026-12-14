@@ -39,7 +39,7 @@ msgstr ""
 
 #: src/pages/OptionList.tsx:185
 msgid "{0, plural, one {You do not currently have any option contracts. Would you like to mint one?} other {You do not currently have any option contracts. Would you like to mint one?}}"
-msgstr ""
+msgstr "你目前没有任何期权合约。要铸造一个吗？"
 
 #: src/pages/Nft.tsx:250
 #~ msgid "{0}"
@@ -127,7 +127,7 @@ msgstr ""
 
 #: src/components/selectors/OptionPicker.tsx:54
 msgid "{count, plural, one {# option added} other {# options added}}"
-msgstr ""
+msgstr "已添加 {count} 个期权"
 
 #: src/components/AddressContacts.tsx:74
 msgid "{count, plural, one {Contact: {name}, and # more contact. Show all contacts for this address} other {Contact: {name}, and # more contacts. Show all contacts for this address}}"
@@ -293,7 +293,7 @@ msgstr ""
 
 #: src/components/selectors/OptionPicker.tsx:96
 msgid "{underlying} for {strike}, expires {expires}"
-msgstr ""
+msgstr "以 {underlying} 换 {strike}，到期 {expires}"
 
 #: src/components/OfferHandleNftWarning.tsx:57
 msgid "@{handle} couldn't be checked for a pending transfer. Try again later."
@@ -420,7 +420,7 @@ msgstr "将 {nftName} 加入报价"
 
 #: src/components/OptionCard.tsx:158
 msgid "Add {optionName} to offer"
-msgstr ""
+msgstr "将 {optionName} 加入报价"
 
 #: src/components/MultiSelectActions.tsx:277
 msgid "Add {selectedCount} selected NFTs to offer"
@@ -627,7 +627,7 @@ msgstr "全部报价"
 
 #: src/pages/OptionList.tsx:145
 msgid "All Options"
-msgstr ""
+msgstr "全部期权"
 
 #: src/pages/settings/AboutSettings.tsx:436
 msgid "All Sources"
@@ -917,7 +917,7 @@ msgstr "生物识别与钥匙串"
 #: src/pages/Option.tsx:173
 #: src/pages/Transaction.tsx:100
 msgid "Block Height"
-msgstr ""
+msgstr "区块高度"
 
 #: src/components/OfferCard.tsx:222
 #~ msgid "Block:"
@@ -981,7 +981,7 @@ msgstr "销毁NFT"
 #: src/hooks/useOptionActions.tsx:168
 #: src/hooks/useOptionActions.tsx:212
 msgid "Burn Option"
-msgstr ""
+msgstr "销毁期权"
 
 #: src/pages/DidList.tsx:400
 msgid "Burn Profile"
@@ -1058,7 +1058,7 @@ msgstr ""
 #: src/components/confirmations/CancelOfferConfirmation.tsx:36
 #: src/components/confirmations/OptionConfirmation.tsx:72
 msgid "Cancel Details"
-msgstr ""
+msgstr "取消详情"
 
 #: src/components/dialogs/CancelOffersFlow.tsx:93
 msgid "Cancel Offer"
@@ -1077,7 +1077,7 @@ msgstr ""
 #: src/hooks/useOptionActions.tsx:188
 #: src/hooks/useOptionActions.tsx:189
 msgid "Cancel Option"
-msgstr ""
+msgstr "取消期权"
 
 #: src/components/OffersMultiSelectActions.tsx:116
 msgid "Cancel selected offers?"
@@ -1254,7 +1254,7 @@ msgstr ""
 #: src/components/TransactionOptions.tsx:91
 #: src/components/TransactionOptions.tsx:92
 msgid "Clear search"
-msgstr ""
+msgstr "清除搜索"
 
 #: src/components/MultiSelectActionBar.tsx:87
 msgid "Clear selection"
@@ -1450,11 +1450,11 @@ msgstr "收起隐藏项"
 
 #: src/components/OptionOptions.tsx:146
 msgid "Conceal Hidden Options"
-msgstr ""
+msgstr "收起隐藏期权"
 
 #: src/components/TokenOptions.tsx:164
 msgid "Conceal Hidden Tokens"
-msgstr ""
+msgstr "收起隐藏代币"
 
 #: src/pages/CreateWallet.tsx:320
 msgid "Confirm"
@@ -1552,7 +1552,7 @@ msgstr ""
 
 #: src/pages/Option.tsx:186
 msgid "Contract Details"
-msgstr ""
+msgstr "合约详情"
 
 #: src/components/selectors/AssetSelector.tsx:154
 #~ msgid "Convert to {0} at current asking price"
@@ -1678,7 +1678,7 @@ msgstr "创建个人资料?"
 
 #: src/pages/OptionList.tsx:182
 msgid "Create an option?"
-msgstr ""
+msgstr "创建期权？"
 
 #: src/components/selectors/AssetSelector.tsx:316
 #~ msgid "Create individual offers for each NFT"
@@ -2031,7 +2031,7 @@ msgstr "危险操作"
 
 #: src/components/TransactionOptions.tsx:155
 msgid "Detailed View"
-msgstr ""
+msgstr "详细视图"
 
 #: src/components/ConfirmationDialog.tsx:190
 #: src/components/WalletCard.tsx:302
@@ -2361,16 +2361,16 @@ msgstr ""
 #: src/components/OptionColumns.tsx:199
 #: src/hooks/useOptionActions.tsx:176
 msgid "Exercise"
-msgstr ""
+msgstr "行权"
 
 #: src/components/confirmations/OptionConfirmation.tsx:61
 msgid "Exercise Details"
-msgstr ""
+msgstr "行权详情"
 
 #: src/hooks/useOptionActions.tsx:165
 #: src/hooks/useOptionActions.tsx:175
 msgid "Exercise Option"
-msgstr ""
+msgstr "行权期权"
 
 #: src/components/Layout.tsx:121
 #: src/components/Layout.tsx:132
@@ -2430,7 +2430,7 @@ msgstr ""
 #: src/components/OfferCard.tsx:169
 #: src/pages/Option.tsx:163
 msgid "Expires"
-msgstr ""
+msgstr "到期时间"
 
 #: src/components/ExpirationInput.tsx:39
 msgid "Expires {date}"
@@ -2451,7 +2451,7 @@ msgstr ""
 #: src/components/OptionCard.tsx:220
 #: src/components/OptionColumns.tsx:129
 msgid "Expiring soon"
-msgstr ""
+msgstr "即将到期"
 
 #: src/components/contacts/ContactsView.tsx:345
 msgid "Export Contacts"
@@ -2465,17 +2465,17 @@ msgstr "导出 NFT"
 #: src/components/OptionOptions.tsx:118
 #: src/components/OptionOptions.tsx:119
 msgid "Export options"
-msgstr ""
+msgstr "导出期权"
 
 #: src/components/TokenOptions.tsx:122
 #: src/components/TokenOptions.tsx:123
 msgid "Export tokens"
-msgstr ""
+msgstr "导出代币"
 
 #: src/components/TransactionOptions.tsx:116
 #: src/components/TransactionOptions.tsx:117
 msgid "Export transactions"
-msgstr ""
+msgstr "导出交易"
 
 #: src/pages/CollectionMetaData.tsx:283
 #: src/pages/Nft.tsx:318
@@ -2513,7 +2513,7 @@ msgstr ""
 
 #: src/lib/exportOptions.ts:83
 msgid "Failed to export options: {message}"
-msgstr ""
+msgstr "导出期权失败：{message}"
 
 #: src/lib/exportTokens.ts:49
 #~ msgid "Failed to export tokens: {error}"
@@ -2619,7 +2619,7 @@ msgstr "按状态筛选：{currentStatusLabel}"
 
 #: src/pages/OptionList.tsx:133
 msgid "Filter options"
-msgstr ""
+msgstr "筛选期权"
 
 #: src/components/ClawbackCoinsCard.tsx:381
 #: src/components/ClawbackCoinsCard.tsx:438
@@ -2814,7 +2814,7 @@ msgstr "隐藏 {nftName}"
 
 #: src/components/OptionCard.tsx:187
 msgid "Hide {optionName}"
-msgstr ""
+msgstr "隐藏 {optionName}"
 
 #: src/components/NftGroupCard.tsx:220
 #~ msgid "Hide collection"
@@ -2843,7 +2843,7 @@ msgstr ""
 
 #: src/components/TokenOptions.tsx:150
 msgid "Hide Zero Balance Tokens"
-msgstr ""
+msgstr "隐藏零余额代币"
 
 #: src/pages/TokenList.tsx:212
 #: src/pages/TokenList.tsx:215
@@ -3232,7 +3232,7 @@ msgstr "正在加载期权详情…"
 
 #: src/pages/OptionList.tsx:196
 msgid "Loading options..."
-msgstr ""
+msgstr "正在加载期权…"
 
 #: src/components/NftGroupCard.tsx:160
 msgid "Loading profile"
@@ -3272,7 +3272,7 @@ msgstr "本地报价"
 
 #: src/pages/Option.tsx:213
 msgid "Local Offers"
-msgstr ""
+msgstr "本地报价"
 
 #: src/components/CoinList.tsx:404
 msgid "Locked"
@@ -3412,7 +3412,7 @@ msgstr "铸造NFT?"
 
 #: src/pages/OptionList.tsx:113
 msgid "Mint new option"
-msgstr ""
+msgstr "铸造新期权"
 
 #: src/pages/MintNft.tsx:167
 #: src/pages/NftList.tsx:151
@@ -3423,11 +3423,11 @@ msgstr "铸造NFT"
 #: src/pages/MintOption.tsx:331
 #: src/pages/OptionList.tsx:117
 msgid "Mint Option"
-msgstr ""
+msgstr "铸造期权"
 
 #: src/pages/OptionList.tsx:142
 msgid "Minted by me"
-msgstr ""
+msgstr "我铸造的"
 
 #: src/components/NftGroupCard.tsx:202
 msgid "Minter {cardName}"
@@ -3834,11 +3834,11 @@ msgstr "还没有报价"
 #: src/components/selectors/OptionPicker.tsx:52
 #: src/pages/OptionList.tsx:174
 msgid "No options found."
-msgstr ""
+msgstr "未找到期权。"
 
 #: src/lib/exportOptions.ts:10
 msgid "No options to export"
-msgstr ""
+msgstr "没有可导出的期权"
 
 #: src/hooks/useScannerOrClipboard.ts:42
 msgid "No QR code found in that image."
@@ -4107,7 +4107,7 @@ msgstr "正在优化…"
 
 #: src/components/OptionListView.tsx:28
 msgid "option"
-msgstr ""
+msgstr "个期权"
 
 #: src/components/selectors/AssetSelector.tsx:443
 #: src/components/selectors/AssetSelector.tsx:449
@@ -4117,23 +4117,23 @@ msgstr "期权"
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:157
 #: src/pages/Option.tsx:91
 msgid "Option Contract"
-msgstr ""
+msgstr "期权合约"
 
 #: src/pages/Option.tsx:111
 msgid "Option Contract Details"
-msgstr ""
+msgstr "期权合约详情"
 
 #: src/components/OptionOptions.tsx:82
 msgid "Option contract filtering and sorting options"
-msgstr ""
+msgstr "期权合约筛选与排序选项"
 
 #: src/pages/Option.tsx:95
 msgid "Option contract not found"
-msgstr ""
+msgstr "未找到期权合约"
 
 #: src/pages/OptionList.tsx:105
 msgid "Option Contracts"
-msgstr ""
+msgstr "期权合约"
 
 #: src/pages/MintOption.tsx:145
 #~ msgid "Option Contracts are an experimental feature that will lock up your underlying assets until expiration or exercise. Support in other apps is limited at this time."
@@ -4141,11 +4141,11 @@ msgstr ""
 
 #: src/pages/MintOption.tsx:199
 msgid "Option Contracts are experimental and support in other apps is limited."
-msgstr ""
+msgstr "期权合约为实验性功能，其他应用对其支持有限。"
 
 #: src/pages/MintOption.tsx:341
 msgid "Option Details"
-msgstr ""
+msgstr "期权详情"
 
 #: src/components/AssetCoin.tsx:116
 #: src/components/confirmations/OptionConfirmation.tsx:115
@@ -4164,19 +4164,19 @@ msgstr "期权 ID（option1…）"
 #: src/components/OptionCard.tsx:172
 #: src/components/OptionColumns.tsx:234
 msgid "Option ID copied to clipboard"
-msgstr ""
+msgstr "期权 ID 已复制到剪贴板"
 
 #: src/components/OptionListView.tsx:27
 msgid "Option list"
-msgstr ""
+msgstr "期权列表"
 
 #: src/components/OptionListView.tsx:23
 msgid "Option List"
-msgstr ""
+msgstr "期权列表"
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:56
 msgid "Option Minting"
-msgstr ""
+msgstr "正在铸造期权"
 
 #: src/components/contacts/ContactDialog.tsx:232
 msgid "Optional private note"
@@ -4184,7 +4184,7 @@ msgstr ""
 
 #: src/components/OptionListView.tsx:29
 msgid "options"
-msgstr ""
+msgstr "个期权"
 
 #: src/components/Nav.tsx:79
 msgid "Options"
@@ -4192,7 +4192,7 @@ msgstr ""
 
 #: src/lib/exportOptions.ts:77
 msgid "Options exported successfully"
-msgstr ""
+msgstr "期权导出成功"
 
 #: src/components/NftGroupCard.tsx:294
 msgid "Options for {cardName}"
@@ -4237,7 +4237,7 @@ msgstr "为此钱包覆盖默认网络"
 
 #: src/pages/OptionList.tsx:139
 msgid "Owned"
-msgstr ""
+msgstr "已持有"
 
 #: src/components/OwnedCoinsCard.tsx:464
 msgid "Owned Coins"
@@ -4274,7 +4274,7 @@ msgstr ""
 
 #: src/pages/OptionList.tsx:227
 msgid "Page {page} of {pageCount}"
-msgstr ""
+msgstr "第 {page} / {pageCount} 页"
 
 #: src/components/Pagination.tsx:84
 #~ msgid "Page size"
@@ -4361,7 +4361,7 @@ msgstr "处理中"
 
 #: src/pages/Option.tsx:155
 msgid "Pending confirmation"
-msgstr ""
+msgstr "等待确认"
 
 #: src/components/CoinList.tsx:218
 #: src/components/CoinList.tsx:400
@@ -4630,7 +4630,7 @@ msgstr ""
 #: src/components/confirmations/NftConfirmation.tsx:87
 #: src/components/confirmations/OptionConfirmation.tsx:101
 msgid "Recipient Address"
-msgstr ""
+msgstr "收款地址"
 
 #: src/components/ui/auto-fee-input.tsx:110
 msgid "Recommended rate"
@@ -4793,11 +4793,11 @@ msgstr "显示隐藏项"
 
 #: src/components/OptionOptions.tsx:147
 msgid "Reveal Hidden Options"
-msgstr ""
+msgstr "显示隐藏期权"
 
 #: src/components/TokenOptions.tsx:165
 msgid "Reveal Hidden Tokens"
-msgstr ""
+msgstr "显示隐藏代币"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:355
 msgid "Review"
@@ -5019,13 +5019,13 @@ msgstr "搜索 NFT…"
 
 #: src/components/selectors/OptionPicker.tsx:47
 msgid "Search options or paste an option ID"
-msgstr ""
+msgstr "搜索期权或粘贴期权 ID"
 
 #: src/components/OptionOptions.tsx:93
 #: src/components/OptionOptions.tsx:94
 #: src/components/OptionOptions.tsx:95
 msgid "Search options..."
-msgstr ""
+msgstr "搜索期权…"
 
 #: src/components/selectors/TokenSelector.tsx:161
 msgid "Search or enter asset id"
@@ -5047,13 +5047,13 @@ msgstr ""
 #: src/components/TokenOptions.tsx:98
 #: src/components/TokenOptions.tsx:99
 msgid "Search tokens..."
-msgstr ""
+msgstr "搜索代币…"
 
 #: src/components/TransactionOptions.tsx:80
 #: src/components/TransactionOptions.tsx:81
 #: src/components/TransactionOptions.tsx:82
 msgid "Search transactions..."
-msgstr ""
+msgstr "搜索交易…"
 
 #: src/components/selectors/SearchableSelect.tsx:112
 msgid "Search..."
@@ -5171,7 +5171,7 @@ msgstr ""
 
 #: src/pages/MintOption.tsx:216
 msgid "Select the asset that you want to lock up."
-msgstr ""
+msgstr "选择你要锁定的资产。"
 
 #: src/pages/Swap.tsx:254
 #~ msgid "Select the asset that you want to pay."
@@ -5187,7 +5187,7 @@ msgstr ""
 
 #: src/pages/MintOption.tsx:267
 msgid "Select the asset that you want to request."
-msgstr ""
+msgstr "选择你要请求的资产。"
 
 #: src/components/selectors/TokenSelector.tsx:171
 #~ msgid "Select Token"
@@ -5322,7 +5322,7 @@ msgstr "显示 {nftName}"
 
 #: src/components/OptionCard.tsx:188
 msgid "Show {optionName}"
-msgstr ""
+msgstr "显示 {optionName}"
 
 #: src/components/Pagination.tsx:147
 #: src/components/SimplePagination.tsx:60
@@ -5373,7 +5373,7 @@ msgstr ""
 
 #: src/components/TokenOptions.tsx:151
 msgid "Show Zero Balance Tokens"
-msgstr ""
+msgstr "显示零余额代币"
 
 #: src/pages/TokenList.tsx:212
 #: src/pages/TokenList.tsx:215
@@ -5476,7 +5476,7 @@ msgstr "小卡片"
 
 #: src/components/TransactionOptions.tsx:143
 msgid "Sort Ascending"
-msgstr ""
+msgstr "升序"
 
 #: src/components/OfferOptions.tsx:199
 msgid "Sort by"
@@ -5492,7 +5492,7 @@ msgstr "按余额排序"
 
 #: src/components/TokenOptions.tsx:184
 msgid "Sort by Balance ({fiatCurrency})"
-msgstr ""
+msgstr "按余额排序（{fiatCurrency}）"
 
 #: src/components/TokenOptions.tsx:181
 #~ msgid "Sort by Balance (USD)"
@@ -5500,7 +5500,7 @@ msgstr ""
 
 #: src/components/OptionOptions.tsx:168
 msgid "Sort by Expiration"
-msgstr ""
+msgstr "按到期时间排序"
 
 #: src/components/NftOptions.tsx:242
 #~ msgid "Sort by name"
@@ -5523,7 +5523,7 @@ msgstr "按时间排序"
 
 #: src/components/TransactionOptions.tsx:143
 msgid "Sort Descending"
-msgstr ""
+msgstr "降序"
 
 #: src/pages/TokenList.tsx:310
 #~ msgid "Sort options"
@@ -5664,11 +5664,11 @@ msgstr "已停止"
 #: src/pages/MintOption.tsx:262
 #: src/pages/Option.tsx:198
 msgid "Strike Asset"
-msgstr ""
+msgstr "行权资产"
 
 #: src/components/OptionCard.tsx:273
 msgid "Strike Price"
-msgstr ""
+msgstr "行权价"
 
 #: src/components/ConfirmationDialog.tsx:663
 #: src/components/ConfirmationDialog.tsx:724
@@ -5698,7 +5698,7 @@ msgstr ""
 
 #: src/components/TransactionOptions.tsx:155
 msgid "Summarized View"
-msgstr ""
+msgstr "精简视图"
 
 #: src/components/ConfirmationDialog.tsx:177
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:503
@@ -6021,19 +6021,19 @@ msgstr ""
 
 #: src/components/confirmations/OptionConfirmation.tsx:76
 msgid "These options will be cancelled, and their underlying assets will be returned to you."
-msgstr ""
+msgstr "这些期权将被取消，其标的资产会退还给你。"
 
 #: src/components/confirmations/OptionConfirmation.tsx:65
 msgid "These options will be exercised."
-msgstr ""
+msgstr "这些期权将被行权。"
 
 #: src/components/confirmations/OptionConfirmation.tsx:29
 msgid "These options will be permanently deleted by sending them to the burn address. The underlying asset will still be returned to the minter, but only after the option expires."
-msgstr ""
+msgstr "这些期权将被发送到销毁地址而永久删除。标的资产仍会在期权到期后退还给铸造者。"
 
 #: src/components/confirmations/OptionConfirmation.tsx:48
 msgid "These options will be transferred to the address below. Please note that only Saga supports option contracts at this time."
-msgstr ""
+msgstr "这些期权将被转移到下方地址。请注意，目前只有 Saga 支持期权合约。"
 
 #: src/components/confirmations/DidConfirmation.tsx:55
 msgid "These profiles will be normalized to ensure they are in a consistent state."
@@ -6186,7 +6186,7 @@ msgstr ""
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:160
 msgid "This option contract will be created on the blockchain."
-msgstr ""
+msgstr "此期权合约将在区块链上创建。"
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:142
 #~ msgid "This option expires in {0}"
@@ -6194,11 +6194,11 @@ msgstr ""
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:148
 msgid "This option expires in {expiration}"
-msgstr ""
+msgstr "此期权将在 {expiration} 后到期"
 
 #: src/pages/Option.tsx:137
 msgid "This option has expired"
-msgstr ""
+msgstr "此期权已到期"
 
 #: src/components/selectors/AssetSelector.tsx:519
 msgid "This option is part of an open offer"
@@ -6206,23 +6206,23 @@ msgstr "此期权属于一个进行中的报价"
 
 #: src/components/selectors/OptionPicker.tsx:50
 msgid "This option isn't in your wallet, or has expired."
-msgstr ""
+msgstr "此期权不在你的钱包中，或已到期。"
 
 #: src/components/confirmations/OptionConfirmation.tsx:81
 msgid "This option will be cancelled, and its underlying asset will be returned to you."
-msgstr ""
+msgstr "此期权将被取消，其标的资产会退还给你。"
 
 #: src/components/confirmations/OptionConfirmation.tsx:67
 msgid "This option will be exercised."
-msgstr ""
+msgstr "此期权将被行权。"
 
 #: src/components/confirmations/OptionConfirmation.tsx:35
 msgid "This option will be permanently deleted by sending it to the burn address. The underlying asset will still be returned to the minter, but only after the option expires."
-msgstr ""
+msgstr "此期权将被发送到销毁地址而永久删除。标的资产仍会在期权到期后退还给铸造者。"
 
 #: src/components/confirmations/OptionConfirmation.tsx:53
 msgid "This option will be transferred to the address below. Please note that only Saga supports option contracts at this time."
-msgstr ""
+msgstr "此期权将被转移到下方地址。请注意，目前只有 Saga 支持期权合约。"
 
 #: src/components/confirmations/CreateProfileConfirmation.tsx:32
 msgid "This profile will be created on the blockchain."
@@ -6318,7 +6318,7 @@ msgstr ""
 
 #: src/hooks/useOptionActions.tsx:194
 msgid "This will cancel the option contract and return the underlying asset to you. The strike price is not paid, but you need a coin of any amount of the strike asset unless it is also the underlying asset, and of XCH unless it is the underlying or strike asset."
-msgstr ""
+msgstr "这会取消期权合约并把标的资产退还给你。行权价不会被支付，但你仍需要一个任意金额的行权资产硬币（若行权资产即标的资产则不需要），以及一个 XCH 硬币（若 XCH 即标的资产或行权资产则不需要）。"
 
 #: src/components/ClawbackCoinsCard.tsx:460
 msgid "This will claim all of the selected coins from a v1 clawback. This will send the funds to your wallet, and the original sender will no longer be able to claw it back."
@@ -6350,7 +6350,7 @@ msgstr "这将从钱包中删除该报价, 但如果已被外部共享, 仍然�
 
 #: src/hooks/useOptionActions.tsx:181
 msgid "This will exercise the option contract by paying its strike price and unlocking the underlying asset."
-msgstr ""
+msgstr "这会通过支付行权价来行权该期权合约，并解锁标的资产。"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:595
 #~ msgid "This will make your offer(s) immediately public and takeable on {0}."
@@ -6370,7 +6370,7 @@ msgstr "这将通过把 NFT 发送到销毁地址来永久删除它."
 
 #: src/hooks/useOptionActions.tsx:218
 msgid "This will permanently delete the option by sending it to the burn address."
-msgstr ""
+msgstr "这会把期权发送到销毁地址，从而永久删除。"
 
 #: src/pages/DidList.tsx:406
 msgid "This will permanently delete the profile by sending it to the burn address."
@@ -6390,7 +6390,7 @@ msgstr "这将把NFT发送到提供的地址."
 
 #: src/hooks/useOptionActions.tsx:208
 msgid "This will send the option to the provided address."
-msgstr ""
+msgstr "这会把期权发送到提供的地址。"
 
 #: src/pages/DidList.tsx:396
 msgid "This will send the profile to the provided address."
@@ -6449,7 +6449,7 @@ msgstr ""
 
 #: src/components/TokenOptions.tsx:86
 msgid "Token filtering and sorting options"
-msgstr ""
+msgstr "代币筛选与排序选项"
 
 #: src/components/TokenGridView.tsx:109
 msgid "Token Grid"
@@ -6575,7 +6575,7 @@ msgstr "交易手续费"
 
 #: src/components/TransactionOptions.tsx:70
 msgid "Transaction filtering and sorting options"
-msgstr ""
+msgstr "交易筛选与排序选项"
 
 #: src/components/TransactionListView.tsx:181
 msgid "Transaction history table"
@@ -6642,7 +6642,7 @@ msgstr ""
 #: src/components/confirmations/NftConfirmation.tsx:48
 #: src/components/confirmations/OptionConfirmation.tsx:44
 msgid "Transfer Details"
-msgstr ""
+msgstr "转移详情"
 
 #: src/pages/DidList.tsx:438
 msgid "Transfer DID"
@@ -6660,7 +6660,7 @@ msgstr "转移NFT"
 #: src/hooks/useOptionActions.tsx:167
 #: src/hooks/useOptionActions.tsx:203
 msgid "Transfer Option"
-msgstr ""
+msgstr "转移期权"
 
 #: src/pages/DidList.tsx:391
 msgid "Transfer Profile"
@@ -6669,7 +6669,7 @@ msgstr "转移个人资料"
 #: src/components/OptionCard.tsx:232
 #: src/components/OptionColumns.tsx:156
 msgid "Transferred"
-msgstr ""
+msgstr "已转移"
 
 #: src/pages/PeerList.tsx:217
 #~ msgid "Trusted"
@@ -6706,11 +6706,11 @@ msgstr ""
 #: src/pages/MintOption.tsx:211
 #: src/pages/Option.tsx:190
 msgid "Underlying Asset"
-msgstr ""
+msgstr "标的资产"
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:69
 msgid "Underlying Asset (Locked)"
-msgstr ""
+msgstr "标的资产（已锁定）"
 
 #: src/pages/ImportWallet.tsx:256
 #: src/pages/settings/WalletSettings.tsx:630
@@ -6794,12 +6794,12 @@ msgstr "未命名 NFT"
 
 #: src/components/selectors/OptionPicker.tsx:72
 msgid "Unnamed option"
-msgstr ""
+msgstr "未命名期权"
 
 #: src/components/OptionColumns.tsx:41
 #: src/pages/Option.tsx:105
 msgid "Unnamed Option"
-msgstr ""
+msgstr "未命名期权"
 
 #: src/pages/NftList.tsx:314
 #~ msgid "Unnamed Profile"
@@ -7073,7 +7073,7 @@ msgstr "查看已隐藏的"
 
 #: src/pages/Option.tsx:256
 msgid "View Local Offer"
-msgstr ""
+msgstr "查看本地报价"
 
 #: src/components/NftGroupCard.tsx:315
 msgid "View Metadata"
@@ -7351,7 +7351,7 @@ msgstr "你正在发行一个新代币。这会创建一个 CAT（Chik Asset Tok
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:59
 msgid "You are minting a new option contract. This will lock up the underlying funds until the expiration, or until the current owner chooses to exercise it."
-msgstr ""
+msgstr "你正在铸造一个新的期权合约。这会锁定标的资金，直到到期，或直到当前持有人选择行权。"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:527
 msgid "You Are Offering"
