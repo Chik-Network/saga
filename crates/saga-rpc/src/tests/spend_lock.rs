@@ -221,6 +221,7 @@ async fn send_doesnt_select_a_coin_a_concurrent_take_spends() -> Result<()> {
         let saga = app.saga.read().await;
         concurrently(
             Box::pin(saga.take_offer(TakeOffer {
+                amount: None,
                 offer: encoded,
                 fee: Amount::u64(0),
                 auto_submit: true,

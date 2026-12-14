@@ -4,24 +4,9 @@ import {
   createBridgeRuntimeCore,
   debugComms,
   getSagaClient,
-  parseJsonOrNull,
 } from 'saga-app-sdk';
 
 export const SAGA_SYSTEM_BRIDGE_VERSION: SagaSystemBridgeVersion = 'v1';
-
-type SagaSystemListenEvent<T = unknown> = {
-  payload: T;
-};
-
-type SagaUnlisten = () => void;
-
-type SagaWebviewHandle = {
-  label: string;
-  listen<T = unknown>(
-    event: string,
-    handler: (event: SagaSystemListenEvent<T>) => void,
-  ): Promise<SagaUnlisten>;
-};
 
 type SagaSystemWindow = Window &
   typeof globalThis & {
@@ -32,27 +17,6 @@ type SystemRuntimeEventEnvelope<T = unknown> = {
   type: string;
   payload: T;
 };
-
-type RustLikeSystemBridgeSuccessResponse = {
-  bridgeVersion: SagaSystemBridgeVersion;
-  id: string;
-  ok: true;
-  result?: unknown;
-  resultJson?: string;
-};
-
-type RustLikeSystemBridgeErrorResponse = {
-  bridgeVersion: SagaSystemBridgeVersion;
-  id: string;
-  ok: false;
-  error: {
-    code: string;
-    message: string;
-  };
-};
-
-type RustLikeSystemBridgeResponse =
-  RustLikeSystemBridgeSuccessResponse | RustLikeSystemBridgeErrorResponse;
 
 function getSagaWindow(): SagaSystemWindow {
   return window as SagaSystemWindow;
@@ -140,16 +104,6 @@ function onSystemRuntimeEventType<T>(
   };
 }
 
-function bridgeResponseResult(
-  data: RustLikeSystemBridgeSuccessResponse,
-): unknown {
-  if ('result' in data) {
-    return data.result;
-  }
-
-  return parseJsonOrNull(data.resultJson);
-}
-
 export function initSagaSystemRuntimeBridge(): boolean {
   const w = getSagaWindow();
 
@@ -160,62 +114,9 @@ export function initSagaSystemRuntimeBridge(): boolean {
   const core = createBridgeRuntimeCore({
     version: SAGA_SYSTEM_BRIDGE_VERSION,
     invokeCommand: 'apps_invoke_system_bridge',
+    subscribeCommand: 'apps_subscribe_system_bridge',
     requestIdPrefix: 'saga-system',
-  });
-
-  if (!core) {
-    return false;
-  }
-
-  const webview = core.webview as SagaWebviewHandle;
-  const callHost = core.callHost;
-
-  webview
-    .listen<RustLikeSystemBridgeResponse>(
-      'saga-system-bridge:response',
-      (event: SagaSystemListenEvent<RustLikeSystemBridgeResponse>) => {
-        const data = event.payload;
-        debugComms('system:response:raw', data);
-
-        if (!data || data.bridgeVersion !== SAGA_SYSTEM_BRIDGE_VERSION) {
-          console.warn(
-            '[Saga System SDK] Dropped malformed bridge response:',
-            data,
-          );
-          return;
-        }
-
-        const pending = core.pendingRequests.get(data.id);
-        if (!pending) {
-          console.warn(
-            '[Saga System SDK] Response for unknown request id:',
-            data.id,
-            data,
-          );
-          return;
-        }
-
-        core.pendingRequests.delete(data.id);
-        window.clearTimeout(pending.timeoutId);
-
-        if (data.ok) {
-          pending.resolve(bridgeResponseResult(data));
-        } else {
-          pending.reject(
-            new Error(
-              data.error?.message || 'Unknown Saga system bridge error',
-            ),
-          );
-        }
-      },
-    )
-    .catch((error: unknown) => {
-      console.error('Failed to subscribe to system bridge response:', error);
-    });
-
-  webview
-    .listen('saga-system-bridge:event', (event: SagaSystemListenEvent) => {
-      const data = event.payload;
+    onEvent(data) {
       debugComms('system:event:raw', data);
 
       if (!isSystemRuntimeEventEnvelope(data)) {
@@ -226,19 +127,16 @@ export function initSagaSystemRuntimeBridge(): boolean {
         return;
       }
 
-      try {
-        debugComms('system:event:dispatch', data);
-        dispatchSystemRuntimeEvent(data);
-      } catch (error: unknown) {
-        console.error(
-          'Failed to dispatch Saga system bridge runtime event:',
-          error,
-        );
-      }
-    })
-    .catch((error: unknown) => {
-      console.error('Failed to subscribe to system bridge event:', error);
-    });
+      debugComms('system:event:dispatch', data);
+      dispatchSystemRuntimeEvent(data);
+    },
+  });
+
+  if (!core) {
+    return false;
+  }
+
+  const callHost = core.callHost;
 
   void getSagaClient()
     .then((userClient) => {

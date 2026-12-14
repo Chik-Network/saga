@@ -14,9 +14,9 @@ msgstr ""
 "X-Generator: Poedit 3.5\n"
 
 #. js-lingui-explicit-id
-#: src/components/ConfirmationDialog.tsx:351
+#: src/components/ConfirmationDialog.tsx:358
 #~ msgid "sending_to_recipients"
-#~ msgstr "正在将 <0>{groupLabel}</0> 发送给 <1>{recipientCount}</1> 个收款方"
+#~ msgstr ""
 
 #: src/components/Nav.tsx:138
 #~ msgid "(connecting...)"
@@ -27,7 +27,7 @@ msgid "(Dexie, OfferCo.de URLs are supported)"
 msgstr "（支持 Dexie、OfferCo.de 链接）"
 
 #: src/components/dialogs/ViewOfferDialog.tsx:36
-#~ msgid "(Dexie, OfferCo.de, chik-offer.com URLs are supported)"
+#~ msgid "(Dexie, OfferCo.de, chia-offer.com URLs are supported)"
 #~ msgstr ""
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:536
@@ -90,35 +90,35 @@ msgstr "已导入 {added} 个联系人。"
 msgid "{added, plural, one {Imported # contact} other {Imported # contacts}}"
 msgstr "已导入 {added} 个联系人"
 
-#: src/components/confirmations/TokenConfirmation.tsx:330
+#: src/components/confirmations/TokenConfirmation.tsx:323
 msgid "{coinCount, plural, one {# claimed coin} other {# claimed coins}}"
 msgstr "{coinCount} 个已领取硬币"
 
-#: src/components/confirmations/TokenConfirmation.tsx:318
+#: src/components/confirmations/TokenConfirmation.tsx:311
 msgid "{coinCount, plural, one {# clawed back coin} other {# clawed back coins}}"
 msgstr "{coinCount} 个已追回硬币"
 
-#: src/components/confirmations/TokenConfirmation.tsx:324
+#: src/components/confirmations/TokenConfirmation.tsx:317
 msgid "{coinCount, plural, one {# finalized clawback} other {# finalized clawbacks}}"
 msgstr "{coinCount} 次已完成的追回"
 
-#: src/components/confirmations/TokenConfirmation.tsx:265
+#: src/components/confirmations/TokenConfirmation.tsx:258
 msgid "{coinCount, plural, one {Claim clawback # coin} other {Claim clawback # coins}}"
 msgstr "领取追回的 {coinCount} 个硬币"
 
-#: src/components/confirmations/TokenConfirmation.tsx:253
+#: src/components/confirmations/TokenConfirmation.tsx:246
 msgid "{coinCount, plural, one {Claw back # coin} other {Claw back # coins}}"
 msgstr "追回 {coinCount} 个硬币"
 
-#: src/components/confirmations/TokenConfirmation.tsx:247
+#: src/components/confirmations/TokenConfirmation.tsx:240
 msgid "{coinCount, plural, one {Combine # coin} other {Combine # coins}}"
 msgstr "合并 {coinCount} 个硬币"
 
-#: src/components/confirmations/TokenConfirmation.tsx:259
+#: src/components/confirmations/TokenConfirmation.tsx:252
 msgid "{coinCount, plural, one {Finalize clawback # coin} other {Finalize clawback # coins}}"
 msgstr "完成追回的 {coinCount} 个硬币"
 
-#: src/components/confirmations/TokenConfirmation.tsx:241
+#: src/components/confirmations/TokenConfirmation.tsx:234
 msgid "{coinCount, plural, one {Split # coin} other {Split # coins}}"
 msgstr "拆分 {coinCount} 个硬币"
 
@@ -138,19 +138,19 @@ msgstr "已添加 {count} 个期权"
 msgid "{count, plural, one {Contact: {name}, and # more contact. Show all contacts for this address} other {Contact: {name}, and # more contacts. Show all contacts for this address}}"
 msgstr "联系人：{name}，以及另外 {count} 个联系人。显示此地址的所有联系人"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:399
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:409
 msgid "{createdOfferCount} offers have been created and imported successfully and uploaded to the selected marketplaces. You will now be redirected to the offers page where you can view the details of each offer."
 msgstr "已成功创建并导入 {createdOfferCount} 个报价，并已上传到所选市场。即将跳转到报价页面，你可以在那里查看每个报价的详情。"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:406
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:416
 msgid "{createdOfferCount} offers have been created and imported successfully. You will now be redirected to the offers page where you can view the details of each offer."
 msgstr "已成功创建并导入 {createdOfferCount} 个报价。即将跳转到报价页面，你可以在那里查看每个报价的详情。"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:309
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:319
 msgid "{createdOfferCount} offers have been created, and their coins are being split to the exact amounts they offer. They shouldn't be shared until that is confirmed."
 msgstr "已创建 {createdOfferCount} 个报价，其硬币正在被拆分为报价的精确金额。在拆分确认前不要分享这些报价。"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:302
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:312
 msgid "{createdOfferCount} offers have been created, and their coins are being split to the exact amounts they offer. They will be uploaded to the selected marketplaces once that is confirmed, and shouldn't be shared until then."
 msgstr "已创建 {createdOfferCount} 个报价，其硬币正在被拆分为报价的精确金额。确认后会将这些报价上传到所选市场，在此之前不要分享。"
 
@@ -166,7 +166,7 @@ msgstr "{days} 天 {hours} 小时 {minutes} 分钟后"
 msgid "{editionNumber} of {editionTotal}"
 msgstr "第 {editionNumber} / {editionTotal} 版"
 
-#: src/components/ConfirmationDialog.tsx:642
+#: src/components/ConfirmationDialog.tsx:650
 msgid "{feeRateLabel} mojos per cost"
 msgstr "每单位成本 {feeRateLabel} mojos"
 
@@ -206,7 +206,7 @@ msgstr "{label}：{contentText}（在应用内跳转）"
 msgid "{marketplaceName} link"
 msgstr "{marketplaceName} 链接"
 
-#: src/components/confirmations/TokenConfirmation.tsx:314
+#: src/components/confirmations/TokenConfirmation.tsx:307
 msgid "{outputCount} coins"
 msgstr "{outputCount} 个硬币"
 
@@ -215,7 +215,7 @@ msgstr "{outputCount} 个硬币"
 msgid "{pageSize} items per page"
 msgstr "每页 {pageSize} 条"
 
-#: src/components/Nav.tsx:168
+#: src/components/Nav.tsx:162
 msgid "{peerCount, plural, one {# peer synced} other {# peers synced}}"
 msgstr "已同步 {peerCount} 个节点"
 
@@ -243,6 +243,10 @@ msgstr "{peersToDeleteCount, plural, one {这将移除与该节点的连接. 如
 #: src/pages/PeerList.tsx:667
 msgid "{peersToDeleteCount, plural, one {Will temporarily prevent the peer from being connected to.} other {Will temporarily prevent the peers from being connected to.}}"
 msgstr "{peersToDeleteCount, plural, one {将暂时阻止与该节点的连接.} other {将暂时阻止与该节点的连接.}}"
+
+#: src/components/PartialOfferProgress.tsx:50
+msgid "{percent}% filled"
+msgstr ""
 
 #: src/components/ui/auto-fee-input.tsx:114
 msgid "{rate} mojos/cost"
@@ -272,11 +276,23 @@ msgstr "{shownRate} mojos/单位成本"
 msgid "{skipped, plural, one {# was skipped because it was invalid or already saved.} other {# were skipped because they were invalid or already saved.}}"
 msgstr "{skipped} 个因无效或已保存而被跳过。"
 
-#: src/components/OfferTileCard.tsx:209
+#: src/components/OffersMultiSelectActions.tsx:140
+msgid "{skipped} partial offers still hold funds and were kept. Cancel them first."
+msgstr ""
+
+#: src/components/OfferTileCard.tsx:242
 msgid "{status} offer: {offeredAssets} for {requestedAssets}"
 msgstr "{status}报价：{offeredAssets} 换 {requestedAssets}"
 
-#: src/components/OfferTileCard.tsx:215
+#: src/components/OfferTileCard.tsx:245
+msgid "{status} partial offer with unknown terms: {offeredAssets} for {requestedAssets}"
+msgstr ""
+
+#: src/components/OfferTileCard.tsx:247
+msgid "{status} partial offer, {percent}% filled: {offeredAssets} for {requestedAssets}"
+msgstr ""
+
+#: src/components/OfferTileCard.tsx:254
 msgid "{summary}, expires {expiry}"
 msgstr "{summary}，到期 {expiry}"
 
@@ -328,7 +344,7 @@ msgstr "<0/> {ticker} 可用"
 msgid "1 active offer"
 msgstr "1 个进行中的报价"
 
-#: src/components/confirmations/TokenConfirmation.tsx:316
+#: src/components/confirmations/TokenConfirmation.tsx:309
 msgid "1 combined coin"
 msgstr "1 个已合并硬币"
 
@@ -340,7 +356,7 @@ msgstr "链上重组可能已撤销此验证所依据的硬币，必须重新验
 msgid "A more lightweight sync that only checks unseen blocks"
 msgstr "更轻量的同步方式，只检查未见过的区块"
 
-#: src/pages/settings/WalletSettings.tsx:425
+#: src/pages/settings/WalletSettings.tsx:436
 msgid "A more lightweight sync that only checks unseen blocks. Takes effect the next time you open the wallet."
 msgstr "更轻量的同步方式，只检查未见过的区块。下次打开钱包时生效。"
 
@@ -348,7 +364,7 @@ msgstr "更轻量的同步方式，只检查未见过的区块。下次打开钱
 msgid "A raw address, which is used exactly as saved."
 msgstr "原始地址，将完全按保存的内容使用。"
 
-#: src/pages/MakeOffer.tsx:101
+#: src/pages/MakeOffer.tsx:109
 msgid "A request-only offer requires a network fee."
 msgstr "仅请求资产的报价需要支付网络手续费。"
 
@@ -394,7 +410,7 @@ msgstr "{name} 的操作"
 msgid "Actions for {selectedCount} selected NFTs"
 msgstr "已选 {selectedCount} 个 NFT 的操作"
 
-#: src/components/OffersMultiSelectActions.tsx:72
+#: src/components/OffersMultiSelectActions.tsx:73
 msgid "Actions for {selectedCount} selected offers"
 msgstr "已选 {selectedCount} 个报价的操作"
 
@@ -402,10 +418,11 @@ msgstr "已选 {selectedCount} 个报价的操作"
 msgid "Actions for selected NFTs"
 msgstr "已选 NFT 的操作"
 
-#: src/components/OfferOptions.tsx:68
+#: src/components/OfferOptions.tsx:69
 #: src/components/OfferStatusBadge.tsx:16
 #: src/components/OptionCard.tsx:225
 #: src/components/OptionColumns.tsx:164
+#: src/contexts/WalletConnectContext.tsx:1402
 #: src/pages/Option.tsx:128
 msgid "Active"
 msgstr "进行中"
@@ -474,11 +491,11 @@ msgstr "添加NFT网址"
 msgid "Add Peers"
 msgstr "添加节点"
 
-#: src/pages/MakeOffer.tsx:149
+#: src/pages/MakeOffer.tsx:170
 msgid "Add the assets you are offering."
 msgstr "添加提供的资产."
 
-#: src/pages/MakeOffer.tsx:170
+#: src/pages/MakeOffer.tsx:191
 msgid "Add the assets you are requesting, or leave this empty to give the offered assets away."
 msgstr "添加你要请求的资产；留空则表示无偿给出所提供资产。"
 
@@ -552,13 +569,13 @@ msgstr "地址已变更"
 
 #: src/components/AddressHandles.tsx:142
 #: src/components/AssetCoin.tsx:93
-#: src/components/ConfirmationDialog.tsx:388
-#: src/components/ConfirmationDialog.tsx:522
+#: src/components/ConfirmationDialog.tsx:395
+#: src/components/ConfirmationDialog.tsx:529
 #: src/components/confirmations/DidConfirmation.tsx:82
 #: src/components/confirmations/NftConfirmation.tsx:89
 #: src/components/confirmations/OptionConfirmation.tsx:103
 #: src/components/TransactionColumns.tsx:179
-#: src/components/WalletCard.tsx:151
+#: src/components/WalletCard.tsx:180
 msgid "Address copied to clipboard"
 msgstr "地址已复制到剪贴板"
 
@@ -590,7 +607,7 @@ msgstr "要检查的地址"
 #: src/components/ImportWatchWalletForm.tsx:114
 #: src/components/Nav.tsx:98
 #: src/pages/ImportWallet.tsx:139
-#: src/pages/settings/WalletSettings.tsx:456
+#: src/pages/settings/WalletSettings.tsx:467
 msgid "Addresses"
 msgstr "地址"
 
@@ -606,7 +623,7 @@ msgstr "要观察的地址，用空格、逗号或换行分隔"
 #~ msgid "Advanced"
 #~ msgstr "高级"
 
-#: src/components/ConfirmationDialog.tsx:542
+#: src/components/ConfirmationDialog.tsx:549
 msgid "Advanced Feature"
 msgstr "高级功能"
 
@@ -618,15 +635,19 @@ msgstr "高级选项"
 msgid "All Addresses"
 msgstr "所有地址"
 
+#: src/components/OfferOptions.tsx:83
+msgid "All Kinds"
+msgstr ""
+
 #: src/pages/settings/AboutSettings.tsx:404
 msgid "All Levels"
 msgstr "全部级别"
 
-#: src/pages/MakeOffer.tsx:262
+#: src/pages/MakeOffer.tsx:366
 msgid "All of the NFTs are taken together."
 msgstr "所有 NFT 作为一个整体成交。"
 
-#: src/components/OfferOptions.tsx:66
+#: src/components/OfferOptions.tsx:67
 msgid "All Offers"
 msgstr "全部报价"
 
@@ -638,20 +659,24 @@ msgstr "全部期权"
 msgid "All Sources"
 msgstr "全部来源"
 
+#: src/pages/MakeOffer.tsx:278
+msgid "Allow partial fills"
+msgstr ""
+
 #: src/pages/settings/TransactionSettings.tsx:264
 msgid "Allow Unsigned Transactions"
 msgstr "允许未签名交易"
 
-#: src/components/WalletCard.tsx:435
+#: src/components/WalletCard.tsx:477
 msgid "Also remove its keys from the keychain"
 msgstr "同时从钥匙串中移除此钱包的密钥"
 
 #: src/components/CoinList.tsx:145
-#: src/components/confirmations/TokenConfirmation.tsx:206
+#: src/components/confirmations/TokenConfirmation.tsx:205
 #: src/components/selectors/AssetSelector.tsx:325
 #: src/components/selectors/AssetSelector.tsx:330
 #: src/components/TransactionColumns.tsx:118
-#: src/pages/IssueToken.tsx:118
+#: src/pages/IssueToken.tsx:155
 #: src/pages/MintOption.tsx:235
 #: src/pages/MintOption.tsx:286
 #: src/pages/Send.tsx:437
@@ -662,19 +687,31 @@ msgstr "金额"
 msgid "Amount copied to clipboard"
 msgstr "金额已复制到剪贴板"
 
-#: src/components/Assets.tsx:148
+#: src/components/Assets.tsx:162
 msgid "Amount includes"
 msgstr "金额包括"
+
+#: src/pages/Offer.tsx:205
+msgid "Amount to pay"
+msgstr ""
 
 #: src/components/StartupError.tsx:53
 msgid "An error occurred while loading your wallet data. Resolve the problem below, then reopen Saga."
 msgstr "加载钱包数据时出错。请先解决下方问题，然后重新打开 Saga。"
 
+#: src/components/StartupError.tsx:53
+#~ msgid "An error occurred while loading your wallet data. Resolve the problem below, then reopen Sage."
+#~ msgstr ""
+
 #: src/components/OfferHandleNftWarning.tsx:85
 msgid "An NFT in this offer is named @{handle}, but the XCHandles registry doesn't list it as the owner of that handle. Buying it won't give you the handle."
 msgstr "此报价中的某个 NFT 名为 @{handle}，但 XCHandles 注册表中并未记录其为该别名的所有者。买下它不会让你获得该别名。"
 
-#: src/pages/settings/WalletSettings.tsx:719
+#: src/components/OfferTileCard.tsx:221
+msgid "an unknown amount of {name}"
+msgstr ""
+
+#: src/pages/settings/WalletSettings.tsx:730
 msgid "Analyze Duration"
 msgstr "分析耗时"
 
@@ -682,9 +719,17 @@ msgstr "分析耗时"
 msgid "Another instance of Saga is already using this wallet data. Close this one and use the other instance instead."
 msgstr "另一个 Saga 实例正在使用此钱包数据。请关闭当前实例，改用另一个实例。"
 
-#: src/components/OfferOptions.tsx:111
+#: src/components/StartupError.tsx:48
+#~ msgid "Another instance of Sage is already using this wallet data. Close this one and use the other instance instead."
+#~ msgstr ""
+
+#: src/components/OfferOptions.tsx:122
 msgid "Any side"
 msgstr "任意一方"
+
+#: src/contexts/WalletConnectContext.tsx:1384
+msgid "Anyone with a signed offer can take it, and the site could pass it on. Only approve if you trust this site with offers you meant for someone else."
+msgstr ""
 
 #: src/pages/Settings.tsx:158
 msgid "App"
@@ -698,11 +743,11 @@ msgstr "外观"
 msgid "Application"
 msgstr "应用程序"
 
-#: src/contexts/WalletConnectContext.tsx:1159
+#: src/contexts/WalletConnectContext.tsx:1871
 msgid "Approve"
 msgstr "批准"
 
-#: src/contexts/WalletConnectContext.tsx:1149
+#: src/contexts/WalletConnectContext.tsx:1860
 msgid "Approving"
 msgstr "正在批准"
 
@@ -726,13 +771,9 @@ msgstr "确定要删除这个密钥吗？其私钥将从本设备移除，请确
 msgid "Are you sure you want to delete this key? This cannot be undone."
 msgstr "确定要删除这个密钥吗？此操作无法撤销。"
 
-#: src/components/WalletCard.tsx:412
-msgid "Are you sure you want to delete this wallet? Its addresses and their funds aren't affected, and you can watch them again later."
-msgstr "确定要删除此钱包吗？其地址与资金不受影响，之后仍可再次观察它们。"
-
-#: src/components/WalletCard.tsx:418
-msgid "Are you sure you want to delete this wallet? This cannot be undone, and all funds will be lost unless you have saved your mnemonic phrase."
-msgstr "确定要删除这个钱包吗? 此操作无法撤销, 且所有资金将丢失, 除非已保存助记词."
+#: src/components/WalletCard.tsx:385
+#~ msgid "Are you sure you want to delete this wallet? This cannot be undone, and all funds will be lost unless you have saved your mnemonic phrase."
+#~ msgstr "确定要删除这个钱包吗? 此操作无法撤销, 且所有资金将丢失, 除非已保存助记词."
 
 #: src/pages/PeerList.tsx:638
 msgid "Are you sure you want to remove {peersToDeleteCount} peers?"
@@ -746,7 +787,7 @@ msgstr "确定移除该节点?"
 msgid "Are you sure you want to resync this wallet's data? This will re-download data from the network which can take a while depending on the size of the wallet."
 msgstr "确定要重新同步此钱包的数据吗? 这将从网络重新下载数据, 根据钱包的大小, 这可能需要一些时间."
 
-#: src/components/OfferOptions.tsx:243
+#: src/components/OfferOptions.tsx:274
 #: src/components/OptionOptions.tsx:179
 msgid "Ascending"
 msgstr "升序"
@@ -754,6 +795,10 @@ msgstr "升序"
 #: src/pages/settings/AboutSettings.tsx:98
 msgid "Ask GitHub for the latest release when Saga starts and every few hours."
 msgstr "在 Saga 启动时以及每隔几小时向 GitHub 查询最新版本。"
+
+#: src/pages/settings/AboutSettings.tsx:98
+#~ msgid "Ask GitHub for the latest release when Sage starts and every few hours."
+#~ msgstr ""
 
 #: src/components/TokenListView.tsx:23
 msgid "asset"
@@ -790,7 +835,7 @@ msgstr "资产 ID 已复制到剪贴板"
 msgid "assets"
 msgstr "个资产"
 
-#: src/pages/TokenList.tsx:174
+#: src/pages/TokenList.tsx:176
 msgid "Assets"
 msgstr "资产"
 
@@ -836,7 +881,7 @@ msgid "Auto-discovered peer"
 msgstr "自动发现的节点"
 
 #: src/components/dialogs/CancelOffersFlow.tsx:52
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:648
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:672
 msgid "Automatic"
 msgstr "自动"
 
@@ -844,7 +889,7 @@ msgstr "自动"
 msgid "Automatic checks are off."
 msgstr "自动检查已关闭。"
 
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:646
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:670
 msgid "Automatic, {shownSplitFeeRate} mojos per cost"
 msgstr "自动，每单位成本 {shownSplitFeeRate} mojos"
 
@@ -860,6 +905,10 @@ msgstr "自动发现并连接节点"
 msgid "Automatically start the RPC server when the app launches"
 msgstr "应用启动时自动启动 RPC 服务器"
 
+#: src/pages/MakeOffer.tsx:281
+msgid "Available when you offer one token and request a different one."
+msgstr ""
+
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:298
 #: src/components/Header.tsx:50
 msgid "Back"
@@ -869,6 +918,10 @@ msgstr "返回"
 #: src/components/NftOptions.tsx:130
 msgid "Back to groups"
 msgstr "返回分组"
+
+#: src/components/WalletCard.tsx:460
+msgid "Back up your mnemonic phrase or private key first. Without a backup, you may permanently lose access to your funds."
+msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:439
 msgid "Backend"
@@ -903,13 +956,17 @@ msgstr "低于每单位成本 {minimumRate} mojos 的下限。交易可能永远
 msgid "Biometric Authentication"
 msgstr "生物识别验证"
 
-#: src/hooks/useOfferProcessor.ts:68
+#: src/hooks/useOfferProcessor.ts:69
 msgid "Biometric authentication failed or was cancelled"
 msgstr "生物识别验证失败或被取消"
 
 #: src/pages/Settings.tsx:77
 msgid "Biometrics and keychain"
 msgstr "生物识别与钥匙串"
+
+#: src/components/PartialOfferDetails.tsx:19
+msgid "Block {height}"
+msgstr ""
 
 #: src/components/TransactionColumns.tsx:35
 #~ msgid "Block #"
@@ -996,7 +1053,7 @@ msgstr "销毁个人资料"
 msgid "Buttons"
 msgstr "按钮"
 
-#: src/pages/CreateWallet.tsx:242
+#: src/pages/CreateWallet.tsx:245
 msgid "By disabling this you are creating a cold wallet, with no ability to sign transactions. The mnemonic will need to be saved elsewhere."
 msgstr "禁用此功能后, 将创建一个冷钱包, 该钱包无法签署交易. 需要将助记词保存在其他地方."
 
@@ -1006,22 +1063,22 @@ msgid "Calculate the fee automatically"
 msgstr "自动计算手续费"
 
 #: src/components/AssignNftDialog.tsx:143
-#: src/components/ConfirmationDialog.tsx:651
+#: src/components/ConfirmationDialog.tsx:659
 #: src/components/contacts/ContactDialog.tsx:245
 #: src/components/contacts/ContactsView.tsx:443
 #: src/components/dialogs/AddKeyDialog.tsx:91
 #: src/components/dialogs/CancelOfferDialog.tsx:84
 #: src/components/dialogs/DeleteOfferDialog.tsx:58
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:347
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:730
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:754
 #: src/components/dialogs/MigrationDialog.tsx:63
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:430
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:440
 #: src/components/dialogs/ResyncDialog.tsx:95
 #: src/components/dialogs/SignMessageDialog.tsx:223
 #: src/components/FeeOnlyDialog.tsx:91
 #: src/components/HandleChangeDialog.tsx:91
 #: src/components/NftCard.tsx:715
-#: src/components/OfferRowCard.tsx:100
+#: src/components/OfferRowCard.tsx:111
 #: src/components/OptionCard.tsx:103
 #: src/components/OptionColumns.tsx:209
 #: src/components/OwnedCoinsCard.tsx:576
@@ -1030,20 +1087,20 @@ msgstr "自动计算手续费"
 #: src/components/ThemeCard.tsx:216
 #: src/components/TokenCard.tsx:292
 #: src/components/TransferDialog.tsx:154
-#: src/components/WalletCard.tsx:450
-#: src/components/WalletCard.tsx:500
-#: src/pages/CreateWallet.tsx:312
+#: src/components/WalletCard.tsx:497
+#: src/components/WalletCard.tsx:551
+#: src/pages/CreateWallet.tsx:315
 #: src/pages/DidList.tsx:381
-#: src/pages/MakeOffer.tsx:329
+#: src/pages/MakeOffer.tsx:438
 #: src/pages/PeerList.tsx:439
 #: src/pages/PeerList.tsx:495
 #: src/pages/PeerList.tsx:685
 #: src/pages/settings/SecuritySettings.tsx:251
-#: src/pages/settings/WalletSettings.tsx:659
+#: src/pages/settings/WalletSettings.tsx:670
 msgid "Cancel"
 msgstr "取消"
 
-#: src/components/OffersMultiSelectActions.tsx:86
+#: src/components/OffersMultiSelectActions.tsx:87
 msgid "Cancel {selectedCount} selected offers"
 msgstr "取消已选的 {selectedCount} 个报价"
 
@@ -1066,6 +1123,7 @@ msgid "Cancel Details"
 msgstr "取消详情"
 
 #: src/components/dialogs/CancelOffersFlow.tsx:93
+#: src/pages/SavedOffer.tsx:76
 msgid "Cancel Offer"
 msgstr "取消报价"
 
@@ -1074,7 +1132,7 @@ msgid "Cancel offer?"
 msgstr "取消报价？"
 
 #: src/components/dialogs/CancelOffersFlow.tsx:93
-#: src/components/OffersMultiSelectActions.tsx:90
+#: src/components/OffersMultiSelectActions.tsx:91
 msgid "Cancel Offers"
 msgstr "取消报价"
 
@@ -1084,16 +1142,21 @@ msgstr "取消报价"
 msgid "Cancel Option"
 msgstr "取消期权"
 
-#: src/components/OffersMultiSelectActions.tsx:116
+#: src/components/PartialOfferProgress.tsx:113
+msgid "Cancel partial offer?"
+msgstr ""
+
+#: src/components/OffersMultiSelectActions.tsx:117
 msgid "Cancel selected offers?"
 msgstr "取消已选的报价？"
 
-#: src/components/OfferOptions.tsx:70
+#: src/components/OfferOptions.tsx:71
 #: src/components/OfferStatusBadge.tsx:23
+#: src/contexts/WalletConnectContext.tsx:1404
 msgid "Cancelled"
 msgstr "已取消"
 
-#: src/pages/settings/WalletSettings.tsx:146
+#: src/pages/settings/WalletSettings.tsx:148
 msgid "Cannot send change to external address. Setting not updated."
 msgstr "无法向外部地址发送找零。设置未更新。"
 
@@ -1109,12 +1172,12 @@ msgstr "卡片组件"
 #~ msgid "CAT icon"
 #~ msgstr "CAT硬币"
 
-#: src/components/ConfirmationDialog.tsx:382
-#: src/components/ConfirmationDialog.tsx:516
+#: src/components/ConfirmationDialog.tsx:389
+#: src/components/ConfirmationDialog.tsx:523
 msgid "Change"
 msgstr "修改"
 
-#: src/pages/settings/WalletSettings.tsx:270
+#: src/pages/settings/WalletSettings.tsx:272
 msgid "Change Address"
 msgstr "找零地址"
 
@@ -1152,20 +1215,24 @@ msgid "Checking for updates..."
 msgstr "正在检查更新…"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:283
+#~ msgid "Chia"
+#~ msgstr ""
+
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:283
 msgid "Chik"
 msgstr "Chik"
 
 #: src/components/ImportWatchWalletForm.tsx:99
-#: src/pages/CreateWallet.tsx:187
+#: src/pages/CreateWallet.tsx:190
 #: src/pages/ImportWallet.tsx:180
 msgid "Choose an emoji"
 msgstr "选择表情"
 
-#: src/pages/CreateWallet.tsx:192
+#: src/pages/CreateWallet.tsx:195
 msgid "Choose an emoji to easily identify your wallet"
 msgstr "选择一个表情，方便识别你的钱包"
 
-#: src/pages/settings/WalletSettings.tsx:202
+#: src/pages/settings/WalletSettings.tsx:204
 msgid "Choose emoji"
 msgstr "选择表情"
 
@@ -1198,7 +1265,7 @@ msgstr "领取"
 msgid "Claim {ticker} Clawback"
 msgstr "领取 {ticker} 追回"
 
-#: src/components/confirmations/TokenConfirmation.tsx:130
+#: src/components/confirmations/TokenConfirmation.tsx:129
 msgid "Claim Clawback"
 msgstr "领取追回"
 
@@ -1209,7 +1276,7 @@ msgstr "领取追回详情"
 
 #: src/components/ClawbackCoinsCard.tsx:370
 #: src/components/ClawbackCoinsCard.tsx:423
-#: src/components/confirmations/TokenConfirmation.tsx:101
+#: src/components/confirmations/TokenConfirmation.tsx:100
 msgid "Claw Back"
 msgstr "追回"
 
@@ -1246,7 +1313,7 @@ msgstr "追回期限至 {date}"
 msgid "Clawback Version"
 msgstr "追回版本"
 
-#: src/pages/Offers.tsx:329
+#: src/pages/Offers.tsx:336
 msgid "Clear filters"
 msgstr "清除筛选"
 
@@ -1280,7 +1347,7 @@ msgstr "点击此处前往报价。"
 msgid "Click to view the release."
 msgstr "点击查看版本发布。"
 
-#: src/pages/settings/WalletSettings.tsx:754
+#: src/pages/settings/WalletSettings.tsx:765
 msgid "Close"
 msgstr "关闭"
 
@@ -1307,7 +1374,7 @@ msgid "Coin ID"
 msgstr "硬币 ID"
 
 #: src/components/AssetCoin.tsx:121
-#: src/components/ConfirmationDialog.tsx:452
+#: src/components/ConfirmationDialog.tsx:459
 msgid "Coin ID copied to clipboard"
 msgstr "硬币 ID 已复制到剪贴板"
 
@@ -1337,7 +1404,7 @@ msgstr "已同步硬币"
 #~ msgid "Coins to {0}"
 #~ msgstr ""
 
-#: src/components/WalletCard.tsx:381
+#: src/components/WalletCard.tsx:416
 msgid "Cold"
 msgstr "冷"
 
@@ -1353,7 +1420,7 @@ msgstr "冷钱包"
 msgid "Cold wallets cannot sign offers"
 msgstr "冷钱包无法签名报价"
 
-#: src/components/ConfirmationDialog.tsx:668
+#: src/components/ConfirmationDialog.tsx:676
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:312
 msgid "Cold wallets cannot sign transactions. Copy the JSON and sign externally."
 msgstr "冷钱包无法签名交易。请复制 JSON 并在外部签名。"
@@ -1418,7 +1485,7 @@ msgstr "合并"
 msgid "Combine {ticker}"
 msgstr "合并 {ticker}"
 
-#: src/components/confirmations/TokenConfirmation.tsx:71
+#: src/components/confirmations/TokenConfirmation.tsx:70
 #: src/pages/Token.tsx:143
 msgid "Combine Coins"
 msgstr "合并硬币"
@@ -1432,16 +1499,17 @@ msgstr "合并详情"
 #~ msgid "Combined Swap"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:545
+#: src/pages/settings/WalletSettings.tsx:556
 msgid "Compactable Pages"
 msgstr "可压缩页数"
 
-#: src/pages/settings/WalletSettings.tsx:528
+#: src/pages/settings/WalletSettings.tsx:539
 msgid "Compactable Space"
 msgstr "可压缩空间"
 
-#: src/components/OfferOptions.tsx:69
+#: src/components/OfferOptions.tsx:70
 #: src/components/OfferStatusBadge.tsx:21
+#: src/contexts/WalletConnectContext.tsx:1403
 msgid "Completed"
 msgstr "已完成"
 
@@ -1461,11 +1529,11 @@ msgstr "收起隐藏期权"
 msgid "Conceal Hidden Tokens"
 msgstr "收起隐藏代币"
 
-#: src/pages/CreateWallet.tsx:320
+#: src/pages/CreateWallet.tsx:323
 msgid "Confirm"
 msgstr "确认"
 
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:733
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:757
 msgid "Confirm & Create"
 msgstr "确认并创建"
 
@@ -1473,7 +1541,7 @@ msgstr "确认并创建"
 msgid "Confirm Offer Creation"
 msgstr "确认创建报价"
 
-#: src/components/ConfirmationDialog.tsx:154
+#: src/components/ConfirmationDialog.tsx:161
 msgid "Confirm Transaction"
 msgstr "确认交易"
 
@@ -1486,6 +1554,7 @@ msgstr "确认交易"
 msgid "Confirmed"
 msgstr "已确认"
 
+#: src/contexts/WalletConnectContext.tsx:1720
 #: src/pages/PeerList.tsx:520
 #: src/pages/settings/ConnectionSettings.tsx:97
 msgid "Connect"
@@ -1494,6 +1563,10 @@ msgstr "连接"
 #: src/pages/Settings.tsx:187
 #~ msgid "Connect a wallet to manage its settings"
 #~ msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1626
+msgid "Connect to a site"
+msgstr ""
 
 #: src/pages/Settings.tsx:191
 #~ msgid "Connect Wallet"
@@ -1515,11 +1588,11 @@ msgstr "已连接节点"
 msgid "Connected to {totalPeersCount} peers"
 msgstr "已连接到 {totalPeersCount} 个节点"
 
-#: src/components/Nav.tsx:194
+#: src/components/Nav.tsx:188
 msgid "connecting..."
 msgstr "连接中..."
 
-#: src/components/Nav.tsx:174
+#: src/components/Nav.tsx:168
 #: src/pages/settings/ConnectionSettings.tsx:95
 msgid "Connecting..."
 msgstr "正在连接…"
@@ -1567,7 +1640,7 @@ msgstr "合约详情"
 #~ msgid "Convert to XCH at current asking price"
 #~ msgstr ""
 
-#: src/components/ConfirmationDialog.tsx:603
+#: src/components/ConfirmationDialog.tsx:611
 msgid "Copied"
 msgstr "已复制"
 
@@ -1578,7 +1651,7 @@ msgid "Copied!"
 msgstr "已复制！"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:306
-#: src/components/OfferRowCard.tsx:74
+#: src/components/OfferRowCard.tsx:84
 #: src/components/QRCodeDialog.tsx:70
 msgid "Copy"
 msgstr "复制"
@@ -1610,7 +1683,7 @@ msgid "Copy address"
 msgstr "复制地址"
 
 #: src/components/TransactionColumns.tsx:183
-#: src/components/WalletCard.tsx:290
+#: src/components/WalletCard.tsx:325
 msgid "Copy Address"
 msgstr "复制地址"
 
@@ -1634,7 +1707,7 @@ msgstr "复制余额"
 
 #: src/components/NftCard.tsx:594
 #: src/components/NftGroupCard.tsx:396
-#: src/components/OfferRowCard.tsx:114
+#: src/components/OfferRowCard.tsx:125
 #: src/components/OptionCard.tsx:176
 #: src/components/OptionColumns.tsx:238
 #: src/pages/DidList.tsx:301
@@ -1645,7 +1718,7 @@ msgstr "复制ID"
 #~ msgid "Copy ID to clipboard"
 #~ msgstr ""
 
-#: src/components/ConfirmationDialog.tsx:608
+#: src/components/ConfirmationDialog.tsx:616
 msgid "Copy JSON"
 msgstr "复制 JSON"
 
@@ -1657,9 +1730,13 @@ msgstr "复制市场链接"
 msgid "Copy NFT ID to clipboard"
 msgstr "复制 NFT ID"
 
-#: src/components/OfferCard.tsx:109
+#: src/components/OfferCard.tsx:112
 msgid "Copy offer"
 msgstr "复制报价"
+
+#: src/pages/IssueToken.tsx:98
+msgid "Could not prepare the transaction. Check your connection and try again."
+msgstr ""
 
 #: src/components/selectors/OfferAssetRow.tsx:104
 msgid "Couldn't find this NFT. Check the ID, or try again once you're connected to a peer."
@@ -1669,11 +1746,11 @@ msgstr "未找到此 NFT。请检查 ID，或在连接到节点后重试。"
 msgid "Couldn't reach GitHub to check for updates."
 msgstr "无法连接 GitHub 检查更新。"
 
-#: src/pages/Login.tsx:153
+#: src/pages/Login.tsx:154
 msgid "Create"
 msgstr "创建"
 
-#: src/pages/Offers.tsx:277
+#: src/pages/Offers.tsx:283
 msgid "Create a new offer to get started with peer-to-peer trading."
 msgstr "创建一个新报价以开始点对点交易."
 
@@ -1693,10 +1770,14 @@ msgstr "创建期权？"
 msgid "Create new NFT"
 msgstr "创建新 NFT"
 
-#: src/pages/MakeOffer.tsx:336
-#: src/pages/Offers.tsx:202
+#: src/pages/MakeOffer.tsx:445
+#: src/pages/Offers.tsx:208
 msgid "Create Offer"
 msgstr "创建报价"
+
+#: src/pages/Login.tsx:245
+msgid "Create or import a local wallet on this device. No Sage account is required."
+msgstr ""
 
 #: src/pages/CreateProfile.tsx:57
 #: src/pages/CreateProfile.tsx:99
@@ -1704,13 +1785,13 @@ msgstr "创建报价"
 msgid "Create Profile"
 msgstr "创建个人资料"
 
-#: src/pages/CreateWallet.tsx:72
-#: src/pages/Login.tsx:255
+#: src/pages/CreateWallet.tsx:75
+#: src/pages/Login.tsx:256
 msgid "Create Wallet"
 msgstr "创建钱包"
 
-#: src/components/OfferCard.tsx:155
-#: src/components/OfferOptions.tsx:215
+#: src/components/OfferCard.tsx:161
+#: src/components/OfferOptions.tsx:246
 #: src/pages/Nft.tsx:309
 #: src/pages/Option.tsx:147
 #: src/pages/Transaction.tsx:88
@@ -1727,7 +1808,7 @@ msgstr "已创建"
 msgid "Created: {createdAt}"
 msgstr "创建于：{createdAt}"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:373
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:383
 msgid "Creating Offer"
 msgstr "正在创建报价"
 
@@ -1735,11 +1816,11 @@ msgstr "正在创建报价"
 #~ msgid "Creating offer {0} of {totalOffers}..."
 #~ msgstr ""
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:336
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:346
 msgid "Creating offer {offerNumber} of {totalOffers}..."
 msgstr "正在创建第 {offerNumber} / {totalOffers} 个报价…"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:371
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:381
 msgid "Creating Offers"
 msgstr "正在创建报价"
 
@@ -1748,11 +1829,11 @@ msgstr "正在创建报价"
 msgid "Currency"
 msgstr "货币"
 
-#: src/pages/IssueToken.tsx:103
+#: src/pages/IssueToken.tsx:140
 msgid "Currency Symbol"
 msgstr "货币符号"
 
-#: src/pages/settings/WalletSettings.tsx:479
+#: src/pages/settings/WalletSettings.tsx:490
 msgid "Current database statistics and health information"
 msgstr "当前数据库的统计与健康信息"
 
@@ -1780,7 +1861,7 @@ msgstr "自定义"
 msgid "Custom rate"
 msgstr "自定义费率"
 
-#: src/pages/settings/WalletSettings.tsx:573
+#: src/pages/settings/WalletSettings.tsx:584
 msgid "Danger Zone"
 msgstr "危险区域"
 
@@ -1796,7 +1877,7 @@ msgstr "数据"
 msgid "Data and License Details"
 msgstr "数据与许可详情"
 
-#: src/components/confirmations/TokenConfirmation.tsx:185
+#: src/components/confirmations/TokenConfirmation.tsx:184
 msgid "Data copied to clipboard"
 msgstr "数据已复制到剪贴板"
 
@@ -1816,11 +1897,11 @@ msgstr "数据URI"
 msgid "Data URLs"
 msgstr "数据URL"
 
-#: src/pages/settings/WalletSettings.tsx:476
+#: src/pages/settings/WalletSettings.tsx:487
 msgid "Database"
 msgstr "数据库"
 
-#: src/pages/settings/WalletSettings.tsx:692
+#: src/pages/settings/WalletSettings.tsx:703
 msgid "Database Maintenance Complete"
 msgstr "数据库维护完成"
 
@@ -1828,21 +1909,25 @@ msgstr "数据库维护完成"
 msgid "Database Migration Required"
 msgstr "需要迁移数据库"
 
-#: src/pages/settings/WalletSettings.tsx:695
+#: src/pages/settings/WalletSettings.tsx:706
 msgid "Database optimization has completed successfully."
 msgstr "数据库优化已成功完成。"
 
-#: src/pages/settings/WalletSettings.tsx:520
+#: src/pages/settings/WalletSettings.tsx:531
 msgid "Database Size"
 msgstr "数据库大小"
 
-#: src/pages/settings/WalletSettings.tsx:478
+#: src/pages/settings/WalletSettings.tsx:489
 msgid "Database Stats"
 msgstr "数据库统计"
 
 #: src/components/ExpirationInput.tsx:136
 msgid "Date & time"
 msgstr "日期与时间"
+
+#: src/lib/utils.ts:98
+msgid "Date out of range"
+msgstr ""
 
 #: src/components/ExpirationInput.tsx:144
 #: src/pages/settings/TransactionSettings.tsx:123
@@ -1851,15 +1936,15 @@ msgstr "日期与时间"
 msgid "Days"
 msgstr "天"
 
-#: src/pages/settings/WalletSettings.tsx:442
+#: src/pages/settings/WalletSettings.tsx:453
 msgid "Default"
 msgstr "默认"
 
-#: src/pages/settings/WalletSettings.tsx:445
+#: src/pages/settings/WalletSettings.tsx:456
 msgid "Default (Off)"
 msgstr "默认（关闭）"
 
-#: src/pages/settings/WalletSettings.tsx:444
+#: src/pages/settings/WalletSettings.tsx:455
 msgid "Default (On)"
 msgstr "默认（开启）"
 
@@ -1891,11 +1976,9 @@ msgstr "默认值"
 #: src/components/contacts/ContactsView.tsx:449
 #: src/components/contacts/ContactsView.tsx:544
 #: src/components/dialogs/DeleteOfferDialog.tsx:61
-#: src/components/OfferRowCard.tsx:87
-#: src/components/OffersMultiSelectActions.tsx:106
+#: src/components/OfferRowCard.tsx:98
+#: src/components/OffersMultiSelectActions.tsx:107
 #: src/components/ThemeCard.tsx:223
-#: src/components/WalletCard.tsx:353
-#: src/components/WalletCard.tsx:453
 #: src/pages/settings/SecuritySettings.tsx:203
 #: src/pages/settings/SecuritySettings.tsx:258
 msgid "Delete"
@@ -1905,7 +1988,7 @@ msgstr "删除"
 msgid "Delete {offerCount} offer records?"
 msgstr "删除 {offerCount} 条报价记录？"
 
-#: src/components/OffersMultiSelectActions.tsx:102
+#: src/components/OffersMultiSelectActions.tsx:103
 msgid "Delete {selectedCount} selected offers"
 msgstr "删除已选的 {selectedCount} 个报价"
 
@@ -1925,7 +2008,7 @@ msgstr "删除所有缓存数据"
 #~ msgid "Delete All Filtered Offers"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:576
+#: src/pages/settings/WalletSettings.tsx:587
 msgid "Delete and redownload coin data from the network"
 msgstr "删除硬币数据并从网络重新下载"
 
@@ -1979,6 +2062,13 @@ msgstr "删除主题 {themeName}"
 #~ msgid "Delete unhardened addresses"
 #~ msgstr ""
 
+#: src/components/WalletCard.tsx:388
+#: src/components/WalletCard.tsx:448
+#: src/components/WalletCard.tsx:504
+#: src/pages/settings/WalletSettings.tsx:291
+msgid "Delete Wallet"
+msgstr ""
+
 #: src/components/contacts/ContactsView.tsx:182
 msgid "Deleted {name}"
 msgstr "已删除 {name}"
@@ -1988,8 +2078,8 @@ msgid "Deleting..."
 msgstr "正在删除…"
 
 #: src/pages/settings/NetworkSettings.tsx:184
-#: src/pages/settings/WalletSettings.tsx:424
-#: src/pages/settings/WalletSettings.tsx:436
+#: src/pages/settings/WalletSettings.tsx:435
+#: src/pages/settings/WalletSettings.tsx:447
 msgid "Delta Sync"
 msgstr "增量同步"
 
@@ -1997,12 +2087,12 @@ msgstr "增量同步"
 msgid "Delta sync, derivation index, database and resync"
 msgstr "增量同步、派生索引、数据库与重新同步"
 
-#: src/pages/settings/WalletSettings.tsx:617
+#: src/pages/settings/WalletSettings.tsx:628
 msgid "Derivation index"
 msgstr "派生索引"
 
-#: src/pages/settings/WalletSettings.tsx:458
-#: src/pages/settings/WalletSettings.tsx:611
+#: src/pages/settings/WalletSettings.tsx:469
+#: src/pages/settings/WalletSettings.tsx:622
 msgid "Derivation Index"
 msgstr "派生索引"
 
@@ -2010,7 +2100,7 @@ msgstr "派生索引"
 #~ msgid "Derivation index: {derivationIndex}"
 #~ msgstr ""
 
-#: src/components/OfferOptions.tsx:245
+#: src/components/OfferOptions.tsx:276
 #: src/components/OptionOptions.tsx:179
 msgid "Descending"
 msgstr "降序"
@@ -2024,8 +2114,8 @@ msgstr "描述"
 msgid "Deselect NFT"
 msgstr "取消选择 NFT"
 
-#: src/components/OfferSummaryCard.tsx:29
-#: src/components/OfferTileCard.tsx:38
+#: src/components/OfferSummaryCard.tsx:35
+#: src/components/OfferTileCard.tsx:44
 msgid "Deselect offer"
 msgstr "取消选择报价"
 
@@ -2038,10 +2128,10 @@ msgstr "危险操作"
 msgid "Detailed View"
 msgstr "详细视图"
 
-#: src/components/ConfirmationDialog.tsx:190
-#: src/components/WalletCard.tsx:302
+#: src/components/ConfirmationDialog.tsx:197
+#: src/components/WalletCard.tsx:337
 #: src/pages/settings/SecuritySettings.tsx:193
-#: src/pages/settings/WalletSettings.tsx:164
+#: src/pages/settings/WalletSettings.tsx:166
 msgid "Details"
 msgstr "详情"
 
@@ -2068,7 +2158,7 @@ msgstr "DID ID"
 msgid "DID ID copied to clipboard"
 msgstr "DID ID 已复制到剪贴板"
 
-#: src/pages/CreateWallet.tsx:299
+#: src/pages/CreateWallet.tsx:302
 msgid "Did you save your mnemonic?"
 msgstr "已保存好助记词?"
 
@@ -2085,18 +2175,18 @@ msgstr "发现节点"
 #~ msgstr "自动发现节点"
 
 #: src/pages/CreateProfile.tsx:71
-#: src/pages/IssueToken.tsx:87
+#: src/pages/IssueToken.tsx:124
 msgid "Display name"
 msgstr "显示名称"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:434
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:444
 #: src/components/dialogs/SignMessageDialog.tsx:217
 #: src/components/selectors/MultiAssetPicker.tsx:195
-#: src/components/WalletCard.tsx:582
+#: src/components/WalletCard.tsx:633
 msgid "Done"
 msgstr "确定"
 
-#: src/components/Nav.tsx:178
+#: src/components/Nav.tsx:172
 msgid "Downloading {checkedFiles} / {totalFiles}"
 msgstr "正在下载 {checkedFiles} / {totalFiles}"
 
@@ -2109,7 +2199,7 @@ msgstr "时长"
 msgid "e.g. ff00ab"
 msgstr "例如 ff00ab"
 
-#: src/pages/MakeOffer.tsx:269
+#: src/pages/MakeOffer.tsx:373
 msgid "Each NFT gets its own offer, requesting the same assets."
 msgstr "每个 NFT 单独创建一个报价，所请求的资产相同。"
 
@@ -2119,7 +2209,7 @@ msgstr "经济"
 
 #: src/components/contacts/ContactsView.tsx:536
 #: src/components/TokenCard.tsx:173
-#: src/contexts/WalletConnectContext.tsx:471
+#: src/contexts/WalletConnectContext.tsx:704
 msgid "Edit"
 msgstr "编辑"
 
@@ -2178,7 +2268,7 @@ msgstr "起始版本"
 msgid "Edition Total"
 msgstr "版本总数"
 
-#: src/pages/settings/WalletSettings.tsx:197
+#: src/pages/settings/WalletSettings.tsx:199
 msgid "Emoji"
 msgstr "表情"
 
@@ -2228,11 +2318,15 @@ msgstr "输入地址或 @别名"
 msgid "Enter an amount instead"
 msgstr "改为输入金额"
 
+#: src/pages/Offer.tsx:114
+msgid "Enter an amount to pay."
+msgstr ""
+
 #: src/components/ImportWatchWalletForm.tsx:37
 msgid "Enter at least one address"
 msgstr "至少输入一个地址"
 
-#: src/pages/settings/WalletSettings.tsx:276
+#: src/pages/settings/WalletSettings.tsx:278
 msgid "Enter change address"
 msgstr "输入找零地址"
 
@@ -2246,7 +2340,7 @@ msgstr "请输入以逗号分隔的网址"
 msgid "Enter count"
 msgstr "输入数量"
 
-#: src/pages/settings/WalletSettings.tsx:616
+#: src/pages/settings/WalletSettings.tsx:627
 msgid "Enter derivation index"
 msgstr "输入派生索引"
 
@@ -2326,7 +2420,7 @@ msgstr "输入此代币的新显示详情"
 msgid "Enter the new display name for this profile."
 msgstr "输入此个人资料的新显示名称."
 
-#: src/components/WalletCard.tsx:469
+#: src/components/WalletCard.tsx:520
 msgid "Enter the new display name for this wallet."
 msgstr "输入此钱包的新显示名称."
 
@@ -2394,10 +2488,10 @@ msgid "Experimental Feature"
 msgstr "实验性功能"
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:145
-#: src/components/OfferOptions.tsx:222
+#: src/components/OfferOptions.tsx:253
 #: src/components/OptionCard.tsx:207
 #: src/components/OptionColumns.tsx:108
-#: src/pages/MakeOffer.tsx:210
+#: src/pages/MakeOffer.tsx:238
 #: src/pages/MintOption.tsx:300
 msgid "Expiration"
 msgstr "有效期"
@@ -2420,19 +2514,21 @@ msgid "Expiration must be in the future"
 msgstr "有效期必须在将来"
 
 #: src/components/contacts/ContactStatusBadge.tsx:40
-#: src/components/OfferOptions.tsx:71
+#: src/components/OfferOptions.tsx:72
 #: src/components/OfferStatusBadge.tsx:25
 #: src/components/OptionCard.tsx:214
 #: src/components/OptionColumns.tsx:122
+#: src/contexts/WalletConnectContext.tsx:1405
 #: src/pages/Option.tsx:130
 msgid "Expired"
 msgstr "已过期"
 
-#: src/components/Assets.tsx:225
+#: src/components/Assets.tsx:239
 msgid "Expired at:"
 msgstr "过期于："
 
-#: src/components/OfferCard.tsx:169
+#: src/components/OfferCard.tsx:175
+#: src/components/OfferExpiry.tsx:13
 #: src/pages/Option.tsx:163
 msgid "Expires"
 msgstr "到期时间"
@@ -2441,11 +2537,11 @@ msgstr "到期时间"
 msgid "Expires {date}"
 msgstr "到期 {date}"
 
-#: src/components/OfferTileCard.tsx:180
+#: src/components/OfferTileCard.tsx:205
 msgid "Expires at block {height}"
 msgstr "在区块 {height} 到期"
 
-#: src/components/Assets.tsx:226
+#: src/components/Assets.tsx:240
 msgid "Expires:"
 msgstr "到期时间："
 
@@ -2500,7 +2596,7 @@ msgstr "无法将 NFT 加入报价"
 msgid "Failed to auto-upload offer {offerNumber} to {marketplaceName}. Stopping.: {message}"
 msgstr "无法自动把报价 {offerNumber} 上传到 {marketplaceName}，已停止：{message}"
 
-#: src/components/WalletCard.tsx:156
+#: src/components/WalletCard.tsx:185
 msgid "Failed to copy address to clipboard"
 msgstr "复制地址到剪贴板失败"
 
@@ -2546,7 +2642,7 @@ msgstr "导出交易失败：{message}"
 msgid "Failed to open dexie.space: {error}"
 msgstr "无法打开 dexie.space：{error}"
 
-#: src/lib/pendingOfferUploads.ts:164
+#: src/lib/pendingOfferUploads.ts:192
 msgid "Failed to upload offer to {marketplaceName}: {message}"
 msgstr "无法将报价上传到 {marketplaceName}：{message}"
 
@@ -2563,9 +2659,9 @@ msgid "Featured Themes"
 msgstr "精选主题"
 
 #: src/components/AdvancedTransactionSummary.tsx:107
-#: src/components/ConfirmationDialog.tsx:476
-#: src/contexts/WalletConnectContext.tsx:451
-#: src/contexts/WalletConnectContext.tsx:491
+#: src/components/ConfirmationDialog.tsx:483
+#: src/contexts/WalletConnectContext.tsx:684
+#: src/contexts/WalletConnectContext.tsx:724
 msgid "Fee"
 msgstr "手续费"
 
@@ -2573,7 +2669,7 @@ msgstr "手续费"
 msgid "Fee estimates aren't available, so every speed pays the recommended rate."
 msgstr "无法获取手续费估算，因此所有速度档均按推荐费率计费。"
 
-#: src/components/ConfirmationDialog.tsx:218
+#: src/components/ConfirmationDialog.tsx:225
 msgid "Fee exceeds recommended maximum of 0.001 {ticker}"
 msgstr "费用超过推荐的最大值 0.001 {ticker}"
 
@@ -2606,7 +2702,7 @@ msgstr "手续费、追回、有效期与冷钱包"
 msgid "Fetching NFTs..."
 msgstr "正在获取 NFT…"
 
-#: src/pages/Offer.tsx:55
+#: src/pages/Offer.tsx:62
 msgid "Fetching offer details..."
 msgstr "正在获取报价详情..."
 
@@ -2618,9 +2714,17 @@ msgstr "正在获取交易…"
 msgid "Files Processed"
 msgstr "已处理文件"
 
-#: src/components/OfferOptions.tsx:82
+#: src/components/PartialOfferDetails.tsx:119
+msgid "Fills"
+msgstr ""
+
+#: src/components/OfferOptions.tsx:92
 msgid "Filter by status: {currentStatusLabel}"
 msgstr "按状态筛选：{currentStatusLabel}"
+
+#: src/components/OfferOptions.tsx:93
+msgid "Filter by status: {currentStatusLabel}, kind: {currentKindLabel}"
+msgstr ""
 
 #: src/pages/OptionList.tsx:133
 msgid "Filter options"
@@ -2639,7 +2743,7 @@ msgstr "完成"
 msgid "Finalize {ticker} Clawback"
 msgstr "完成 {ticker} 追回"
 
-#: src/components/confirmations/TokenConfirmation.tsx:118
+#: src/components/confirmations/TokenConfirmation.tsx:117
 msgid "Finalize Clawback"
 msgstr "完成追回"
 
@@ -2668,7 +2772,7 @@ msgstr "完整标题：{title}"
 msgid "General"
 msgstr "常规"
 
-#: src/pages/settings/WalletSettings.tsx:671
+#: src/pages/settings/WalletSettings.tsx:682
 msgid "Generate"
 msgstr "生成"
 
@@ -2680,7 +2784,7 @@ msgstr "生成"
 #~ msgid "Generate addresses automatically"
 #~ msgstr "自动生成地址"
 
-#: src/pages/settings/WalletSettings.tsx:669
+#: src/pages/settings/WalletSettings.tsx:680
 msgid "Generating"
 msgstr "正在生成"
 
@@ -2688,7 +2792,7 @@ msgstr "正在生成"
 msgid "Ghost"
 msgstr "幽灵"
 
-#: src/pages/settings/WalletSettings.tsx:167
+#: src/pages/settings/WalletSettings.tsx:169
 msgid "Give your wallet a memorable name"
 msgstr "给钱包起一个好记的名字"
 
@@ -2748,11 +2852,11 @@ msgstr "分组选项：当前按 {groupMode} 分组"
 msgid "Handle changed"
 msgstr "别名已变更"
 
-#: src/components/ConfirmationDialog.tsx:270
+#: src/components/ConfirmationDialog.tsx:277
 msgid "Handles"
 msgstr "别名"
 
-#: src/components/ConfirmationDialog.tsx:299
+#: src/components/ConfirmationDialog.tsx:306
 msgid "Handles are checked again before submitting. If any resolve to a different address by then, nothing is sent."
 msgstr "提交前会再次检查别名。若届时某些别名解析到其他地址，则不会发送任何内容。"
 
@@ -2765,7 +2869,7 @@ msgstr "此版本不支持别名"
 #~ msgstr ""
 
 #: src/pages/ImportWallet.tsx:270
-#: src/pages/settings/WalletSettings.tsx:644
+#: src/pages/settings/WalletSettings.tsx:655
 msgid "Hardened Keys"
 msgstr "强化密钥"
 
@@ -2855,11 +2959,11 @@ msgstr "隐藏零余额代币"
 #~ msgid "Hide zero balances"
 #~ msgstr ""
 
-#: src/components/ConfirmationDialog.tsx:215
+#: src/components/ConfirmationDialog.tsx:222
 msgid "High Transaction Fee"
 msgstr "高交易手续费"
 
-#: src/components/WalletCard.tsx:374
+#: src/components/WalletCard.tsx:409
 msgid "Hot"
 msgstr "热"
 
@@ -2894,13 +2998,13 @@ msgstr "{name} 的图标"
 msgid "ID: {cardId}"
 msgstr "ID：{cardId}"
 
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:668
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:692
 msgid "If the coins you're offering add up to more than the offered amounts, they will first be split into coins of the exact amounts, so the rest of your balance stays spendable. The offer stays pending, and won't be uploaded to marketplaces, until that transaction is confirmed."
 msgstr "如果你提供的硬币总额超过报价金额，会先将其拆分为精确金额的硬币，使其余余额仍可花费。在该交易确认前，报价保持待处理状态，且不会上传到市场。"
 
 #: src/components/ImportWatchWalletForm.tsx:137
 #: src/pages/ImportWallet.tsx:287
-#: src/pages/Login.tsx:150
+#: src/pages/Login.tsx:151
 msgid "Import"
 msgstr "导入"
 
@@ -2912,7 +3016,7 @@ msgstr "导入联系人"
 msgid "Import Existing Wallet"
 msgstr "导入已有钱包"
 
-#: src/pages/Offer.tsx:166
+#: src/pages/Offer.tsx:286
 msgid "Import Offer"
 msgstr "导入报价"
 
@@ -2922,7 +3026,7 @@ msgid "Import Spend Bundle"
 msgstr "导入支出捆绑包"
 
 #: src/pages/ImportWallet.tsx:110
-#: src/pages/Login.tsx:252
+#: src/pages/Login.tsx:253
 msgid "Import Wallet"
 msgstr "导入钱包"
 
@@ -2947,15 +3051,15 @@ msgstr "为继续此更新，钱包将完整重新同步。这意味着自定义
 #~ msgid "Includes a 1% swap fee"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:468
+#: src/pages/settings/WalletSettings.tsx:479
 msgid "Increase"
 msgstr "增加"
 
-#: src/pages/settings/WalletSettings.tsx:593
+#: src/pages/settings/WalletSettings.tsx:604
 msgid "Increase Derivation Index"
 msgstr "增加派生索引"
 
-#: src/pages/settings/WalletSettings.tsx:596
+#: src/pages/settings/WalletSettings.tsx:607
 msgid "Increase the derivation index to generate new addresses. Setting this too high can cause issues, and it can't be reversed without resyncing the wallet."
 msgstr "提高派生索引以生成新地址。设置过高可能引发问题，且除非重新同步钱包否则无法还原。"
 
@@ -2967,7 +3071,7 @@ msgstr "索引"
 msgid "Initial Addresses"
 msgstr "初始地址"
 
-#: src/pages/Offer.tsx:42
+#: src/pages/Offer.tsx:47
 msgid "Initializing..."
 msgstr "正在初始化..."
 
@@ -3023,33 +3127,41 @@ msgstr "IP地址"
 msgid "IP Addresses"
 msgstr "IP 地址"
 
-#: src/pages/TokenList.tsx:182
+#: src/pages/TokenList.tsx:184
 msgid "Issue new token"
 msgstr "发行新代币"
 
-#: src/pages/IssueToken.tsx:72
-#: src/pages/IssueToken.tsx:203
-#: src/pages/TokenList.tsx:186
+#: src/pages/IssueToken.tsx:105
+#: src/pages/IssueToken.tsx:266
+#: src/pages/TokenList.tsx:188
 msgid "Issue Token"
 msgstr "发行代币"
+
+#: src/pages/IssueToken.tsx:246
+msgid "Issuing a token requires spendable {ticker} for the supply and network fee. Receive funds and wait for sync to finish."
+msgstr ""
 
 #: src/components/Pagination.tsx:125
 msgid "Items per page"
 msgstr "每页条目数"
 
-#: src/components/WalletCard.tsx:440
-msgid "Its keys will stay in the keychain, under Advanced in Settings."
-msgstr "其密钥会保留在钥匙串中，可在设置的“高级”里找到。"
+#: src/components/WalletCard.tsx:482
+msgid "Its keys will stay on this device. Manage them in Settings under Security."
+msgstr ""
 
-#: src/components/ConfirmationDialog.tsx:200
+#: src/components/ConfirmationDialog.tsx:207
 msgid "JSON"
 msgstr "JSON"
 
-#: src/components/ConfirmationDialog.tsx:144
+#: src/components/ConfirmationDialog.tsx:148
 msgid "JSON copied to clipboard"
 msgstr "JSON 已复制到剪贴板"
 
-#: src/pages/MakeOffer.tsx:286
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:651
+msgid "Keep a copy of the offer once it's made. Until its first fill, your recovery phrase alone can't get the locked amount back: a restored wallet finds the offer on chain, but needs the offer to be imported before it can cancel it."
+msgstr ""
+
+#: src/pages/MakeOffer.tsx:395
 msgid "Keeps the rest of your balance spendable. The offer is shared once the split is confirmed."
 msgstr "使其余余额仍可花费。拆分确认后才会分享报价。"
 
@@ -3080,6 +3192,7 @@ msgstr "密钥会随钱包一起添加和移除。不属于钱包的密钥可在
 
 #: src/components/confirmations/AddUrlConfirmation.tsx:69
 #: src/components/NftCard.tsx:664
+#: src/components/OfferOptions.tsx:191
 msgid "Kind"
 msgstr "类型"
 
@@ -3106,7 +3219,7 @@ msgid "Language, currency and price lookups"
 msgstr "语言、货币与价格查询"
 
 #: src/components/NftOptions.tsx:192
-#: src/components/OfferOptions.tsx:270
+#: src/components/OfferOptions.tsx:301
 msgid "Large Cards"
 msgstr "大卡片"
 
@@ -3116,7 +3229,7 @@ msgid "Last sent to <0>{lastSent}</0>"
 msgstr "上次发送至 <0>{lastSent}</0>"
 
 #: src/components/AddressHandles.tsx:233
-#: src/components/ConfirmationDialog.tsx:738
+#: src/components/ConfirmationDialog.tsx:751
 #: src/components/HandleResolution.tsx:106
 msgid "Last updated at height {updatedHeight}"
 msgstr "最近更新于区块高度 {updatedHeight}"
@@ -3173,9 +3286,17 @@ msgstr "启动器 ID 已复制到剪贴板"
 msgid "Learn more"
 msgstr "了解更多"
 
+#: src/pages/Offer.tsx:243
+msgid "Leave this empty to take everything that's left."
+msgstr ""
+
 #: src/pages/settings/TransactionSettings.tsx:265
 msgid "Let cold wallets build transactions and export the unsigned spend bundle to sign elsewhere"
 msgstr "允许冷钱包构建交易并导出未签名支出包，以便在其他设备上签名"
+
+#: src/pages/MakeOffer.tsx:291
+msgid "Lets takers fill a part of the offer instead of all of it."
+msgstr ""
 
 #: src/components/NftCard.tsx:683
 msgid "License"
@@ -3227,7 +3348,8 @@ msgstr "正在加载合集…"
 msgid "Loading NFT details..."
 msgstr "正在加载 NFT 详情…"
 
-#: src/contexts/WalletConnectContext.tsx:644
+#: src/contexts/WalletConnectContext.tsx:953
+#: src/contexts/WalletConnectContext.tsx:1122
 msgid "Loading offer details..."
 msgstr "正在加载报价详情…"
 
@@ -3262,7 +3384,7 @@ msgstr "正在加载交易…"
 #~ msgid "Loading XCH details..."
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:507
+#: src/pages/settings/WalletSettings.tsx:518
 msgid "Loading..."
 msgstr "正在加载…"
 
@@ -3293,6 +3415,10 @@ msgstr "已锁定在报价中"
 msgid "Log Level"
 msgstr "日志级别"
 
+#: src/pages/settings/WalletSettings.tsx:292
+msgid "Log out, open the three-dot menu on your wallet card and choose Delete Wallet. You will be asked to confirm."
+msgstr ""
+
 #: src/pages/settings/AboutSettings.tsx:369
 msgid "Log Viewer"
 msgstr "日志查看器"
@@ -3301,13 +3427,14 @@ msgstr "日志查看器"
 msgid "Logging"
 msgstr "日志"
 
-#: src/components/WalletCard.tsx:278
+#: src/components/WalletCard.tsx:313
 msgid "Login"
 msgstr "登录"
 
+#: src/components/Nav.tsx:245
 #: src/components/Nav.tsx:251
-#: src/components/Nav.tsx:257
-#: src/components/Nav.tsx:267
+#: src/components/Nav.tsx:261
+#: src/pages/settings/WalletSettings.tsx:295
 msgid "Logout"
 msgstr "退出"
 
@@ -3323,7 +3450,7 @@ msgstr "通过 CoinGecko 与 Dexie 查询代币价格，以显示余额的价值
 msgid "Looking up NFT…"
 msgstr "正在查找 NFT…"
 
-#: src/components/ConfirmationDialog.tsx:229
+#: src/components/ConfirmationDialog.tsx:236
 msgid "Low Transaction Fee"
 msgstr "交易手续费偏低"
 
@@ -3331,11 +3458,11 @@ msgstr "交易手续费偏低"
 msgid "Main navigation"
 msgstr "主导航"
 
-#: src/pages/CreateWallet.tsx:302
+#: src/pages/CreateWallet.tsx:305
 msgid "Make sure you have saved your mnemonic. You will not be able to access it later, since it will not be saved in the wallet. You will also not be able to make transactions with this wallet."
 msgstr "请确保已保存助记词. 以后无法访问它, 因为它不会保存在钱包中. 也无法使用此钱包进行交易."
 
-#: src/components/OfferCard.tsx:185
+#: src/components/OfferCard.tsx:193
 msgid "Maker Fee"
 msgstr "挂单方手续费"
 
@@ -3349,7 +3476,7 @@ msgstr "挂单方手续费"
 msgid "Manually added peer"
 msgstr "手动添加的节点"
 
-#: src/components/OfferCard.tsx:249
+#: src/components/OfferCard.tsx:269
 msgid "Marketplaces"
 msgstr "市场"
 
@@ -3472,8 +3599,8 @@ msgid "Minutes"
 msgstr "分钟"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:120
-#: src/components/WalletCard.tsx:568
-#: src/pages/CreateWallet.tsx:263
+#: src/components/WalletCard.tsx:619
+#: src/pages/CreateWallet.tsx:266
 msgid "Mnemonic"
 msgstr "助记词"
 
@@ -3525,16 +3652,16 @@ msgstr "我的钱包"
 #: src/components/OptionColumns.tsx:37
 #: src/components/TokenCard.tsx:247
 #: src/components/TokenColumns.tsx:59
-#: src/contexts/WalletConnectContext.tsx:919
+#: src/contexts/WalletConnectContext.tsx:1464
 #: src/pages/CreateProfile.tsx:68
 #: src/pages/DidList.tsx:357
-#: src/pages/IssueToken.tsx:84
+#: src/pages/IssueToken.tsx:121
 msgid "Name"
 msgstr "名称"
 
 #: src/components/contacts/ContactDialog.tsx:64
 #: src/pages/CreateProfile.tsx:35
-#: src/pages/IssueToken.tsx:41
+#: src/pages/IssueToken.tsx:46
 msgid "Name is required"
 msgstr "需提供名称"
 
@@ -3546,13 +3673,13 @@ msgstr "名称最多 64 个字符"
 msgid "Name of this token"
 msgstr "此代币的名称"
 
-#: src/components/WalletCard.tsx:479
+#: src/components/WalletCard.tsx:530
 msgid "Name of your wallet"
 msgstr "钱包名称"
 
 #: src/pages/Settings.tsx:111
-msgid "Name, emoji, network override and change address"
-msgstr "名称、表情、网络覆盖与找零地址"
+msgid "Name, emoji, network, change address and wallet deletion"
+msgstr ""
 
 #: src/components/LabeledItem.tsx:74
 #~ msgid "Navigate to: {0}"
@@ -3574,7 +3701,7 @@ msgstr "导航菜单"
 msgid "Needs verification"
 msgstr "需要验证"
 
-#: src/components/WalletCard.tsx:522
+#: src/components/WalletCard.tsx:573
 #: src/pages/settings/NetworkSettings.tsx:57
 msgid "Network"
 msgstr "网络"
@@ -3592,11 +3719,11 @@ msgstr "网络与同步"
 #: src/components/OwnedCoinsCard.tsx:681
 #: src/components/TransferDialog.tsx:139
 #: src/pages/CreateProfile.tsx:85
-#: src/pages/IssueToken.tsx:146
-#: src/pages/MakeOffer.tsx:186
+#: src/pages/IssueToken.tsx:183
+#: src/pages/MakeOffer.tsx:207
 #: src/pages/MintNft.tsx:425
 #: src/pages/MintOption.tsx:310
-#: src/pages/Offer.tsx:144
+#: src/pages/Offer.tsx:251
 #: src/pages/Send.tsx:478
 msgid "Network Fee"
 msgstr "网络手续费"
@@ -3626,15 +3753,19 @@ msgstr "网络手续费："
 msgid "Network, peers and syncing"
 msgstr "网络、节点与同步"
 
+#: src/components/OfferExpiry.tsx:17
+msgid "Never expires"
+msgstr ""
+
 #: src/components/HandleChangeDialog.tsx:68
 msgid "New address"
 msgstr "新地址"
 
-#: src/pages/MakeOffer.tsx:131
+#: src/pages/MakeOffer.tsx:152
 msgid "New Offer"
 msgstr "新报价"
 
-#: src/pages/CreateWallet.tsx:142
+#: src/pages/CreateWallet.tsx:145
 msgid "New Wallet"
 msgstr "新建钱包"
 
@@ -3697,11 +3828,11 @@ msgstr "NFT ID（nft1…）"
 msgid "NFT ID copied to clipboard"
 msgstr "NFT ID 已复制到剪贴板"
 
-#: src/pages/MakeOffer.tsx:252
+#: src/pages/MakeOffer.tsx:356
 msgid "NFT offers"
 msgstr "NFT 报价"
 
-#: src/pages/MakeOffer.tsx:250
+#: src/pages/MakeOffer.tsx:354
 msgid "NFT Offers"
 msgstr "NFT 报价"
 
@@ -3732,7 +3863,7 @@ msgstr "NFT"
 msgid "NFTs exported successfully"
 msgstr "NFT 导出成功"
 
-#: src/components/confirmations/TokenConfirmation.tsx:224
+#: src/components/confirmations/TokenConfirmation.tsx:217
 msgid "No"
 msgstr "否"
 
@@ -3740,15 +3871,15 @@ msgstr "否"
 msgid "No active sessions"
 msgstr "没有活跃的会话"
 
-#: src/components/WalletCard.tsx:153
+#: src/components/WalletCard.tsx:182
 msgid "No address found"
 msgstr "未找到地址"
 
-#: src/components/ConfirmationDialog.tsx:403
+#: src/components/ConfirmationDialog.tsx:410
 msgid "No assets being sent to external recipients."
 msgstr "没有资产发送给外部接收方。"
 
-#: src/components/ConfirmationDialog.tsx:426
+#: src/components/ConfirmationDialog.tsx:433
 msgid "No coins being spent."
 msgstr "没有花费任何硬币。"
 
@@ -3828,11 +3959,11 @@ msgstr "未请求 NFT，或详情不可用。"
 msgid "No NFTs to export"
 msgstr "没有可导出的 NFT"
 
-#: src/pages/Offers.tsx:315
+#: src/pages/Offers.tsx:321
 msgid "No offers match your filters."
 msgstr "没有符合筛选条件的报价。"
 
-#: src/pages/Offers.tsx:274
+#: src/pages/Offers.tsx:280
 msgid "No offers yet"
 msgstr "还没有报价"
 
@@ -3875,12 +4006,19 @@ msgstr "没有可导出的代币"
 #~ msgstr ""
 
 #: src/components/AssignNftDialog.tsx:99
+#: src/contexts/WalletConnectContext.tsx:1680
+#: src/contexts/WalletConnectContext.tsx:1709
 msgid "None"
 msgstr "无"
 
-#: src/components/OffersMultiSelectActions.tsx:56
+#: src/components/OffersMultiSelectActions.tsx:57
 msgid "None of the selected offers are active"
 msgstr "所选报价中没有仍有效的"
+
+#: src/components/OfferOptions.tsx:84
+#: src/contexts/WalletConnectContext.tsx:1407
+msgid "Normal"
+msgstr ""
 
 #: src/pages/DidList.tsx:268
 #: src/pages/DidList.tsx:414
@@ -3903,13 +4041,17 @@ msgstr "规范化个人资料"
 msgid "Not available for read-only wallets"
 msgstr "只读钱包不可用"
 
-#: src/pages/MakeOffer.tsx:284
+#: src/pages/MakeOffer.tsx:393
 msgid "Not available when each NFT gets its own offer."
 msgstr "当每个 NFT 单独创建报价时不可用。"
 
 #: src/lib/fees.ts:186
 msgid "Not enough funds to cover the fee"
 msgstr "余额不足以支付手续费"
+
+#: src/pages/MakeOffer.tsx:388
+msgid "Not needed for a partial offer, which locks the exact amount on chain."
+msgstr ""
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:101
 msgid "Not stored. Only the public key is in the keychain."
@@ -3929,7 +4071,7 @@ msgid "Not verified yet"
 msgstr "尚未验证"
 
 #: src/components/contacts/ContactDialog.tsx:227
-#: src/contexts/WalletConnectContext.tsx:939
+#: src/contexts/WalletConnectContext.tsx:1484
 #: src/pages/Transactions.tsx:179
 msgid "Note"
 msgstr "备注"
@@ -3954,11 +4096,11 @@ msgstr "未请求任何资产。"
 msgid "Number of peers to maintain connections with"
 msgstr "要保持连接的节点数量"
 
-#: src/pages/settings/WalletSettings.tsx:448
+#: src/pages/settings/WalletSettings.tsx:459
 msgid "Off"
 msgstr "关闭"
 
-#: src/components/OfferCard.tsx:62
+#: src/components/OfferCard.tsx:65
 msgid "Offer"
 msgstr "报价"
 
@@ -3970,20 +4112,20 @@ msgstr "报价"
 msgid "Offer {offerNumber}"
 msgstr "报价 {offerNumber}"
 
-#: src/components/OfferCard.tsx:75
+#: src/components/OfferCard.tsx:78
 msgid "Offer copied to clipboard"
 msgstr "报价已复制到剪贴板"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:384
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:394
 msgid "Offer Created"
 msgstr "创建的报价"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:80
-#: src/components/OfferCard.tsx:100
+#: src/components/OfferCard.tsx:103
 msgid "Offer Details"
 msgstr "报价详情"
 
-#: src/components/OfferOptions.tsx:89
+#: src/components/OfferOptions.tsx:100
 msgid "Offer filtering and sorting options"
 msgstr "报价筛选与排序选项"
 
@@ -3991,21 +4133,21 @@ msgstr "报价筛选与排序选项"
 msgid "Offer ID"
 msgstr "报价 ID"
 
-#: src/pages/MakeOffer.tsx:88
+#: src/pages/MakeOffer.tsx:96
 msgid "Offer must include at least one offered or requested asset."
 msgstr "报价必须包含至少一个提供或请求的资产。"
 
-#: src/pages/MakeOffer.tsx:182
+#: src/pages/MakeOffer.tsx:203
 msgid "Offer Settings"
 msgstr "报价设置"
 
-#: src/components/OfferOptions.tsx:138
+#: src/components/OfferOptions.tsx:149
 msgid "Offer view options"
 msgstr "报价视图选项"
 
-#: src/components/OfferCard.tsx:232
-#: src/components/OfferOptions.tsx:114
-#: src/components/OfferTileCard.tsx:46
+#: src/components/OfferCard.tsx:252
+#: src/components/OfferOptions.tsx:125
+#: src/components/OfferTileCard.tsx:56
 msgid "Offered"
 msgstr "提供"
 
@@ -4026,16 +4168,17 @@ msgstr "提供的交换内容："
 #~ msgstr ""
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:106
+#: src/contexts/WalletConnectContext.tsx:1061
 msgid "Offering"
 msgstr "提供"
 
 #: src/components/Nav.tsx:89
-#: src/pages/Offers.tsx:233
-#: src/pages/Offers.tsx:311
+#: src/pages/Offers.tsx:239
+#: src/pages/Offers.tsx:317
 msgid "Offers"
 msgstr "报价"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:382
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:392
 msgid "Offers Created"
 msgstr "报价已创建"
 
@@ -4051,34 +4194,52 @@ msgstr "请求此 NFT 的报价"
 msgid "OK"
 msgstr "确定"
 
-#: src/pages/settings/WalletSettings.tsx:447
+#: src/pages/settings/WalletSettings.tsx:458
 msgid "On"
 msgstr "开启"
 
-#: src/components/confirmations/TokenConfirmation.tsx:346
+#: src/components/confirmations/TokenConfirmation.tsx:339
 msgid "Once issued, this token will appear in your wallet. You can then send it to other addresses or create offers to trade it."
 msgstr "发行后，该代币会出现在你的钱包中。之后你可以把它发送给其他地址，或创建报价进行交易。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:351
+#: src/components/confirmations/TokenConfirmation.tsx:344
 msgid "Once issued, this token will appear in your wallet. You can then send it to other addresses."
 msgstr "发行后，该代币会出现在你的钱包中。之后你可以把它发送给其他地址。"
 
-#: src/pages/MakeOffer.tsx:260
+#: src/pages/MakeOffer.tsx:364
 msgid "One offer"
 msgstr "单个报价"
 
-#: src/pages/MakeOffer.tsx:267
+#: src/pages/MakeOffer.tsx:371
 msgid "One offer per NFT"
 msgstr "每个 NFT 一个报价"
+
+#: src/contexts/WalletConnectContext.tsx:1629
+msgid "Only connect if you trust this site and opened the connection yourself."
+msgstr ""
 
 #: src/components/AddressHandles.tsx:154
 msgid "Only handles you've looked up, or that this wallet owns, are shown. Handles can change hands, so check the address before relying on one."
 msgstr "只显示你查询过的、或此钱包拥有的别名。别名可能易主，依赖之前请核对地址。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:169
-#: src/pages/IssueToken.tsx:193
+#: src/components/confirmations/TokenConfirmation.tsx:168
+#: src/pages/IssueToken.tsx:228
 msgid "Only issue a revocable CAT if you understand the risks. Saga cannot revoke it; revocation currently requires external tools."
 msgstr "只有在理解风险后才发行可撤销 CAT。Saga 无法撤销它；目前撤销需要使用外部工具。"
+
+#: src/components/confirmations/TokenConfirmation.tsx:168
+#: src/pages/IssueToken.tsx:228
+#~ msgid "Only issue a revocable CAT if you understand the risks. Sage cannot revoke it; revocation currently requires external tools."
+#~ msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1420
+msgid "Only offers that are:"
+msgstr ""
+
+#: src/pages/IssueToken.tsx:239
+#: src/pages/TokenList.tsx:192
+msgid "Open a wallet with signing keys to issue a token."
+msgstr ""
 
 #: src/components/OptionColumns.tsx:185
 #: src/components/TokenColumns.tsx:139
@@ -4102,11 +4263,11 @@ msgstr "打开外部链接：{content}"
 msgid "Open menu"
 msgstr "打开菜单"
 
-#: src/pages/settings/WalletSettings.tsx:494
+#: src/pages/settings/WalletSettings.tsx:505
 msgid "Optimize"
 msgstr "优化"
 
-#: src/pages/settings/WalletSettings.tsx:492
+#: src/pages/settings/WalletSettings.tsx:503
 msgid "Optimizing..."
 msgstr "正在优化…"
 
@@ -4207,7 +4368,7 @@ msgstr "{cardName} 的选项"
 msgid "Options for {nftName}"
 msgstr "{nftName} 的选项"
 
-#: src/pages/Offers.tsx:293
+#: src/pages/Offers.tsx:299
 msgid "or paste an offer with"
 msgstr "或使用以下方式粘贴报价"
 
@@ -4219,7 +4380,7 @@ msgstr "已过期"
 msgid "Outline"
 msgstr "描边"
 
-#: src/components/confirmations/TokenConfirmation.tsx:307
+#: src/components/confirmations/TokenConfirmation.tsx:300
 #: src/components/OwnedCoinsCard.tsx:608
 msgid "Output Count"
 msgstr "转出数量"
@@ -4228,11 +4389,11 @@ msgstr "转出数量"
 #~ msgid "Override Delta Sync"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:222
+#: src/pages/settings/WalletSettings.tsx:224
 msgid "Override Network"
 msgstr "覆盖网络"
 
-#: src/pages/settings/WalletSettings.tsx:225
+#: src/pages/settings/WalletSettings.tsx:227
 msgid "Override the default network for this wallet"
 msgstr "为此钱包覆盖默认网络"
 
@@ -4285,11 +4446,11 @@ msgstr "第 {page} / {pageCount} 页"
 #~ msgid "Page size"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:553
+#: src/pages/settings/WalletSettings.tsx:564
 msgid "Page Size"
 msgstr "每页条目数"
 
-#: src/pages/settings/WalletSettings.tsx:711
+#: src/pages/settings/WalletSettings.tsx:722
 msgid "Pages Vacuumed"
 msgstr "已压缩页数"
 
@@ -4297,9 +4458,24 @@ msgstr "已压缩页数"
 msgid "Pagination"
 msgstr "分页"
 
-#: src/pages/MakeOffer.tsx:188
+#: src/pages/MakeOffer.tsx:210
+msgid "Paid by you now, for the transaction that locks the offered amount on chain."
+msgstr ""
+
+#: src/pages/MakeOffer.tsx:215
 msgid "Paid by you when the offer is taken. Required if you are only requesting assets."
 msgstr "报价被成交时由你支付。若你只是请求资产，则必须填写。"
+
+#: src/components/OfferOptions.tsx:85
+#: src/components/PartialOfferProgress.tsx:22
+#: src/contexts/WalletConnectContext.tsx:1407
+msgid "Partial"
+msgstr ""
+
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:640
+#: src/components/PartialOfferDetails.tsx:38
+msgid "Partial Fills"
+msgstr ""
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:222
 msgid "Paste a JSON spend bundle with coin spends and an aggregated signature to review, sign, or submit it."
@@ -4341,7 +4517,7 @@ msgstr "支付"
 #~ msgid "Peak Height"
 #~ msgstr "最高高度"
 
-#: src/components/Nav.tsx:189
+#: src/components/Nav.tsx:183
 msgid "peer"
 msgstr "个节点"
 
@@ -4349,7 +4525,7 @@ msgstr "个节点"
 msgid "Peer List"
 msgstr "节点列表"
 
-#: src/components/Nav.tsx:189
+#: src/components/Nav.tsx:183
 msgid "peers"
 msgstr "个节点"
 
@@ -4360,6 +4536,7 @@ msgstr "节点"
 #: src/components/CoinList.tsx:314
 #: src/components/OptionColumns.tsx:160
 #: src/components/TransactionColumns.tsx:60
+#: src/contexts/WalletConnectContext.tsx:1401
 #: src/pages/Option.tsx:126
 msgid "Pending"
 msgstr "处理中"
@@ -4374,14 +4551,18 @@ msgid "Pending..."
 msgstr "处理中..."
 
 #: src/components/AdvancedTransactionSummary.tsx:331
-#: src/components/ConfirmationDialog.tsx:380
-#: src/components/ConfirmationDialog.tsx:514
+#: src/components/ConfirmationDialog.tsx:387
+#: src/components/ConfirmationDialog.tsx:521
 msgid "Permanently Burned"
 msgstr "永久销毁"
 
-#: src/components/WalletCard.tsx:408
-msgid "Permanently Delete"
-msgstr "永久删除"
+#: src/components/WalletCard.tsx:382
+#~ msgid "Permanently Delete"
+#~ msgstr "永久删除"
+
+#: src/components/WalletCard.tsx:451
+msgid "Permanently delete {name} ({fingerprint}) and its local wallet databases for all networks from this device? This cannot be undone. Shared contacts and backups remain. Deletion does not change blockchain records or unlock funds."
+msgstr ""
 
 #: src/components/ExpirationInput.tsx:161
 msgid "Pick expiration date and time"
@@ -4395,7 +4576,7 @@ msgstr "把 NFC 标签靠近设备以扫描。"
 msgid "Please review the details of your offer(s) before proceeding."
 msgstr "继续之前请核对报价详情。"
 
-#: src/components/ConfirmationDialog.tsx:157
+#: src/components/ConfirmationDialog.tsx:164
 msgid "Please review the transaction details before submitting."
 msgstr "提交前请核对交易详情。"
 
@@ -4440,13 +4621,17 @@ msgstr "端口:"
 msgid "Position the QR code within the frame"
 msgstr "将二维码放入取景框内"
 
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:640
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:664
 msgid "Pre-split Coins"
 msgstr "预拆分硬币"
 
 #: src/pages/Settings.tsx:289
 #~ msgid "Preferences"
 #~ msgstr ""
+
+#: src/pages/IssueToken.tsx:262
+msgid "Preparing transaction…"
+msgstr ""
 
 #: src/pages/Addresses.tsx:221
 msgid "Press Enter to check the address after typing"
@@ -4499,7 +4684,7 @@ msgstr "价格"
 msgid "Primary"
 msgstr "主色"
 
-#: src/pages/Offer.tsx:65
+#: src/pages/Offer.tsx:72
 msgid "Processing offer data..."
 msgstr "正在处理报价数据..."
 
@@ -4549,6 +4734,10 @@ msgstr "个人资料名称"
 msgid "Profiles"
 msgstr "个人资料"
 
+#: src/components/PartialOfferProgress.tsx:56
+msgid "Progress unknown"
+msgstr ""
+
 #: src/components/dialogs/SignMessageDialog.tsx:122
 msgid "Prove that you own an address by signing a message with its key."
 msgstr "通过用地址的密钥签名一条消息，证明你拥有该地址。"
@@ -4560,7 +4749,7 @@ msgstr "公钥"
 
 #: src/components/AddressList.tsx:32
 #: src/components/dialogs/KeyDetailsDialog.tsx:89
-#: src/components/WalletCard.tsx:531
+#: src/components/WalletCard.tsx:582
 msgid "Public Key"
 msgstr "公钥"
 
@@ -4575,6 +4764,10 @@ msgstr "二维码"
 #: src/components/StartupError.tsx:74
 msgid "Quit Saga"
 msgstr "退出 Saga"
+
+#: src/components/StartupError.tsx:74
+#~ msgid "Quit Sage"
+#~ msgstr ""
 
 #: src/components/NftCard.tsx:553
 msgid "Re-downloading NFT data"
@@ -4627,7 +4820,7 @@ msgstr "正在接收"
 #~ msgid "Recent"
 #~ msgstr ""
 
-#: src/contexts/WalletConnectContext.tsx:927
+#: src/contexts/WalletConnectContext.tsx:1472
 msgid "Recipient"
 msgstr "收款方"
 
@@ -4636,6 +4829,15 @@ msgstr "收款方"
 #: src/components/confirmations/OptionConfirmation.tsx:101
 msgid "Recipient Address"
 msgstr "收款地址"
+
+#: src/components/OfferRowCard.tsx:111
+#: src/pages/SavedOffer.tsx:74
+msgid "Reclaim Funds"
+msgstr ""
+
+#: src/components/PartialOfferProgress.tsx:104
+msgid "Reclaim funds?"
+msgstr ""
 
 #: src/components/ui/auto-fee-input.tsx:110
 msgid "Recommended rate"
@@ -4653,7 +4855,7 @@ msgstr "重新下载 {nftName}"
 #~ msgid "Redownloading NFT data"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:509
+#: src/pages/settings/WalletSettings.tsx:520
 msgid "Refresh"
 msgstr "刷新"
 
@@ -4663,11 +4865,19 @@ msgstr "刷新"
 msgid "Refresh Info"
 msgstr "刷新信息"
 
-#: src/pages/TokenList.tsx:153
+#: src/pages/TokenList.tsx:155
 msgid "Refreshing token info..."
 msgstr "正在刷新代币信息…"
 
-#: src/components/WalletCard.tsx:327
+#: src/contexts/WalletConnectContext.tsx:1717
+msgid "Reject"
+msgstr ""
+
+#: src/components/PartialOfferDetails.tsx:68
+msgid "Remaining"
+msgstr ""
+
+#: src/components/WalletCard.tsx:362
 msgid "Remove Emoji"
 msgstr "移除表情"
 
@@ -4686,8 +4896,8 @@ msgid "Remove token"
 msgstr "移除代币"
 
 #: src/components/TokenCard.tsx:295
-#: src/components/WalletCard.tsx:314
-#: src/components/WalletCard.tsx:503
+#: src/components/WalletCard.tsx:349
+#: src/components/WalletCard.tsx:554
 #: src/pages/DidList.tsx:314
 #: src/pages/DidList.tsx:384
 msgid "Rename"
@@ -4697,17 +4907,21 @@ msgstr "重命名"
 msgid "Rename Profile"
 msgstr "重命名个人资料"
 
-#: src/components/WalletCard.tsx:466
+#: src/components/WalletCard.tsx:517
 msgid "Rename Wallet"
 msgstr "重命名钱包"
+
+#: src/pages/IssueToken.tsx:96
+msgid "Reopen your wallet and try again."
+msgstr ""
 
 #: src/components/selectors/TokenPicker.tsx:162
 msgid "Request this asset ID"
 msgstr "请求此资产 ID"
 
-#: src/components/OfferCard.tsx:214
-#: src/components/OfferOptions.tsx:117
-#: src/components/OfferTileCard.tsx:48
+#: src/components/OfferCard.tsx:230
+#: src/components/OfferOptions.tsx:128
+#: src/components/OfferTileCard.tsx:60
 msgid "Requested"
 msgstr "请求"
 
@@ -4720,6 +4934,7 @@ msgstr "请求"
 #~ msgstr ""
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:119
+#: src/contexts/WalletConnectContext.tsx:1067
 msgid "Requesting"
 msgstr "请求"
 
@@ -4727,11 +4942,20 @@ msgstr "请求"
 msgid "Requesting in exchange:"
 msgstr "请求的交换内容："
 
+#: src/contexts/WalletConnectContext.tsx:1692
+msgid "Requests it may make"
+msgstr ""
+
 #: src/pages/settings/SecuritySettings.tsx:56
 msgid "Require biometrics for sensitive actions"
 msgstr "敏感操作需要生物识别"
 
-#: src/contexts/WalletConnectContext.tsx:513
+#: src/components/PartialOfferDetails.tsx:100
+#: src/contexts/WalletConnectContext.tsx:1087
+msgid "Required Fee Per Fill"
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:746
 #: src/pages/settings/AppearanceSettings.tsx:40
 msgid "Reset"
 msgstr "重置"
@@ -4761,14 +4985,18 @@ msgstr "正在解析 {handle}"
 msgid "Restart Saga for the new log level to apply."
 msgstr "重启 Saga 以应用新的日志级别。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:309
+#: src/pages/settings/AboutSettings.tsx:72
+#~ msgid "Restart Sage for the new log level to apply."
+#~ msgstr ""
+
+#: src/components/confirmations/TokenConfirmation.tsx:302
 msgid "Result"
 msgstr "结果"
 
 #: src/components/dialogs/ResyncDialog.tsx:47
 #: src/components/dialogs/ResyncDialog.tsx:120
-#: src/pages/settings/WalletSettings.tsx:575
-#: src/pages/settings/WalletSettings.tsx:583
+#: src/pages/settings/WalletSettings.tsx:586
+#: src/pages/settings/WalletSettings.tsx:594
 msgid "Resync"
 msgstr "重新同步"
 
@@ -4776,7 +5004,7 @@ msgstr "重新同步"
 #~ msgid "Resync ({network})"
 #~ msgstr "重新同步 ({network})"
 
-#: src/components/WalletCard.tsx:340
+#: src/components/WalletCard.tsx:375
 msgid "Resync ({networkId})"
 msgstr "重新同步（{networkId}）"
 
@@ -4812,22 +5040,22 @@ msgstr "查看"
 msgid "Review the spend bundle below. You can add this wallet's signature, copy the result, or submit it to the network."
 msgstr "请在下方核对支出捆绑包。你可以添加此钱包的签名、复制结果，或将其提交到网络。"
 
-#: src/components/Assets.tsx:76
-#: src/components/confirmations/TokenConfirmation.tsx:221
+#: src/components/Assets.tsx:90
+#: src/components/confirmations/TokenConfirmation.tsx:214
 msgid "Revocable"
 msgstr "可撤销"
 
-#: src/components/Assets.tsx:131
+#: src/components/Assets.tsx:145
 msgid "Revocable by"
 msgstr "可撤销者"
 
 #: src/components/TokenCard.tsx:211
-#: src/pages/IssueToken.tsx:166
+#: src/pages/IssueToken.tsx:201
 msgid "Revocable CAT"
 msgstr "可撤销 CAT"
 
-#: src/components/confirmations/TokenConfirmation.tsx:166
-#: src/pages/IssueToken.tsx:190
+#: src/components/confirmations/TokenConfirmation.tsx:165
+#: src/pages/IssueToken.tsx:225
 msgid "Revocable CAT Warning"
 msgstr "可撤销 CAT 警告"
 
@@ -4835,7 +5063,7 @@ msgstr "可撤销 CAT 警告"
 msgid "Royalties {royaltyPercentage}%"
 msgstr "版税 {royaltyPercentage}%"
 
-#: src/components/Assets.tsx:155
+#: src/components/Assets.tsx:169
 msgid "royalty"
 msgstr "版税"
 
@@ -4851,7 +5079,7 @@ msgstr "版税地址"
 msgid "Royalty Percent"
 msgstr "税率"
 
-#: src/components/Assets.tsx:167
+#: src/components/Assets.tsx:181
 msgid "royalty to"
 msgstr "版税支付给"
 
@@ -4872,7 +5100,7 @@ msgstr "运行中"
 msgid "Saga {updateVersion} is available."
 msgstr "有新版本 Saga {updateVersion} 可用。"
 
-#: src/components/Nav.tsx:223
+#: src/components/Nav.tsx:217
 #: src/pages/Login.tsx:133
 msgid "Saga {updateVersion} is available. Open its release page to download it."
 msgstr "有新版本 Saga {updateVersion} 可用。打开其发布页面即可下载。"
@@ -4888,6 +5116,28 @@ msgstr "Saga 已在运行"
 #: src/pages/settings/AboutSettings.tsx:89
 msgid "Saga is up to date."
 msgstr "Saga 已是最新版本。"
+
+#: src/components/UpdateToast.tsx:20
+#: src/pages/settings/AboutSettings.tsx:90
+#~ msgid "Sage {updateVersion} is available."
+#~ msgstr ""
+
+#: src/components/Nav.tsx:217
+#: src/pages/Login.tsx:133
+#~ msgid "Sage {updateVersion} is available. Open its release page to download it."
+#~ msgstr ""
+
+#: src/components/StartupError.tsx:43
+#~ msgid "Sage could not start"
+#~ msgstr ""
+
+#: src/components/StartupError.tsx:41
+#~ msgid "Sage is already running"
+#~ msgstr ""
+
+#: src/pages/settings/AboutSettings.tsx:89
+#~ msgid "Sage is up to date."
+#~ msgstr ""
 
 #: src/components/contacts/ContactDialog.tsx:248
 msgid "Save"
@@ -4905,7 +5155,7 @@ msgstr "用一个名称保存地址。"
 msgid "Save as Contact"
 msgstr "保存为联系人"
 
-#: src/pages/CreateWallet.tsx:239
+#: src/pages/CreateWallet.tsx:242
 msgid "Save mnemonic"
 msgstr "保存助记词"
 
@@ -4941,15 +5191,15 @@ msgstr "已保存此地址的联系人"
 msgid "Saving..."
 msgstr "正在保存…"
 
-#: src/pages/Offers.tsx:252
+#: src/pages/Offers.tsx:258
 msgid "Scan an offer from an NFC tag"
 msgstr "从 NFC 标签扫描报价"
 
-#: src/pages/Offers.tsx:188
+#: src/pages/Offers.tsx:194
 msgid "Scan an offer QR code from an image"
 msgstr "从图片扫描报价二维码"
 
-#: src/pages/Offers.tsx:243
+#: src/pages/Offers.tsx:249
 msgid "Scan an offer QR code with the camera"
 msgstr "用相机扫描报价二维码"
 
@@ -4969,7 +5219,7 @@ msgstr "用相机扫描二维码"
 #~ msgid "Scan this QR code to view the offer"
 #~ msgstr ""
 
-#: src/components/OfferOptions.tsx:95
+#: src/components/OfferOptions.tsx:106
 msgid "Search by asset, ticker, or ID"
 msgstr "按资产、代号或 ID 搜索"
 
@@ -5036,7 +5286,7 @@ msgstr "搜索期权…"
 msgid "Search or enter asset id"
 msgstr "搜索或输入资产 ID"
 
-#: src/components/OfferOptions.tsx:105
+#: src/components/OfferOptions.tsx:116
 msgid "Search side"
 msgstr "搜索方向"
 
@@ -5068,13 +5318,13 @@ msgstr "搜索…"
 msgid "Secondary"
 msgstr "次色"
 
-#: src/components/Nav.tsx:159
+#: src/components/Nav.tsx:153
 msgid "Secondary navigation"
 msgstr "次级导航"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:98
 #: src/components/dialogs/KeyDetailsDialog.tsx:111
-#: src/components/WalletCard.tsx:557
+#: src/components/WalletCard.tsx:608
 msgid "Secret Key"
 msgstr "私钥"
 
@@ -5103,7 +5353,7 @@ msgstr "选择所有硬币"
 msgid "Select all NFTs on this page"
 msgstr "选择本页全部 NFT"
 
-#: src/components/OffersMultiSelectActions.tsx:73
+#: src/components/OffersMultiSelectActions.tsx:74
 msgid "Select all offers on this page"
 msgstr "选择本页全部报价"
 
@@ -5134,7 +5384,7 @@ msgid "Select log file"
 msgstr "选择日志文件"
 
 #: src/pages/settings/NetworkSettings.tsx:85
-#: src/pages/settings/WalletSettings.tsx:254
+#: src/pages/settings/WalletSettings.tsx:256
 msgid "Select network"
 msgstr "选择网络"
 
@@ -5142,8 +5392,8 @@ msgstr "选择网络"
 msgid "Select NFT"
 msgstr "选择 NFT"
 
-#: src/components/OfferSummaryCard.tsx:29
-#: src/components/OfferTileCard.tsx:38
+#: src/components/OfferSummaryCard.tsx:35
+#: src/components/OfferTileCard.tsx:44
 msgid "Select offer"
 msgstr "选择报价"
 
@@ -5215,7 +5465,7 @@ msgstr "已选 NFT 的操作"
 msgid "Selected NFTs are already in the offer"
 msgstr "所选 NFT 已在报价中"
 
-#: src/components/OffersMultiSelectActions.tsx:71
+#: src/components/OffersMultiSelectActions.tsx:72
 msgid "Selected offers actions"
 msgstr "已选报价的操作"
 
@@ -5246,15 +5496,15 @@ msgstr "批量发送（空投）"
 msgid "Send to {name}"
 msgstr "发送给 {name}"
 
-#: src/components/confirmations/TokenConfirmation.tsx:112
+#: src/components/confirmations/TokenConfirmation.tsx:111
 msgid "Send Token"
 msgstr "发送代币"
 
-#: src/components/ConfirmationDialog.tsx:316
+#: src/components/ConfirmationDialog.tsx:323
 msgid "Sending"
 msgstr "发送中"
 
-#: src/components/ConfirmationDialog.tsx:351
+#: src/components/ConfirmationDialog.tsx:358
 msgid "Sending <0>{groupLabel}</0> to <1>{recipientCount}</1> recipients"
 msgstr "正在将 <0>{groupLabel}</0> 发送给 <1>{recipientCount}</1> 个收款方"
 
@@ -5275,11 +5525,13 @@ msgstr "为交易设置默认追回期限"
 msgid "Set a default expiration time for new offers"
 msgstr "为新报价设置默认有效期"
 
-#: src/pages/settings/WalletSettings.tsx:271
+#: src/pages/settings/WalletSettings.tsx:273
 msgid "Set a specific address to send change to"
 msgstr "设置一个固定的找零地址"
 
-#: src/components/Nav.tsx:239
+#: src/components/Nav.tsx:233
+#: src/pages/Login.tsx:145
+#: src/pages/Login.tsx:261
 #: src/pages/Settings.tsx:177
 #: src/pages/Settings.tsx:200
 msgid "Settings"
@@ -5293,11 +5545,11 @@ msgstr "设置分区"
 msgid "Share marketplace link"
 msgstr "分享市场链接"
 
-#: src/components/OfferCard.tsx:119
+#: src/components/OfferCard.tsx:122
 msgid "Share offer"
 msgstr "分享报价"
 
-#: src/components/OfferCard.tsx:252
+#: src/components/OfferCard.tsx:272
 msgid "Share your offer on these marketplaces."
 msgstr "在这些市场上分享你的报价。"
 
@@ -5412,7 +5664,7 @@ msgstr "显示 {length} / {maxRows} {rowLabelPlural}"
 msgid "Showing {shownDerivations} of {totalDerivations} addresses"
 msgstr "显示 {shownDerivations} / {totalDerivations} 个地址"
 
-#: src/pages/settings/WalletSettings.tsx:198
+#: src/pages/settings/WalletSettings.tsx:200
 msgid "Shown next to the wallet's name"
 msgstr "显示在钱包名称旁"
 
@@ -5442,7 +5694,7 @@ msgstr "签名消息"
 msgid "Sign message with this address"
 msgstr "用此地址签名消息"
 
-#: src/components/ConfirmationDialog.tsx:587
+#: src/components/ConfirmationDialog.tsx:595
 msgid "Sign Transaction"
 msgstr "签署交易"
 
@@ -5451,7 +5703,7 @@ msgstr "签署交易"
 msgid "Signature"
 msgstr "签名"
 
-#: src/components/ConfirmationDialog.tsx:584
+#: src/components/ConfirmationDialog.tsx:592
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:240
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:328
 msgid "Signed"
@@ -5469,10 +5721,31 @@ msgstr "以 UTF-8 文本签名"
 msgid "Signing"
 msgstr "正在签名"
 
+#: src/contexts/WalletConnectContext.tsx:1653
+msgid "Site"
+msgstr ""
+
 #: src/components/NftOptions.tsx:190
-#: src/components/OfferOptions.tsx:268
+#: src/components/OfferOptions.tsx:299
 msgid "Small Cards"
 msgstr "小卡片"
+
+#: src/pages/MakeOffer.tsx:310
+msgid "Smallest fill"
+msgstr ""
+
+#: src/components/PartialOfferDetails.tsx:84
+#: src/contexts/WalletConnectContext.tsx:1074
+msgid "Smallest Fill"
+msgstr ""
+
+#: src/pages/MakeOffer.tsx:306
+msgid "Smallest fill (optional)"
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1695
+msgid "Some, such as reading your addresses, balances, coins and NFTs, are answered without asking you. Signing, sending and offers always ask."
+msgstr ""
 
 #: src/pages/TokenList.tsx:330
 #~ msgid "Sort Alphabetically"
@@ -5482,7 +5755,7 @@ msgstr "小卡片"
 msgid "Sort Ascending"
 msgstr "升序"
 
-#: src/components/OfferOptions.tsx:199
+#: src/components/OfferOptions.tsx:230
 msgid "Sort by"
 msgstr "排序方式"
 
@@ -5570,7 +5843,7 @@ msgid "Spent"
 msgstr "已经花费"
 
 #: src/components/AdvancedTransactionSummary.tsx:65
-#: src/components/ConfirmationDialog.tsx:421
+#: src/components/ConfirmationDialog.tsx:428
 msgid "Spent Coins"
 msgstr "已花费硬币"
 
@@ -5587,12 +5860,12 @@ msgstr "拆分"
 msgid "Split {ticker}"
 msgstr "拆分 {ticker}"
 
-#: src/components/confirmations/TokenConfirmation.tsx:55
+#: src/components/confirmations/TokenConfirmation.tsx:54
 #: src/pages/Token.tsx:130
 msgid "Split Coins"
 msgstr "拆分硬币"
 
-#: src/pages/MakeOffer.tsx:281
+#: src/pages/MakeOffer.tsx:385
 msgid "Split coins first"
 msgstr "先拆分硬币"
 
@@ -5608,16 +5881,16 @@ msgstr "在创建报价前把硬币拆分为精确金额，使其余余额仍可
 msgid "Split Details"
 msgstr "拆分详情"
 
-#: src/pages/MakeOffer.tsx:305
-#: src/pages/MakeOffer.tsx:309
+#: src/pages/MakeOffer.tsx:414
+#: src/pages/MakeOffer.tsx:418
 msgid "Split fee"
 msgstr "拆分手续费"
 
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:643
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:667
 msgid "Split Fee:"
 msgstr "拆分手续费："
 
-#: src/components/OfferOptions.tsx:67
+#: src/components/OfferOptions.tsx:68
 #: src/components/OfferStatusBadge.tsx:19
 msgid "Splitting Coins"
 msgstr "正在拆分硬币"
@@ -5631,7 +5904,7 @@ msgid "Start"
 msgstr "启动"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:93
-#: src/components/OfferOptions.tsx:160
+#: src/components/OfferOptions.tsx:171
 #: src/components/OptionColumns.tsx:143
 msgid "Status"
 msgstr "状态"
@@ -5662,7 +5935,7 @@ msgstr "停止观察此地址"
 msgid "Stopped"
 msgstr "已停止"
 
-#: src/components/Assets.tsx:205
+#: src/components/Assets.tsx:219
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:107
 #: src/components/OptionColumns.tsx:82
 #: src/pages/MintOption.tsx:262
@@ -5674,11 +5947,11 @@ msgstr "行权资产"
 msgid "Strike Price"
 msgstr "行权价"
 
-#: src/components/ConfirmationDialog.tsx:663
-#: src/components/ConfirmationDialog.tsx:724
+#: src/components/ConfirmationDialog.tsx:671
+#: src/components/ConfirmationDialog.tsx:737
 #: src/components/dialogs/CancelOfferDialog.tsx:91
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:340
-#: src/pages/CreateWallet.tsx:289
+#: src/pages/CreateWallet.tsx:292
 msgid "Submit"
 msgstr "提交"
 
@@ -5690,13 +5963,13 @@ msgstr "仍然提交"
 msgid "Submit unsigned spend bundle?"
 msgstr "提交未签名的支出捆绑包？"
 
-#: src/components/ConfirmationDialog.tsx:677
+#: src/components/ConfirmationDialog.tsx:685
 #: src/components/dialogs/CancelOfferDialog.tsx:89
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:332
 msgid "Submitting"
 msgstr "正在提交"
 
-#: src/contexts/WalletConnectContext.tsx:453
+#: src/contexts/WalletConnectContext.tsx:686
 msgid "suggested by dApp"
 msgstr "由 dApp 提供"
 
@@ -5704,7 +5977,7 @@ msgstr "由 dApp 提供"
 msgid "Summarized View"
 msgstr "精简视图"
 
-#: src/components/ConfirmationDialog.tsx:177
+#: src/components/ConfirmationDialog.tsx:184
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:503
 msgid "Summary"
 msgstr "摘要"
@@ -5771,16 +6044,16 @@ msgstr "同步与存储"
 msgid "Sync Status"
 msgstr "同步状态"
 
-#: src/components/Nav.tsx:192
+#: src/components/Nav.tsx:186
 msgid "synced to peak {peerMaxHeight}"
 msgstr "已同步至峰值 {peerMaxHeight}"
 
 #: src/pages/settings/NetworkSettings.tsx:182
-#: src/pages/settings/WalletSettings.tsx:422
+#: src/pages/settings/WalletSettings.tsx:433
 msgid "Syncing"
 msgstr "同步中"
 
-#: src/components/Nav.tsx:182
+#: src/components/Nav.tsx:176
 msgid "Syncing {syncedCoins} / {totalCoins}"
 msgstr "正在同步 {syncedCoins} / {totalCoins}"
 
@@ -5788,7 +6061,7 @@ msgstr "正在同步 {syncedCoins} / {totalCoins}"
 #~ msgid "Syncing Defaults"
 #~ msgstr ""
 
-#: src/pages/TokenList.tsx:213
+#: src/pages/TokenList.tsx:220
 msgid "Syncing in progress..."
 msgstr "同步进行中..."
 
@@ -5796,8 +6069,8 @@ msgstr "同步进行中..."
 msgid "Tables"
 msgstr "表格"
 
-#: src/pages/Offer.tsx:179
-#: src/pages/Offer.tsx:193
+#: src/pages/Offer.tsx:300
+#: src/pages/Offer.tsx:314
 msgid "Take Offer"
 msgstr "接受报价"
 
@@ -5808,6 +6081,14 @@ msgstr "接受报价"
 #: src/components/OfferCard.tsx:142
 #~ msgid "Taken"
 #~ msgstr "接受"
+
+#: src/pages/MakeOffer.tsx:332
+msgid "Taker fee per fill"
+msgstr ""
+
+#: src/pages/MakeOffer.tsx:328
+msgid "Taker fee per fill (optional)"
+msgstr ""
 
 #: src/components/confirmations/TakeOfferConfirmation.tsx:37
 msgid "Taking Offer"
@@ -5830,6 +6111,10 @@ msgstr "技术信息"
 msgid "Temporarily unavailable: no market lists this coin yet, so balances stay in coin amounts only"
 msgstr "暂不可用：目前还没有市场为该币种报价，余额仅以币的数量显示"
 
+#: src/components/PartialOfferDetails.tsx:52
+msgid "Terms not known yet"
+msgstr ""
+
 #: src/hooks/useScannerOrClipboard.ts:45
 msgid "That file could not be read as an image."
 msgstr "该文件无法作为图片读取。"
@@ -5838,7 +6123,7 @@ msgstr "该文件无法作为图片读取。"
 msgid "That image is too large to scan."
 msgstr "该图片过大，无法扫描。"
 
-#: src/components/OfferCard.tsx:235
+#: src/components/OfferCard.tsx:255
 msgid "The assets being given to the taker in the offer."
 msgstr "报价中给予成交方的资产。"
 
@@ -5850,7 +6135,7 @@ msgstr "报价中给予成交方的资产。"
 msgid "The assets being requested."
 msgstr "请求的资产。"
 
-#: src/components/OfferCard.tsx:217
+#: src/components/OfferCard.tsx:233
 msgid "The assets the taker will have to pay to fulfill the offer."
 msgstr "成交方为完成报价需要支付的资产。"
 
@@ -5870,7 +6155,7 @@ msgstr "你支付的资产。"
 msgid "The assets you will receive."
 msgstr "你将收到的资产。"
 
-#: src/components/OfferCard.tsx:258
+#: src/components/OfferCard.tsx:278
 msgid "The coins for this offer are still being split, so marketplaces won't accept it yet. If you chose to upload it when you made it, that will happen once the split is confirmed."
 msgstr "此报价的硬币仍在拆分中，因此市场暂时不会接受它。若你在创建时选择了上传，将在拆分确认后执行。"
 
@@ -5890,13 +6175,17 @@ msgstr "有效期至少为 5 分钟"
 msgid "The fee new transactions start with"
 msgstr "新交易的初始手续费"
 
-#: src/components/ConfirmationDialog.tsx:232
+#: src/components/ConfirmationDialog.tsx:239
 msgid "The fee pays {feeRateLabel} mojos per cost, below the minimum of {minimumRateLabel}. The transaction may never be confirmed."
 msgstr "该手续费为每单位成本 {feeRateLabel} mojos，低于最小值 {minimumRateLabel}。交易可能永远无法确认。"
 
 #: src/pages/Addresses.tsx:148
 msgid "The first address this wallet watches. Funds sent here can't be spent from Saga."
 msgstr "此钱包监视的第一个地址。发送到这里的资金无法从 Saga 花费。"
+
+#: src/pages/Addresses.tsx:148
+#~ msgid "The first address this wallet watches. Funds sent here can't be spent from Sage."
+#~ msgstr ""
 
 #: src/pages/ImportWallet.tsx:238
 msgid "The initial derivation index to sync to (both hardened and unhardened keys). This is primarily applicable to legacy wallets with either hardened keys or gaps in addresses used."
@@ -5910,19 +6199,27 @@ msgstr "钥匙串为空。"
 msgid "The last lookup was rejected or the handle is no longer registered. Only the last verified address is shown."
 msgstr "上次查询被拒绝，或该别名已不再注册。仅显示上次验证的地址。"
 
+#: src/pages/MakeOffer.tsx:320
+msgid "The least of the requested token a taker can pay at once."
+msgstr ""
+
 #: src/pages/MintNft.tsx:323
 msgid "The maximum royalty percent is 655.36%"
 msgstr "版税比例上限为 655.36%"
+
+#: src/pages/MakeOffer.tsx:343
+msgid "The network fee each taker must pay, which keeps small fills from being replaced for free."
+msgstr ""
 
 #: src/pages/Settings.tsx:772
 #~ msgid "The network which this wallet will use"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:459
+#: src/pages/settings/WalletSettings.tsx:470
 msgid "The number of addresses managed by this wallet"
 msgstr "此钱包管理的地址数量"
 
-#: src/pages/MakeOffer.tsx:213
+#: src/pages/MakeOffer.tsx:241
 msgid "The offer closes automatically once the time runs out."
 msgstr "时间到期后报价会自动关闭。"
 
@@ -5930,13 +6227,25 @@ msgstr "时间到期后报价会自动关闭。"
 #~ msgid "The offer has been created and imported successfully. You can copy the offer file below and send it to the intended recipient or make it public to be accepted by anyone."
 #~ msgstr "该报价已成功创建并导入. 可以复制下面的报价文件并将其发送给预定的接收者, 或者公开该报价文件以供任何人接受."
 
-#: src/pages/MakeOffer.tsx:217
+#: src/pages/MakeOffer.tsx:245
 msgid "The offer stays open until it's taken or you cancel it."
 msgstr "报价会一直开放，直到被成交或你取消。"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:330
 #~ msgid "The offer to fulfill the swap has been created successfully. It will now be executed on Dexie and imported on the offers page."
 #~ msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1040
+msgid "The offered amount is locked on chain as soon as you approve this. Anyone with the offer can then take a part of it at the same price, until nothing is left or you cancel it."
+msgstr ""
+
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:643
+msgid "The offered amount is locked on chain now, with a transaction that pays the network fee. Anyone with the offer can take a part of it at the same price until nothing is left. Cancelling it returns what's left to your wallet."
+msgstr ""
+
+#: src/pages/MakeOffer.tsx:286
+msgid "The offered amount is locked on chain when you create the offer, and can be taken a part at a time at the same price."
+msgstr ""
 
 #: src/components/MutableNftWarning.tsx:35
 msgid "The owner of a mutable NFT can replace its metadata, including its name and image, at any time. Don't rely on the name or image to identify it; verify the NFT ID instead."
@@ -5954,17 +6263,49 @@ msgstr "端口必须在 1 到 65535 之间"
 msgid "The port the RPC server listens on. A change applies the next time the server starts."
 msgstr "RPC 服务器监听的端口。更改将在服务器下次启动时生效。"
 
-#: src/contexts/WalletConnectContext.tsx:909
+#: src/contexts/WalletConnectContext.tsx:263
+msgid "The request was completed, but the site could not be told, for example because it disconnected."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1048
+msgid "The requested asset is revocable, so its issuer can take it back at any time."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1683
+msgid "The site can only use this wallet. If you switch wallets or networks, it can't reach the other one."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1454
 msgid "The site chose this name. Only save it if you know this recipient belongs to who the name says, since the contact will be offered when you pick a recipient."
 msgstr "此名称由该网站提供。只有在你确认此收款方确实如名称所示时才保存，因为选择收款方时该联系人会被推荐。"
 
-#: src/contexts/WalletConnectContext.tsx:884
+#: src/contexts/WalletConnectContext.tsx:512
+msgid "The site connected to another wallet or network, so its request was refused."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1440
+msgid "The site wants the signed offer with this ID:"
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1413
+msgid "The site wants the signed offers of up to {limit} of your offers, starting from offer {first}."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1360
 msgid "The site wants to read the contacts in your address book matching <0>{search}</0>, including their names, notes, addresses and handles. Your address book is shared by all of your wallets on this network."
 msgstr "该网站想要读取你地址簿中匹配 <0>{search}</0> 的联系人，包括其名称、备注、地址与别名。地址簿在此网络上的所有钱包间共享。"
 
-#: src/contexts/WalletConnectContext.tsx:891
+#: src/contexts/WalletConnectContext.tsx:1367
 msgid "The site wants to read the contacts in your address book, including their names, notes, addresses and handles. Your address book is shared by all of your wallets on this network."
 msgstr "该网站想要读取你地址簿中的联系人，包括其名称、备注、地址与别名。地址簿在此网络上的所有钱包间共享。"
+
+#: src/contexts/WalletConnectContext.tsx:1643
+msgid "The site's address doesn't match the domain it claims to be. It was opened from <0>{origin}</0>."
+msgstr ""
+
+#: src/pages/MakeOffer.tsx:121
+msgid "The smallest fill can't be more than the requested amount."
+msgstr ""
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:49
 msgid "The transaction fee of {fee} applies to each offer being canceled."
@@ -5974,7 +6315,7 @@ msgstr "每个被取消的报价都会收取 {fee} 的交易手续费。"
 msgid "The wallet generates a new address after each transaction. Old ones stay valid."
 msgstr "钱包在每次交易后会生成一个新的地址, 旧地址仍然有效."
 
-#: src/pages/TokenList.tsx:216
+#: src/pages/TokenList.tsx:223
 msgid "The wallet is still syncing. Balances may not be accurate until it completes."
 msgstr "钱包仍在同步中. 同步完成之前, 余额可能不准确."
 
@@ -6003,9 +6344,9 @@ msgstr "已选择主题"
 msgid "Themes"
 msgstr "主题"
 
-#: src/pages/Login.tsx:244
-msgid "There aren't any wallets to log into yet. To get started, create a new wallet or import an existing one."
-msgstr "目前没有可登录的钱包. 要开始, 请创建一个新钱包或导入一个现有钱包."
+#: src/pages/Login.tsx:209
+#~ msgid "There aren't any wallets to log into yet. To get started, create a new wallet or import an existing one."
+#~ msgstr "目前没有可登录的钱包. 要开始, 请创建一个新钱包或导入一个现有钱包."
 
 #: src/components/HandleChangeDialog.tsx:43
 msgid "These handles resolve to a different address than when you last used them. They may have changed hands. Only continue if you trust the new addresses."
@@ -6039,6 +6380,10 @@ msgstr "这些期权将被发送到销毁地址而永久删除。标的资产仍
 msgid "These options will be transferred to the address below. Please note that only Saga supports option contracts at this time."
 msgstr "这些期权将被转移到下方地址。请注意，目前只有 Saga 支持期权合约。"
 
+#: src/components/confirmations/OptionConfirmation.tsx:48
+#~ msgid "These options will be transferred to the address below. Please note that only Sage supports option contracts at this time."
+#~ msgstr ""
+
 #: src/components/confirmations/DidConfirmation.tsx:55
 msgid "These profiles will be normalized to ensure they are in a consistent state."
 msgstr "这些个人资料将被规范化，以确保状态一致。"
@@ -6055,15 +6400,15 @@ msgstr "这些个人资料将被转移到下方地址。"
 msgid "This asset can be revoked by its issuer."
 msgstr "此资产可被发行方撤销。"
 
-#: src/components/Assets.tsx:98
+#: src/components/Assets.tsx:112
 msgid "This CAT can be revoked by the issuer"
 msgstr "此 CAT 可被发行方撤销"
 
-#: src/components/Assets.tsx:94
+#: src/components/Assets.tsx:108
 msgid "This CAT is already in your wallet"
 msgstr "此 CAT 已在你的钱包中"
 
-#: src/components/Assets.tsx:102
+#: src/components/Assets.tsx:116
 msgid "This CAT is not in your wallet yet"
 msgstr "此 CAT 尚未在你的钱包中"
 
@@ -6078,6 +6423,11 @@ msgstr "此合集 ID 不存在。"
 #: src/components/contacts/ContactsView.tsx:269
 msgid "This file doesn't contain Saga contacts"
 msgstr "此文件不包含 Saga 联系人"
+
+#: src/components/contacts/ContactsView.tsx:227
+#: src/components/contacts/ContactsView.tsx:269
+#~ msgid "This file doesn't contain Sage contacts"
+#~ msgstr ""
 
 #: src/components/HandleResolution.tsx:115
 msgid "This handle changed since you last used it. It previously resolved to <0>{changedFrom}</0>. You'll be asked to confirm the new address."
@@ -6120,7 +6470,7 @@ msgstr "此别名此前解析为 <0>{changedFrom}</0>，因此现在可能属于
 msgid "This is a read-only wallet, so it cannot sign messages."
 msgstr "这是只读钱包，无法签名消息。"
 
-#: src/pages/TokenList.tsx:252
+#: src/pages/TokenList.tsx:259
 msgid "This is an estimate only and does not account for liquidity"
 msgstr "这只是估算，未考虑流动性"
 
@@ -6132,7 +6482,15 @@ msgstr "这是卡片组件在当前主题下的样子。"
 #~ msgid "This is how your selected theme looks across different components"
 #~ msgstr ""
 
-#: src/components/ConfirmationDialog.tsx:545
+#: src/pages/Offer.tsx:119
+msgid "This is less than the offer's smallest fill."
+msgstr ""
+
+#: src/pages/Offer.tsx:116
+msgid "This is more than the offer has left."
+msgstr ""
+
+#: src/components/ConfirmationDialog.tsx:552
 msgid "This is the raw JSON spend bundle for this transaction. If you sign it, the transaction can be submitted to the mempool externally."
 msgstr "这是该交易的原始 JSON 支出捆绑包. 如果签署它, 交易可以通过外部提交到内存池."
 
@@ -6168,6 +6526,10 @@ msgstr "此 NFT 使用了无法识别的元数据更新器，其持有人可能�
 msgid "This NFT will be transferred to the address below."
 msgstr "此 NFT 将被转移到下方地址。"
 
+#: src/components/PartialOfferDetails.tsx:41
+msgid "This offer can be taken a part at a time, at the same price, until nothing is left."
+msgstr ""
+
 #: src/components/OfferHandleNftWarning.tsx:44
 msgid "This offer can't be taken"
 msgstr "此报价无法成交"
@@ -6176,7 +6538,7 @@ msgstr "此报价无法成交"
 msgid "This offer contains a mutable NFT"
 msgstr "此报价包含一个可变 NFT"
 
-#: src/pages/Offer.tsx:112
+#: src/pages/Offer.tsx:170
 msgid "This offer contains expired options and cannot be taken."
 msgstr "此报价包含已到期的期权，无法成交。"
 
@@ -6184,7 +6546,31 @@ msgstr "此报价包含已到期的期权，无法成交。"
 msgid "This offer contains mutable NFTs"
 msgstr "此报价包含可变 NFT"
 
-#: src/contexts/WalletConnectContext.tsx:747
+#: src/components/PartialOfferProgress.tsx:106
+msgid "This offer has expired, but still holds what wasn't taken. Reclaiming it returns those funds to your wallet with a transaction."
+msgstr ""
+
+#: src/components/PartialOfferFeeNote.tsx:43
+msgid "This offer requires a fee of {requiredText} for each fill, which is added to the network fee."
+msgstr ""
+
+#: src/components/PartialOfferFeeNote.tsx:48
+msgid "This offer requires a fee of {requiredText} for each fill, which is added to the network fee. In total, you pay {totalText} in fees."
+msgstr ""
+
+#: src/components/PartialOfferProgress.tsx:27
+msgid "This offer was found on chain, and its terms aren't known until it's imported or filled."
+msgstr ""
+
+#: src/components/PartialOfferDetails.tsx:55
+msgid "This offer was found on chain, so what it requests can't be checked until you import its offer string or it's first filled. It can't be copied or cancelled until then."
+msgstr ""
+
+#: src/pages/Offer.tsx:145
+msgid "This offer's terms aren't known."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1223
 msgid "This only deletes the offer from your wallet. It stays valid, so anyone who already has it can still take it, and you will not be able to cancel it on-chain unless you import it again."
 msgstr "这只会从你的钱包中删除该报价。报价仍然有效，已持有它的人依然可以成交；除非你重新导入，否则无法在链上取消它。"
 
@@ -6228,6 +6614,10 @@ msgstr "此期权将被发送到销毁地址而永久删除。标的资产仍会
 msgid "This option will be transferred to the address below. Please note that only Saga supports option contracts at this time."
 msgstr "此期权将被转移到下方地址。请注意，目前只有 Saga 支持期权合约。"
 
+#: src/components/confirmations/OptionConfirmation.tsx:53
+#~ msgid "This option will be transferred to the address below. Please note that only Sage supports option contracts at this time."
+#~ msgstr ""
+
 #: src/components/confirmations/CreateProfileConfirmation.tsx:32
 msgid "This profile will be created on the blockchain."
 msgstr "此个人资料将在区块链上创建。"
@@ -6252,9 +6642,25 @@ msgstr "这会从地址簿中移除此联系人，影响此网络上的所有钱
 msgid "This removes the contact from your address book, for all of your wallets on this network. Saga keeps what it verified about the handle, so any change since you last sent to it is still flagged."
 msgstr "这会从地址簿中移除此联系人，影响此网络上的所有钱包。Saga 会保留对别名的验证记录，因此自上次发送以来的变更仍会被标记。"
 
+#: src/components/contacts/ContactsView.tsx:427
+#~ msgid "This removes the contact from your address book, for all of your wallets on this network. Sage keeps what it verified about the handle, so any change since you last sent to it is still flagged."
+#~ msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1114
+msgid "This saves the offer in your wallet. Nothing is signed or spent."
+msgstr ""
+
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:254
 msgid "This spend bundle has no signature. It will be rejected unless none of its coin spends require one."
 msgstr "此支出捆绑包没有签名。除非其中所有硬币花费都不需要签名，否则会被拒绝。"
+
+#: src/contexts/WalletConnectContext.tsx:891
+msgid "This takes a part of the partial offer: you pay {paysText} and receive {receivesText}."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:886
+msgid "This takes everything that's left of the partial offer: you pay {paysText} and receive {receivesText}."
+msgstr ""
 
 #: src/components/UndeclaredFeeAlert.tsx:46
 msgid "This transaction pays a fee of {formattedFee} {ticker}, which differs from the fee it declares."
@@ -6264,7 +6670,7 @@ msgstr "此交易支付 {formattedFee} {ticker} 的手续费，与它声明的�
 msgid "This wallet has no signatures to add to this bundle"
 msgstr "此钱包没有可添加到该捆绑包的签名"
 
-#: src/walletconnect/handler.ts:68
+#: src/walletconnect/handler.ts:113
 msgid "This wallet is read-only and cannot sign, so {command} is not available"
 msgstr "此钱包为只读，无法签名，因此 {command} 不可用"
 
@@ -6272,7 +6678,7 @@ msgstr "此钱包为只读，无法签名，因此 {command} 不可用"
 #~ msgid "This wallet requires a database migration to continue. Would you like to delete the wallet's data or cancel the login? The keys will not be affected."
 #~ msgstr ""
 
-#: src/components/confirmations/TokenConfirmation.tsx:91
+#: src/components/confirmations/TokenConfirmation.tsx:90
 msgid "This wallet's change address will be used as the revocation address."
 msgstr "此钱包的找零地址将作为撤销地址。"
 
@@ -6312,13 +6718,17 @@ msgstr "这将批量转移 {selectedCount} 个 NFT 到另一个钱包. 确定要
 #~ msgid "This will cancel the {activeSelectedCount} active offers in your selection on-chain with a transaction, preventing them from being taken even if someone has the original offer files."
 #~ msgstr ""
 
-#: src/components/OffersMultiSelectActions.tsx:118
+#: src/components/OffersMultiSelectActions.tsx:119
 msgid "This will cancel the {cancelOffersCount} active offers in your selection on-chain with a transaction, preventing them from being taken even if someone has the original offer files."
 msgstr "这会通过一笔交易在链上取消所选中的 {cancelOffersCount} 个有效报价，即使他人持有原始报价文件也无法成交。"
 
 #: src/components/dialogs/CancelOfferDialog.tsx:52
 msgid "This will cancel the offer on-chain with a transaction, preventing it from being taken even if someone has the original offer file."
 msgstr "这会通过一笔交易在链上取消该报价，即使他人持有原始报价文件也无法成交。"
+
+#: src/components/PartialOfferProgress.tsx:115
+msgid "This will cancel the offer on-chain with a transaction, returning what hasn't been taken to your wallet."
+msgstr ""
 
 #: src/hooks/useOptionActions.tsx:194
 msgid "This will cancel the option contract and return the underlying asset to you. The strike price is not paid, but you need a coin of any amount of the strike asset unless it is also the underlying asset, and of XCH unless it is the underlying or strike asset."
@@ -6360,9 +6770,13 @@ msgstr "这会通过支付行权价来行权该期权合约，并解锁标的资
 #~ msgid "This will make your offer(s) immediately public and takeable on {0}."
 #~ msgstr ""
 
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:714
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:738
 msgid "This will make your offer(s) immediately public and takeable on {marketplaceName}."
 msgstr "这会让你的报价立即在 {marketplaceName} 上公开并可被成交。"
+
+#: src/pages/DidList.tsx:419
+#~ msgid "This will modify the profile's recovery info to be compatible with the Chia reference wallet."
+#~ msgstr ""
 
 #: src/pages/DidList.tsx:419
 msgid "This will modify the profile's recovery info to be compatible with the Chik reference wallet."
@@ -6408,9 +6822,9 @@ msgstr "这将拆分所有选定的硬币."
 #~ msgid "This will unassign the NFT from its profile."
 #~ msgstr "这将取消NFT与其个人资料的关联."
 
-#: src/components/confirmations/TokenConfirmation.tsx:199
+#: src/components/confirmations/TokenConfirmation.tsx:198
 #: src/components/TokenCard.tsx:266
-#: src/pages/IssueToken.tsx:100
+#: src/pages/IssueToken.tsx:137
 msgid "Ticker"
 msgstr "简称"
 
@@ -6418,7 +6832,7 @@ msgstr "简称"
 msgid "Ticker for this token"
 msgstr "此代币的代号"
 
-#: src/pages/IssueToken.tsx:42
+#: src/pages/IssueToken.tsx:50
 msgid "Ticker is required"
 msgstr "需提供简称"
 
@@ -6426,7 +6840,7 @@ msgstr "需提供简称"
 msgid "Time"
 msgstr "时间"
 
-#: src/components/ConfirmationDialog.tsx:348
+#: src/components/ConfirmationDialog.tsx:355
 msgid "To:"
 msgstr "收款方："
 
@@ -6447,7 +6861,7 @@ msgstr "切换导航菜单"
 msgid "Token"
 msgstr "代币"
 
-#: src/pages/IssueToken.tsx:219
+#: src/pages/IssueToken.tsx:280
 msgid "Token Details"
 msgstr "代币详情"
 
@@ -6463,7 +6877,7 @@ msgstr "代币网格"
 msgid "Token Icon"
 msgstr "代币图标"
 
-#: src/components/confirmations/TokenConfirmation.tsx:82
+#: src/components/confirmations/TokenConfirmation.tsx:81
 msgid "Token Issuance"
 msgstr "代币发行"
 
@@ -6493,7 +6907,7 @@ msgstr "代币"
 msgid "Tokens exported successfully"
 msgstr "代币导出成功"
 
-#: src/pages/MakeOffer.tsx:64
+#: src/pages/MakeOffer.tsx:72
 msgid "Tokens must have a positive amount."
 msgstr "代币数量必须大于零。"
 
@@ -6501,15 +6915,15 @@ msgstr "代币数量必须大于零。"
 msgid "Too many handle lookups, try again in a minute"
 msgstr "别名查询过于频繁，请稍后一分钟再试"
 
-#: src/components/confirmations/TokenConfirmation.tsx:298
+#: src/components/confirmations/TokenConfirmation.tsx:291
 msgid "Total Amount"
 msgstr "总金额"
 
-#: src/pages/settings/WalletSettings.tsx:703
+#: src/pages/settings/WalletSettings.tsx:714
 msgid "Total Duration"
 msgstr "总耗时"
 
-#: src/pages/TokenList.tsx:243
+#: src/pages/TokenList.tsx:250
 msgid "Total Estimated Balance"
 msgstr "估算总余额"
 
@@ -6521,11 +6935,11 @@ msgstr "{numberOfOffers} 个报价的总手续费："
 msgid "Total items: {total}"
 msgstr "总条目数：{total}"
 
-#: src/pages/settings/WalletSettings.tsx:537
+#: src/pages/settings/WalletSettings.tsx:548
 msgid "Total Pages"
 msgstr "总页数"
 
-#: src/components/ConfirmationDialog.tsx:336
+#: src/components/ConfirmationDialog.tsx:343
 msgid "Total:"
 msgstr "合计："
 
@@ -6573,7 +6987,7 @@ msgstr "交易失败：{error}"
 msgid "Transaction failed: {shortId}..."
 msgstr "交易失败：{shortId}…"
 
-#: src/components/ConfirmationDialog.tsx:625
+#: src/components/ConfirmationDialog.tsx:633
 msgid "Transaction Fee"
 msgstr "交易手续费"
 
@@ -6586,7 +7000,7 @@ msgid "Transaction history table"
 msgstr "交易历史表"
 
 #: src/components/AdvancedTransactionSummary.tsx:99
-#: src/components/ConfirmationDialog.tsx:466
+#: src/components/ConfirmationDialog.tsx:473
 msgid "Transaction Output"
 msgstr "转出交易"
 
@@ -6594,11 +7008,11 @@ msgstr "转出交易"
 #~ msgid "Transaction Signed"
 #~ msgstr "已签名交易"
 
-#: src/components/ConfirmationDialog.tsx:571
+#: src/components/ConfirmationDialog.tsx:579
 msgid "Transaction signed successfully"
 msgstr "交易签名成功"
 
-#: src/components/ConfirmationDialog.tsx:718
+#: src/components/ConfirmationDialog.tsx:728
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:200
 msgid "Transaction submitted successfully"
 msgstr "交易提交成功"
@@ -6704,7 +7118,7 @@ msgstr "类型"
 msgid "Undeclared Fee"
 msgstr "未声明的手续费"
 
-#: src/components/Assets.tsx:194
+#: src/components/Assets.tsx:208
 #: src/components/OptionCard.tsx:272
 #: src/components/OptionColumns.tsx:53
 #: src/pages/MintOption.tsx:211
@@ -6717,21 +7131,30 @@ msgid "Underlying Asset (Locked)"
 msgstr "标的资产（已锁定）"
 
 #: src/pages/ImportWallet.tsx:256
-#: src/pages/settings/WalletSettings.tsx:630
+#: src/pages/settings/WalletSettings.tsx:641
 msgid "Unhardened Keys"
 msgstr "非强化密钥"
 
 #: src/components/AdvancedTransactionSummary.tsx:273
 #: src/components/AdvancedTransactionSummary.tsx:287
-#: src/components/Assets.tsx:66
+#: src/components/Assets.tsx:74
 #: src/components/CoinList.tsx:314
-#: src/components/OfferSummaryCard.tsx:92
-#: src/components/OfferTileCard.tsx:74
+#: src/components/OfferSummaryCard.tsx:121
+#: src/components/OfferTileCard.tsx:92
 #: src/components/OptionCard.tsx:287
 #: src/components/OptionColumns.tsx:74
 #: src/components/OptionColumns.tsx:100
+#: src/components/PartialOfferDetails.tsx:30
+#: src/components/PartialOfferDetails.tsx:31
+#: src/components/PartialOfferProgress.tsx:90
 msgid "Unknown"
 msgstr "未知"
+
+#: src/components/Assets.tsx:79
+#: src/components/OfferSummaryCard.tsx:125
+#: src/components/OfferTileCard.tsx:122
+msgid "Unknown amount"
+msgstr ""
 
 #: src/pages/settings/ConnectionSettings.tsx:59
 #: src/pages/settings/ConnectionSettings.tsx:63
@@ -6746,7 +7169,7 @@ msgstr "未知App"
 #~ msgid "Unknown asset"
 #~ msgstr "未知资产"
 
-#: src/lib/utils.ts:78
+#: src/lib/utils.ts:81
 msgid "Unknown CAT"
 msgstr "未知 CAT"
 
@@ -6771,7 +7194,7 @@ msgstr "未知NFT"
 msgid "Unknown token"
 msgstr "未知代币"
 
-#: src/pages/CreateWallet.tsx:145
+#: src/pages/CreateWallet.tsx:148
 msgid "Unless you create it as a cold wallet, your seed phrase will be viewable from the wallet card on the login screen."
 msgstr "除非创建为冷钱包，否则你的助记词可在登录界面的钱包卡片中查看。"
 
@@ -6809,6 +7232,10 @@ msgstr "未命名期权"
 #~ msgid "Unnamed Profile"
 #~ msgstr ""
 
+#: src/contexts/WalletConnectContext.tsx:1656
+msgid "Unnamed site"
+msgstr ""
+
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:236
 msgid "Unsigned"
 msgstr "未签名"
@@ -6828,7 +7255,7 @@ msgstr "未命名"
 #~ msgid "Untitled {0}"
 #~ msgstr ""
 
-#: src/lib/utils.ts:81
+#: src/lib/utils.ts:84
 msgid "Untitled {upperKind}"
 msgstr "未命名{upperKind}"
 
@@ -6842,7 +7269,11 @@ msgstr "未命名{upperKind}"
 msgid "Untitled Profile"
 msgstr "未命名个人资料"
 
-#: src/components/Nav.tsx:221
+#: src/components/PartialOfferProgress.tsx:29
+msgid "Unverified"
+msgstr ""
+
+#: src/components/Nav.tsx:215
 #: src/pages/Login.tsx:139
 msgid "Update Available"
 msgstr "有可用更新"
@@ -6856,7 +7287,7 @@ msgstr "更新"
 #~ msgid "Upload to {0}"
 #~ msgstr ""
 
-#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:710
+#: src/components/dialogs/MakeOfferConfirmationDialog.tsx:734
 #: src/components/MarketplaceCard.tsx:151
 msgid "Upload to {marketplaceName}"
 msgstr "上传到 {marketplaceName}"
@@ -6870,7 +7301,7 @@ msgstr "上传到 {marketplaceName}"
 #~ msgid "Upload to MintGarden"
 #~ msgstr "提交到MintGarden"
 
-#: src/lib/pendingOfferUploads.ts:136
+#: src/lib/pendingOfferUploads.ts:163
 msgid "Uploaded offer to {marketplaceName}"
 msgstr "已上传报价到 {marketplaceName}"
 
@@ -6886,7 +7317,7 @@ msgstr "已上传到 {marketplaceName}！"
 #~ msgid "Uploaded to Dexie!"
 #~ msgstr ""
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:378
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:388
 msgid "Uploading Offer"
 msgstr "正在上传报价"
 
@@ -6894,11 +7325,11 @@ msgstr "正在上传报价"
 #~ msgid "Uploading offer {0} of {totalOffers} to {1}..."
 #~ msgstr ""
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:348
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:358
 msgid "Uploading offer {offerNumber} of {totalOffers} to {marketplaceName}..."
 msgstr "正在把第 {offerNumber} / {totalOffers} 个报价上传到 {marketplaceName}…"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:376
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:386
 msgid "Uploading Offers"
 msgstr "正在上传报价"
 
@@ -6935,11 +7366,11 @@ msgstr "需提供网址"
 #~ msgid "USD Value: "
 #~ msgstr ""
 
-#: src/pages/CreateWallet.tsx:210
+#: src/pages/CreateWallet.tsx:213
 msgid "Use 24 words"
 msgstr "使用24词"
 
-#: src/contexts/WalletConnectContext.tsx:480
+#: src/contexts/WalletConnectContext.tsx:713
 msgid "Use default"
 msgstr "使用默认值"
 
@@ -6964,7 +7395,7 @@ msgstr "使用最大可用余额"
 msgid "Use this address to receive {name}"
 msgstr "用此地址接收 {name}"
 
-#: src/pages/IssueToken.tsx:169
+#: src/pages/IssueToken.tsx:204
 msgid "Use this wallet's change address as the token's revocation address."
 msgstr "使用此钱包的找零地址作为该代币的撤销地址。"
 
@@ -6972,7 +7403,7 @@ msgstr "使用此钱包的找零地址作为该代币的撤销地址。"
 msgid "Used by {walletName}"
 msgstr "被 {walletName} 使用"
 
-#: src/pages/settings/WalletSettings.tsx:226
+#: src/pages/settings/WalletSettings.tsx:228
 msgid "Using the default network ({defaultNetwork})"
 msgstr "使用默认网络（{defaultNetwork}）"
 
@@ -6980,7 +7411,7 @@ msgstr "使用默认网络（{defaultNetwork}）"
 msgid "UTF-8 string"
 msgstr "UTF-8 字符串"
 
-#: src/pages/settings/WalletSettings.tsx:743
+#: src/pages/settings/WalletSettings.tsx:754
 msgid "Vacuum Duration"
 msgstr "压缩耗时"
 
@@ -6997,7 +7428,7 @@ msgid "Verification failed"
 msgstr "验证失败"
 
 #: src/components/AddressHandles.tsx:54
-#: src/components/ConfirmationDialog.tsx:288
+#: src/components/ConfirmationDialog.tsx:295
 msgid "Verified"
 msgstr "已验证"
 
@@ -7005,7 +7436,7 @@ msgstr "已验证"
 msgid "Verified against the blockchain within the last day. It's verified again whenever you send to it."
 msgstr "在过去一天内已对照区块链验证。每次向其发送时都会重新验证。"
 
-#: src/components/ConfirmationDialog.tsx:284
+#: src/components/ConfirmationDialog.tsx:291
 #: src/components/contacts/ContactStatusBadge.tsx:30
 msgid "Verified recently"
 msgstr "最近已验证"
@@ -7056,7 +7487,7 @@ msgid "View and manage the peers you're connected to"
 msgstr "查看并管理已连接的节点"
 
 #: src/components/TokenColumns.tsx:70
-#~ msgid "View Chik token details"
+#~ msgid "View Chia token details"
 #~ msgstr ""
 
 #: src/components/AssetCoin.tsx:29
@@ -7086,7 +7517,7 @@ msgstr "查看元数据"
 #: src/components/dialogs/ViewOfferDialog.tsx:47
 #: src/pages/Nft.tsx:494
 #: src/pages/Nft.tsx:615
-#: src/pages/Offers.tsx:207
+#: src/pages/Offers.tsx:213
 msgid "View Offer"
 msgstr "查看报价"
 
@@ -7118,7 +7549,7 @@ msgid "View on Spacescan.io"
 msgstr "在 Spacescan.io 上查看"
 
 #: src/components/NftOptions.tsx:92
-#: src/components/OfferOptions.tsx:83
+#: src/components/OfferOptions.tsx:94
 #: src/components/OptionOptions.tsx:129
 #: src/components/OptionOptions.tsx:130
 #: src/components/TokenOptions.tsx:133
@@ -7148,15 +7579,15 @@ msgstr "查看版本发布"
 #~ msgid "View Unknown CAT token details"
 #~ msgstr ""
 
-#: src/pages/settings/WalletSettings.tsx:727
+#: src/pages/settings/WalletSettings.tsx:738
 msgid "WAL Checkpoint Duration"
 msgstr "WAL 检查点耗时"
 
-#: src/pages/settings/WalletSettings.tsx:561
+#: src/pages/settings/WalletSettings.tsx:572
 msgid "WAL Pages"
 msgstr "WAL 页数"
 
-#: src/pages/settings/WalletSettings.tsx:735
+#: src/pages/settings/WalletSettings.tsx:746
 msgid "WAL Pages Checkpointed"
 msgstr "已检查点 WAL 页数"
 
@@ -7166,13 +7597,22 @@ msgstr "已检查点 WAL 页数"
 #: src/components/WalletSwitcher.tsx:261
 #: src/components/WalletSwitcher.tsx:336
 #: src/components/WalletSwitcher.tsx:371
-#: src/pages/Login.tsx:240
+#: src/contexts/WalletConnectContext.tsx:1677
+#: src/pages/Login.tsx:241
 #: src/pages/Settings.tsx:110
 #: src/pages/Settings.tsx:159
 msgid "Wallet"
 msgstr "钱包"
 
-#: src/components/WalletCard.tsx:516
+#: src/components/WalletCard.tsx:129
+msgid "Wallet deleted from this device"
+msgstr ""
+
+#: src/components/WalletCard.tsx:125
+msgid "Wallet deleted, but some local offer or handle data could not be cleared."
+msgstr ""
+
+#: src/components/WalletCard.tsx:567
 msgid "Wallet Details"
 msgstr "钱包详情"
 
@@ -7181,7 +7621,7 @@ msgstr "钱包详情"
 #~ msgstr ""
 
 #: src/components/ImportWatchWalletForm.tsx:92
-#: src/pages/CreateWallet.tsx:180
+#: src/pages/CreateWallet.tsx:183
 #: src/pages/ImportWallet.tsx:173
 msgid "Wallet Emoji (Optional)"
 msgstr "钱包表情（可选）"
@@ -7198,12 +7638,16 @@ msgid "Wallet Key"
 msgstr "钱包密钥"
 
 #: src/components/ImportWatchWalletForm.tsx:76
-#: src/components/WalletCard.tsx:475
-#: src/pages/CreateWallet.tsx:163
+#: src/components/WalletCard.tsx:526
+#: src/pages/CreateWallet.tsx:166
 #: src/pages/ImportWallet.tsx:157
-#: src/pages/settings/WalletSettings.tsx:166
+#: src/pages/settings/WalletSettings.tsx:168
 msgid "Wallet Name"
 msgstr "钱包名称"
+
+#: src/components/WalletCard.tsx:296
+msgid "Wallet options for {name}"
+msgstr ""
 
 #: src/pages/Settings.tsx:102
 #: src/pages/settings/ConnectionSettings.tsx:49
@@ -7214,9 +7658,21 @@ msgstr "WalletConnect"
 msgid "WalletConnect and RPC server"
 msgstr "WalletConnect 与 RPC 服务器"
 
+#: src/contexts/WalletConnectContext.tsx:1667
+msgid "WalletConnect couldn't verify this address, so the site may not be what it says."
+msgstr ""
+
+#: src/contexts/WalletConnectContext.tsx:1639
+msgid "WalletConnect reports this site as a scam."
+msgstr ""
+
 #: src/pages/settings/ConnectionSettings.tsx:86
 msgid "WalletConnect URI"
 msgstr "WalletConnect 链接"
+
+#: src/contexts/WalletConnectContext.tsx:1663
+msgid "WalletConnect verified this address."
+msgstr ""
 
 #: src/pages/Login.tsx:126
 msgid "Wallets"
@@ -7232,7 +7688,7 @@ msgstr "警告"
 msgid "Warning: This is a one-sided offer. You are not requesting anything in return."
 msgstr "警告：这是单边报价，你没有请求任何回馈。"
 
-#: src/components/WalletCard.tsx:367
+#: src/components/WalletCard.tsx:402
 msgid "Watch"
 msgstr "观察"
 
@@ -7248,7 +7704,7 @@ msgstr "观察钱包"
 msgid "Watch-only wallet — these addresses can't be spent from here"
 msgstr "观察钱包——这些地址无法从此处花费"
 
-#: src/components/WalletCard.tsx:541
+#: src/components/WalletCard.tsx:592
 #: src/components/WatchedAddressesCard.tsx:79
 msgid "Watched Addresses"
 msgstr "已观察地址"
@@ -7261,11 +7717,11 @@ msgstr "已观察地址"
 #~ msgid "Whether to skip syncing older blocks"
 #~ msgstr ""
 
-#: src/pages/CreateWallet.tsx:213
+#: src/pages/CreateWallet.tsx:216
 msgid "While 12 word mnemonics are sufficiently hard to crack, you can choose to use 24 instead to increase security."
 msgstr "虽然12个助记词单词已经足够安全, 仍然可以选择使用24个单词来进一步增强安全性."
 
-#: src/components/Nav.tsx:197
+#: src/components/Nav.tsx:191
 msgid "with {syncedCoins} / {totalCoins} coins synced"
 msgstr "已同步 {syncedCoins} / {totalCoins} 个硬币"
 
@@ -7273,7 +7729,7 @@ msgstr "已同步 {syncedCoins} / {totalCoins} 个硬币"
 msgid "Within an hour"
 msgstr "一小时内"
 
-#: src/pages/MakeOffer.tsx:291
+#: src/pages/MakeOffer.tsx:400
 msgid "Without a split, the offer may lock up more of your balance than it needs."
 msgstr "如果不拆分，报价可能会占用超出所需的余额。"
 
@@ -7291,25 +7747,30 @@ msgstr "如果不拆分，报价可能会占用超出所需的余额。"
 msgid "XCHandles is not enabled in this build of Saga"
 msgstr "此版本的 Saga 未启用 XCHandles"
 
+#: src/walletconnect/commands/contacts.ts:47
+#: src/walletconnect/commands/xchandles.ts:43
+#~ msgid "XCHandles is not enabled in this build of Sage"
+#~ msgstr ""
+
 #: src/components/contacts/ResolvedHandlesView.tsx:102
 msgid "XCHandles isn't available on this network."
 msgstr "此网络不支持 XCHandles。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:224
+#: src/components/confirmations/TokenConfirmation.tsx:217
 msgid "Yes"
 msgstr "是"
 
 #: src/components/AdvancedTransactionSummary.tsx:333
-#: src/components/ConfirmationDialog.tsx:381
-#: src/components/ConfirmationDialog.tsx:515
+#: src/components/ConfirmationDialog.tsx:388
+#: src/components/ConfirmationDialog.tsx:522
 msgid "You"
 msgstr "我"
 
-#: src/components/confirmations/TokenConfirmation.tsx:133
+#: src/components/confirmations/TokenConfirmation.tsx:132
 msgid "You are about to claim coins from a v1 clawback. This will send the funds to your wallet, and the original sender will no longer be able to claw it back."
 msgstr "你即将从 v1 追回中领取硬币。资金将转入你的钱包，原发送方将无法再追回。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:104
+#: src/components/confirmations/TokenConfirmation.tsx:103
 msgid "You are about to claw back coins. This will return them to your wallet."
 msgstr "你即将追回硬币。它们将回到你的钱包。"
 
@@ -7321,7 +7782,7 @@ msgstr "你即将创建 <0>{numberOfOffers}</0> 个独立报价。每个报价�
 msgid "You are about to create <0>1</0> offer."
 msgstr "你即将创建 <0>1</0> 个报价。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:121
+#: src/components/confirmations/TokenConfirmation.tsx:120
 msgid "You are about to finalize the clawback transaction. This will send the funds to the original recipient (even if the recipient wallet does not support clawbacks)."
 msgstr "你即将完成追回交易。资金将发送给原收款方（即使该钱包不支持追回）。"
 
@@ -7341,7 +7802,7 @@ msgstr "你正在链上取消 {offerCount} 个报价。即使他人持有原始�
 msgid "You are canceling this offer on-chain. This will prevent it from being taken even if someone has the original offer file."
 msgstr "你正在链上取消此报价。即使他人持有原始报价文件，也无法成交。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:74
+#: src/components/confirmations/TokenConfirmation.tsx:73
 msgid "You are combining multiple coins into a single coin. This can help reduce the number of coins in your wallet."
 msgstr "你正在把多个硬币合并为一个硬币。这有助于减少钱包中的硬币数量。"
 
@@ -7349,7 +7810,11 @@ msgstr "你正在把多个硬币合并为一个硬币。这有助于减少钱包
 msgid "You are creating a new profile. This will generate a decentralized identifier (DID) that can be used to associate NFTs and other digital assets with your identity."
 msgstr "你正在创建新的个人资料。这会生成一个去中心化标识符（DID），可用于把 NFT 及其他数字资产与你的身份关联。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:86
+#: src/components/confirmations/TokenConfirmation.tsx:85
+#~ msgid "You are issuing a new token. This will create a CAT (Chia Asset Token) that can be sent to other users and traded on exchanges."
+#~ msgstr ""
+
+#: src/components/confirmations/TokenConfirmation.tsx:85
 msgid "You are issuing a new token. This will create a CAT (Chik Asset Token) that can be sent to other users and traded on exchanges."
 msgstr "你正在发行一个新代币。这会创建一个 CAT（Chik Asset Token），可以发送给其他用户并在交易所交易。"
 
@@ -7365,21 +7830,25 @@ msgstr "你提供"
 msgid "You Are Requesting"
 msgstr "你请求"
 
-#: src/components/confirmations/TokenConfirmation.tsx:58
+#: src/components/confirmations/TokenConfirmation.tsx:57
 msgid "You are splitting coins into multiple coins of equal value. This can help with parallel transactions and offer creation."
 msgstr "你正在把硬币拆分为多个等值硬币。这有助于并行交易和创建报价。"
 
-#: src/components/confirmations/TokenConfirmation.tsx:63
+#: src/components/confirmations/TokenConfirmation.tsx:62
 msgid "You are splitting coins into multiple coins of equal value. This can help with parallel transactions."
 msgstr "你正在把硬币拆分为多个等值硬币。这有助于并行交易。"
 
-#: src/pages/Offers.tsx:282
+#: src/pages/Offers.tsx:288
 msgid "You can also paste an offer using"
 msgstr "也可以粘贴报价通过"
 
 #: src/components/contacts/ContactDialog.tsx:152
 msgid "You can rename a contact or change its note. To use a different recipient, add a new contact."
 msgstr "你可以重命名联系人或修改其备注。若要使用其他收款方，请新建联系人。"
+
+#: src/components/WalletCard.tsx:458
+msgid "You can watch these addresses again later."
+msgstr ""
 
 #: src/pages/NftList.tsx:190
 msgid "You do not currently have any NFTs. Would you like to mint one?"
@@ -7397,7 +7866,7 @@ msgstr "尚未进行任何交易."
 msgid "You haven't saved any contacts yet. Contacts can be picked as recipients when you send."
 msgstr "你还没有保存任何联系人。发送时可以把联系人选为收款方。"
 
-#: src/pages/MakeOffer.tsx:140
+#: src/pages/MakeOffer.tsx:161
 msgid "You offer"
 msgstr "你提供"
 
@@ -7405,11 +7874,15 @@ msgstr "你提供"
 #~ msgid "You Pay"
 #~ msgstr ""
 
+#: src/pages/Offer.tsx:229
+msgid "You receive"
+msgstr ""
+
 #: src/pages/Swap.tsx:327
 #~ msgid "You Receive"
 #~ msgstr ""
 
-#: src/pages/MakeOffer.tsx:161
+#: src/pages/MakeOffer.tsx:182
 msgid "You request"
 msgstr "你请求"
 
@@ -7422,11 +7895,11 @@ msgstr "地址簿在此网络上的所有钱包间共享。"
 msgid "Your entire balance, minus the network fee"
 msgstr "全部余额，扣除网络手续费"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:413
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:423
 msgid "Your offer has been created and imported successfully and uploaded to the selected marketplaces. You will now be redirected to the offers page where you can view its details."
 msgstr "你的报价已成功创建并导入，且已上传到所选市场。即将跳转到报价页面，你可以在那里查看详情。"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:419
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:429
 msgid "Your offer has been created and imported successfully. You will now be redirected to the offers page where you can view its details."
 msgstr "你的报价已成功创建并导入。即将跳转到报价页面，你可以在那里查看详情。"
 
@@ -7434,13 +7907,17 @@ msgstr "你的报价已成功创建并导入。即将跳转到报价页面，你
 #~ msgid "Your offer has been created and imported successfully{0}. You will now be redirected to the offers page where you can view its details."
 #~ msgstr ""
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:324
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:334
 msgid "Your offer has been created, and its coins are being split to the exact amounts it offers. It shouldn't be shared until that is confirmed."
 msgstr "你的报价已创建，其硬币正在被拆分为报价的精确金额。在拆分确认前不要分享。"
 
-#: src/components/dialogs/OfferCreationProgressDialog.tsx:318
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:328
 msgid "Your offer has been created, and its coins are being split to the exact amounts it offers. It will be uploaded to the selected marketplaces once that is confirmed, and shouldn't be shared until then."
 msgstr "你的报价已创建，其硬币正在被拆分为报价的精确金额。确认后会将其上传到所选市场，在此之前不要分享。"
+
+#: src/components/dialogs/OfferCreationProgressDialog.tsx:302
+msgid "Your partial offer has been created, and its funds are being locked on chain. It can be filled once that transaction is confirmed, and shouldn't be shared until then."
+msgstr ""
 
 #: src/components/ThemeSelector.tsx:105
 msgid "Your Themes"

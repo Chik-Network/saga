@@ -10,7 +10,7 @@ use chik_wallet_sdk::{
 };
 use saga_api::{FeeTier, FeeTierName};
 use saga_config::InheritedNetwork;
-use saga_wallet::{PreSplitOffer, TakenOffer, coinset_client};
+use saga_wallet::{MadePartialOffer, PreSplitOffer, TakenOffer, coinset_client};
 use tokio::time::timeout;
 use tracing::warn;
 
@@ -82,6 +82,12 @@ impl PricedTransaction for TakenOffer {
             ]
             .concat(),
         )
+    }
+}
+
+impl PricedTransaction for MadePartialOffer {
+    fn priced_coin_spends(&self) -> Cow<'_, [CoinSpend]> {
+        Cow::Borrowed(&self.coin_spends)
     }
 }
 

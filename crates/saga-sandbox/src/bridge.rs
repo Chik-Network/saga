@@ -118,7 +118,7 @@ async fn invoke(
         // The commands run one at a time here, for simplicity, rather than concurrently like
         // the read-only ones do in the app.
         let mut saga = saga.write().await;
-        invoke_command(&mut saga, &command, args).await
+        Box::pin(invoke_command(&mut saga, &command, args)).await
     })
     .await;
 
@@ -202,11 +202,13 @@ async fn invoke_command(saga: &mut Saga, command: &str, args: Value) -> Result<V
                 _ => Value::Null,
             };
 
-            call_endpoint(saga, command, req).await.unwrap_or_else(|| {
-                Err(BridgeError::api(format!(
-                    "`{command}` isn't available in the sandbox"
-                )))
-            })
+            Box::pin(call_endpoint(saga, command, req))
+                .await
+                .unwrap_or_else(|| {
+                    Err(BridgeError::api(format!(
+                        "`{command}` isn't available in the sandbox"
+                    )))
+                })
         }
     }
 }
