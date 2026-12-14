@@ -123,7 +123,7 @@ msgstr "@{name}（{label}）以及另外 {count} 个别名。显示此地址的�
 
 #: src/components/selectors/NftPicker.tsx:67
 msgid "{count, plural, one {# NFT added} other {# NFTs added}}"
-msgstr ""
+msgstr "已添加 {count} 个 NFT"
 
 #: src/components/selectors/OptionPicker.tsx:54
 msgid "{count, plural, one {# option added} other {# options added}}"
@@ -131,7 +131,7 @@ msgstr "已添加 {count} 个期权"
 
 #: src/components/AddressContacts.tsx:74
 msgid "{count, plural, one {Contact: {name}, and # more contact. Show all contacts for this address} other {Contact: {name}, and # more contacts. Show all contacts for this address}}"
-msgstr ""
+msgstr "联系人：{name}，以及另外 {count} 个联系人。显示此地址的所有联系人"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:399
 msgid "{createdOfferCount} offers have been created and imported successfully and uploaded to the selected marketplaces. You will now be redirected to the offers page where you can view the details of each offer."
@@ -151,7 +151,7 @@ msgstr "已创建 {createdOfferCount} 个报价，其硬币正在被拆分为报
 
 #: src/components/ExpirationInput.tsx:211
 msgid "{days}d {hours}h {minutes}m from now"
-msgstr ""
+msgstr "{days} 天 {hours} 小时 {minutes} 分钟后"
 
 #: src/pages/DidList.tsx:95
 #~ msgid "{didsCount, plural, one {You do not currently have any DID profile. Would you like to create one?} other {You do not currently have any DID profiles. Would you like to create one?}}"
@@ -167,15 +167,15 @@ msgstr "每单位成本 {feeRateLabel} mojos"
 
 #: src/components/AddressItem.tsx:37
 msgid "{label} address section"
-msgstr ""
+msgstr "{label} 地址区域"
 
 #: src/components/AddressItem.tsx:57
 msgid "{label} copied to clipboard"
-msgstr ""
+msgstr "{label} 已复制到剪贴板"
 
 #: src/components/LabeledItem.tsx:44
 msgid "{label} section"
-msgstr ""
+msgstr "{label} 区域"
 
 #: src/components/LabeledItem.tsx:75
 #~ msgid "{label}: {0} (navigate within app)"
@@ -183,7 +183,7 @@ msgstr ""
 
 #: src/components/AddressItem.tsx:58
 msgid "{label}: {address} (click to copy)"
-msgstr ""
+msgstr "{label}：{address}（点击复制）"
 
 #: src/components/LabeledItem.tsx:75
 #~ msgid "{label}: {content} (navigate within app)"
@@ -191,15 +191,15 @@ msgstr ""
 
 #: src/components/LabeledItem.tsx:62
 msgid "{label}: {content} (opens in external application)"
-msgstr ""
+msgstr "{label}：{content}（在外部应用中打开）"
 
 #: src/components/LabeledItem.tsx:76
 msgid "{label}: {contentText} (navigate within app)"
-msgstr ""
+msgstr "{label}：{contentText}（在应用内跳转）"
 
 #: src/components/MarketplaceCard.tsx:106
 msgid "{marketplaceName} link"
-msgstr ""
+msgstr "{marketplaceName} 链接"
 
 #: src/components/confirmations/TokenConfirmation.tsx:314
 msgid "{outputCount} coins"
@@ -353,7 +353,7 @@ msgstr "@{handle} 有一笔待处理的转移，卖家可能在交易后收回�
 
 #: src/components/WatchedAddressesCard.tsx:109
 msgid "A watch wallet needs at least one address"
-msgstr ""
+msgstr "观察钱包至少需要一个地址"
 
 #: src/pages/ImportWallet.tsx:119
 msgid "A watch-only wallet shows the balances, assets and history of addresses, but can't spend from them."
@@ -365,11 +365,11 @@ msgstr "关于"
 
 #: src/lib/fees.ts:75
 msgid "About 5 minutes"
-msgstr ""
+msgstr "约 5 分钟"
 
 #: src/lib/fees.ts:73
 msgid "About a minute"
-msgstr ""
+msgstr "约 1 分钟"
 
 #: src/pages/Themes.tsx:169
 msgid "Accent"
@@ -387,7 +387,7 @@ msgstr "{name} 的操作"
 
 #: src/components/MultiSelectActions.tsx:187
 msgid "Actions for {selectedCount} selected NFTs"
-msgstr ""
+msgstr "已选 {selectedCount} 个 NFT 的操作"
 
 #: src/components/OffersMultiSelectActions.tsx:72
 msgid "Actions for {selectedCount} selected offers"
@@ -395,7 +395,7 @@ msgstr "已选 {selectedCount} 个报价的操作"
 
 #: src/pages/NftList.tsx:227
 msgid "Actions for selected NFTs"
-msgstr ""
+msgstr "已选 NFT 的操作"
 
 #: src/components/OfferOptions.tsx:68
 #: src/components/OfferStatusBadge.tsx:16
@@ -424,11 +424,11 @@ msgstr "将 {optionName} 加入报价"
 
 #: src/components/MultiSelectActions.tsx:277
 msgid "Add {selectedCount} selected NFTs to offer"
-msgstr ""
+msgstr "将已选的 {selectedCount} 个 NFT 加入报价"
 
 #: src/components/dialogs/AddKeyDialog.tsx:62
 msgid "Add a key to the keychain without creating a wallet for it. A mnemonic or secret key is stored along with its public key. To use a key as a wallet, import it as a wallet instead."
-msgstr ""
+msgstr "向钥匙串添加密钥而不为其创建钱包。助记词或私钥会与其公钥一同保存。若要把密钥当作钱包使用，请改为按钱包导入。"
 
 #: src/components/NftGroupCard.tsx:488
 #: src/components/NftGroupCard.tsx:491
@@ -447,7 +447,7 @@ msgstr "添加联系人"
 
 #: src/components/dialogs/AddKeyDialog.tsx:59
 msgid "Add Key"
-msgstr ""
+msgstr "添加密钥"
 
 #: src/pages/PeerList.tsx:333
 #~ msgid "Add new peer"
@@ -503,7 +503,7 @@ msgstr "为 NFT 添加链接"
 
 #: src/components/selectors/TokenPicker.tsx:217
 msgid "Added"
-msgstr ""
+msgstr "已添加"
 
 #: src/components/MultiSelectActions.tsx:269
 #: src/components/NftGroupCard.tsx:470
@@ -531,7 +531,7 @@ msgstr "地址"
 
 #: src/components/WatchedAddressesCard.tsx:97
 msgid "Address {position}"
-msgstr ""
+msgstr "地址 {position}"
 
 #: src/pages/Settings.tsx:648
 #~ msgid "Address Batch Size"
@@ -591,11 +591,11 @@ msgstr "地址"
 
 #: src/components/WatchedAddressesCard.tsx:124
 msgid "Addresses to watch"
-msgstr ""
+msgstr "要观察的地址"
 
 #: src/components/WatchedAddressesCard.tsx:123
 msgid "Addresses to watch, separated by spaces, commas or new lines"
-msgstr ""
+msgstr "要观察的地址，用空格、逗号或换行分隔"
 
 #: src/pages/Settings.tsx:159
 #~ msgid "Advanced"
@@ -655,7 +655,7 @@ msgstr "金额"
 
 #: src/components/TransactionColumns.tsx:170
 msgid "Amount copied to clipboard"
-msgstr ""
+msgstr "金额已复制到剪贴板"
 
 #: src/components/Assets.tsx:148
 msgid "Amount includes"
@@ -663,7 +663,7 @@ msgstr "金额包括"
 
 #: src/components/StartupError.tsx:53
 msgid "An error occurred while loading your wallet data. Resolve the problem below, then reopen Saga."
-msgstr ""
+msgstr "加载钱包数据时出错。请先解决下方问题，然后重新打开 Saga。"
 
 #: src/components/OfferHandleNftWarning.tsx:85
 msgid "An NFT in this offer is named @{handle}, but the XCHandles registry doesn't list it as the owner of that handle. Buying it won't give you the handle."
@@ -675,7 +675,7 @@ msgstr "分析耗时"
 
 #: src/components/StartupError.tsx:48
 msgid "Another instance of Saga is already using this wallet data. Close this one and use the other instance instead."
-msgstr ""
+msgstr "另一个 Saga 实例正在使用此钱包数据。请关闭当前实例，改用另一个实例。"
 
 #: src/components/OfferOptions.tsx:111
 msgid "Any side"
@@ -711,7 +711,7 @@ msgstr "应用"
 
 #: src/components/ThemeCard.tsx:205
 msgid "Are you sure you want to delete the theme \"{themeName}\"?"
-msgstr ""
+msgstr "确定要删除主题“{themeName}”吗？"
 
 #: src/pages/settings/SecuritySettings.tsx:236
 msgid "Are you sure you want to delete this key? Its secret key will be removed from this device, so make sure you have a backup. This cannot be undone."
@@ -752,7 +752,7 @@ msgstr "在 Saga 启动时以及每隔几小时向 GitHub 查询最新版本。"
 
 #: src/components/TokenListView.tsx:23
 msgid "asset"
-msgstr ""
+msgstr "个资产"
 
 #: src/components/TokenCard.tsx:187
 #: src/components/TokenColumns.tsx:169
@@ -783,7 +783,7 @@ msgstr "资产 ID 已复制到剪贴板"
 
 #: src/components/TokenListView.tsx:24
 msgid "assets"
-msgstr ""
+msgstr "个资产"
 
 #: src/pages/TokenList.tsx:174
 msgid "Assets"
@@ -966,7 +966,7 @@ msgstr "销毁 {nftName}"
 
 #: src/components/MultiSelectActions.tsx:229
 msgid "Burn {selectedCount} selected NFTs"
-msgstr ""
+msgstr "销毁已选的 {selectedCount} 个 NFT"
 
 #: src/pages/DidList.tsx:449
 msgid "Burn DID"
@@ -1258,7 +1258,7 @@ msgstr "清除搜索"
 
 #: src/components/MultiSelectActionBar.tsx:87
 msgid "Clear selection"
-msgstr ""
+msgstr "清除选择"
 
 #: src/components/ClawbackCoinsCard.tsx:401
 #: src/components/MultiSelectActionBar.tsx:91
@@ -1273,7 +1273,7 @@ msgstr "点击此处前往报价。"
 
 #: src/components/UpdateToast.tsx:21
 msgid "Click to view the release."
-msgstr ""
+msgstr "点击查看版本发布。"
 
 #: src/pages/settings/WalletSettings.tsx:754
 msgid "Close"
@@ -1322,7 +1322,7 @@ msgstr "个硬币"
 
 #: src/components/WatchedAddressesCard.tsx:82
 msgid "Coins and assets at these addresses show up in this wallet. Adding or removing an address doesn't require a resync."
-msgstr ""
+msgstr "这些地址上的硬币与资产会显示在此钱包中。增删地址无需重新同步。"
 
 #: src/pages/PeerList.tsx:577
 msgid "Coins Synced"
@@ -1346,7 +1346,7 @@ msgstr "冷钱包"
 
 #: src/components/ReadOnlyButton.tsx:49
 msgid "Cold wallets cannot sign offers"
-msgstr ""
+msgstr "冷钱包无法签名报价"
 
 #: src/components/ConfirmationDialog.tsx:668
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:312
@@ -1393,7 +1393,7 @@ msgstr "合集预览"
 
 #: src/components/NftPageTitle.tsx:38
 msgid "Collections"
-msgstr ""
+msgstr "合集"
 
 #: src/pages/Themes.tsx:152
 msgid "Colors"
@@ -1525,15 +1525,15 @@ msgstr "联系人名称"
 
 #: src/components/AddressContacts.tsx:71
 msgid "Contact: {name}"
-msgstr ""
+msgstr "联系人：{name}"
 
 #: src/components/AddressContacts.tsx:78
 msgid "Contact: {name}. Show contact details"
-msgstr ""
+msgstr "联系人：{name}。显示联系人详情"
 
 #: src/components/contacts/ContactPicker.tsx:287
 msgid "Contact: <0>{name}</0>"
-msgstr ""
+msgstr "联系人：<0>{name}</0>"
 
 #: src/components/contacts/ContactPicker.tsx:167
 #: src/components/contacts/ContactPicker.tsx:186
@@ -1548,7 +1548,7 @@ msgstr "联系人已导出"
 
 #: src/components/HandleChangeDialog.tsx:98
 msgid "Continue"
-msgstr ""
+msgstr "继续"
 
 #: src/pages/Option.tsx:186
 msgid "Contract Details"
@@ -1570,7 +1570,7 @@ msgstr "已复制"
 #: src/components/CopyButton.tsx:37
 #: src/components/QRCodeDialog.tsx:70
 msgid "Copied!"
-msgstr ""
+msgstr "已复制！"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:306
 #: src/components/OfferRowCard.tsx:74
@@ -1588,16 +1588,16 @@ msgstr "复制 {cardName} 的 ID"
 
 #: src/components/CopyBox.tsx:123
 msgid "Copy {copyValue}"
-msgstr ""
+msgstr "复制 {copyValue}"
 
 #: src/components/AddressItem.tsx:55
 msgid "Copy {label}: {address}"
-msgstr ""
+msgstr "复制 {label}：{address}"
 
 #: src/components/CopyButton.tsx:36
 #: src/components/CopyButton.tsx:37
 msgid "Copy {value}"
-msgstr ""
+msgstr "复制 {value}"
 
 #: src/components/contacts/ContactsView.tsx:564
 #: src/components/contacts/ResolvedHandlesView.tsx:225
@@ -1615,7 +1615,7 @@ msgstr "复制地址"
 
 #: src/components/TransactionColumns.tsx:174
 msgid "Copy Amount"
-msgstr ""
+msgstr "复制金额"
 
 #: src/components/TokenColumns.tsx:195
 #: src/components/TokenGridView.tsx:85
@@ -1646,7 +1646,7 @@ msgstr "复制 JSON"
 
 #: src/components/MarketplaceCard.tsx:173
 msgid "Copy marketplace link"
-msgstr ""
+msgstr "复制市场链接"
 
 #: src/components/NftCard.tsx:590
 msgid "Copy NFT ID to clipboard"
@@ -1686,7 +1686,7 @@ msgstr "创建期权？"
 
 #: src/pages/NftList.tsx:148
 msgid "Create new NFT"
-msgstr ""
+msgstr "创建新 NFT"
 
 #: src/pages/MakeOffer.tsx:336
 #: src/pages/Offers.tsx:202
@@ -1801,7 +1801,7 @@ msgstr "数据哈希"
 
 #: src/components/ui/table.tsx:22
 msgid "Data table"
-msgstr ""
+msgstr "数据表"
 
 #: src/pages/Nft.tsx:658
 msgid "Data URIs"
@@ -1821,7 +1821,7 @@ msgstr "数据库维护完成"
 
 #: src/components/dialogs/MigrationDialog.tsx:35
 msgid "Database Migration Required"
-msgstr ""
+msgstr "需要迁移数据库"
 
 #: src/pages/settings/WalletSettings.tsx:695
 msgid "Database optimization has completed successfully."
@@ -1837,7 +1837,7 @@ msgstr "数据库统计"
 
 #: src/components/ExpirationInput.tsx:136
 msgid "Date & time"
-msgstr ""
+msgstr "日期与时间"
 
 #: src/components/ExpirationInput.tsx:144
 #: src/pages/settings/TransactionSettings.tsx:123
@@ -1877,7 +1877,7 @@ msgstr "默认报价有效期"
 
 #: src/components/ThemeSelector.tsx:85
 msgid "Default Themes"
-msgstr ""
+msgstr "默认主题"
 
 #: src/pages/settings/TransactionSettings.tsx:90
 msgid "Defaults"
@@ -1914,7 +1914,7 @@ msgstr "删除 {selectedPeersCount}"
 
 #: src/components/dialogs/ResyncDialog.tsx:83
 msgid "Delete all cached data"
-msgstr ""
+msgstr "删除所有缓存数据"
 
 #: src/pages/Offers.tsx:357
 #~ msgid "Delete All Filtered Offers"
@@ -1926,7 +1926,7 @@ msgstr "删除硬币数据并从网络重新下载"
 
 #: src/components/dialogs/ResyncDialog.tsx:59
 msgid "Delete coin data"
-msgstr ""
+msgstr "删除硬币数据"
 
 #: src/components/contacts/ContactsView.tsx:423
 msgid "Delete Contact"
@@ -1954,7 +1954,7 @@ msgstr "删除已保存报价"
 
 #: src/components/ThemeCard.tsx:202
 msgid "Delete Theme"
-msgstr ""
+msgstr "删除主题"
 
 #: src/components/ThemeCard.tsx:104
 #: src/components/ThemeCard.tsx:105
@@ -1968,7 +1968,7 @@ msgstr ""
 #: src/components/ThemeCard.tsx:164
 #: src/components/ThemeCard.tsx:165
 msgid "Delete theme {themeName}"
-msgstr ""
+msgstr "删除主题 {themeName}"
 
 #: src/pages/Login.tsx:533
 #~ msgid "Delete unhardened addresses"
@@ -1980,7 +1980,7 @@ msgstr "已删除 {name}"
 
 #: src/components/ThemeCard.tsx:223
 msgid "Deleting..."
-msgstr ""
+msgstr "正在删除…"
 
 #: src/pages/settings/NetworkSettings.tsx:184
 #: src/pages/settings/WalletSettings.tsx:424
@@ -2097,7 +2097,7 @@ msgstr "正在下载 {checkedFiles} / {totalFiles}"
 
 #: src/components/ExpirationInput.tsx:133
 msgid "Duration"
-msgstr ""
+msgstr "时长"
 
 #: src/components/dialogs/SignMessageDialog.tsx:178
 #: src/pages/Send.tsx:527
@@ -2110,7 +2110,7 @@ msgstr "每个 NFT 单独创建一个报价，所请求的资产相同。"
 
 #: src/lib/fees.ts:65
 msgid "Economy"
-msgstr ""
+msgstr "经济"
 
 #: src/components/contacts/ContactsView.tsx:536
 #: src/components/TokenCard.tsx:173
@@ -2128,7 +2128,7 @@ msgstr "编辑 NFT 个人资料"
 
 #: src/components/MultiSelectActions.tsx:364
 msgid "Edit NFT Profile"
-msgstr ""
+msgstr "编辑 NFT 个人资料"
 
 #: src/components/NftCard.tsx:460
 msgid "Edit profile"
@@ -2143,7 +2143,7 @@ msgstr "编辑个人资料"
 
 #: src/components/MultiSelectActions.tsx:214
 msgid "Edit profile for {selectedCount} selected NFTs"
-msgstr ""
+msgstr "为已选的 {selectedCount} 个 NFT 编辑个人资料"
 
 #: src/components/TokenCard.tsx:238
 msgid "Edit Token Details"
@@ -2151,7 +2151,7 @@ msgstr "编辑代币详情"
 
 #: src/components/AmountCell.tsx:31
 msgid "Edited"
-msgstr ""
+msgstr "已编辑"
 
 #: src/pages/Nft.tsx:285
 msgid "Edition"
@@ -2163,15 +2163,15 @@ msgstr "版本"
 
 #: src/pages/MintNft.tsx:352
 msgid "Edition Count"
-msgstr ""
+msgstr "版本数量"
 
 #: src/pages/MintNft.tsx:377
 msgid "Edition Start"
-msgstr ""
+msgstr "起始版本"
 
 #: src/pages/MintNft.tsx:400
 msgid "Edition Total"
-msgstr ""
+msgstr "版本总数"
 
 #: src/pages/settings/WalletSettings.tsx:197
 msgid "Emoji"
@@ -2192,11 +2192,11 @@ msgstr "输入自定义手续费"
 
 #: src/components/dialogs/AddKeyDialog.tsx:82
 msgid "Enter a mnemonic, secret key or public key"
-msgstr ""
+msgstr "输入助记词、私钥或公钥"
 
 #: src/lib/fees.ts:157
 msgid "Enter a valid fee rate"
-msgstr ""
+msgstr "输入有效的手续费率"
 
 #: src/components/contacts/ContactDialog.tsx:207
 #: src/components/dialogs/SignMessageDialog.tsx:143
@@ -2239,7 +2239,7 @@ msgstr "请输入以逗号分隔的网址"
 
 #: src/pages/MintNft.tsx:357
 msgid "Enter count"
-msgstr ""
+msgstr "输入数量"
 
 #: src/pages/settings/WalletSettings.tsx:616
 msgid "Enter derivation index"
@@ -2303,7 +2303,7 @@ msgstr "输入百分比"
 
 #: src/pages/MintNft.tsx:382
 msgid "Enter start"
-msgstr ""
+msgstr "输入起始值"
 
 #: src/pages/PeerList.tsx:336
 #~ msgid "Enter the IP address of the peer you want to connect to."
@@ -2327,7 +2327,7 @@ msgstr "输入此钱包的新显示名称."
 
 #: src/pages/MintNft.tsx:405
 msgid "Enter total (defaults to count)"
-msgstr ""
+msgstr "输入总数（默认与数量相同）"
 
 #: src/components/NftCard.tsx:651
 msgid "Enter URL"
@@ -2351,11 +2351,11 @@ msgstr "加载主题出错"
 
 #: src/components/ThemeSelector.tsx:27
 msgid "Error loading themes: {error}"
-msgstr ""
+msgstr "加载主题出错：{error}"
 
 #: src/components/contacts/ResolvedHandlesView.tsx:112
 msgid "Every handle resolved on this network, in any of your wallets, as it was last verified. Handles are verified again whenever you send to them."
-msgstr ""
+msgstr "此网络上所有钱包中已解析的别名，均按上次验证时的状态显示。每次向别名发送时都会重新验证。"
 
 #: src/components/OptionCard.tsx:87
 #: src/components/OptionColumns.tsx:199
@@ -2399,11 +2399,11 @@ msgstr "有效期"
 
 #: src/lib/expiration.ts:67
 msgid "Expiration duration cannot be negative"
-msgstr ""
+msgstr "有效期不能为负数"
 
 #: src/lib/expiration.ts:75
 msgid "Expiration is too far in the future"
-msgstr ""
+msgstr "有效期过于久远"
 
 #: src/hooks/useOfferProcessor.ts:58
 #: src/pages/MakeOffer.tsx:48
@@ -2412,7 +2412,7 @@ msgstr ""
 
 #: src/lib/expiration.ts:78
 msgid "Expiration must be in the future"
-msgstr ""
+msgstr "有效期必须在将来"
 
 #: src/components/contacts/ContactStatusBadge.tsx:40
 #: src/components/OfferOptions.tsx:71
@@ -2425,7 +2425,7 @@ msgstr "已过期"
 
 #: src/components/Assets.tsx:225
 msgid "Expired at:"
-msgstr ""
+msgstr "过期于："
 
 #: src/components/OfferCard.tsx:169
 #: src/pages/Option.tsx:163
@@ -2434,7 +2434,7 @@ msgstr "到期时间"
 
 #: src/components/ExpirationInput.tsx:39
 msgid "Expires {date}"
-msgstr ""
+msgstr "到期 {date}"
 
 #: src/components/OfferTileCard.tsx:180
 msgid "Expires at block {height}"
@@ -2442,7 +2442,7 @@ msgstr "在区块 {height} 到期"
 
 #: src/components/Assets.tsx:226
 msgid "Expires:"
-msgstr ""
+msgstr "到期时间："
 
 #: src/pages/MakeOffer.tsx:204
 #~ msgid "Expiring offer"
@@ -2505,7 +2505,7 @@ msgstr "复制地址到剪贴板失败"
 
 #: src/lib/exportNfts.ts:121
 msgid "Failed to export NFTs: {message}"
-msgstr ""
+msgstr "导出 NFT 失败：{message}"
 
 #: src/lib/exportOptions.ts:82
 #~ msgid "Failed to export options: {error}"
@@ -2521,7 +2521,7 @@ msgstr "导出期权失败：{message}"
 
 #: src/lib/exportTokens.ts:57
 msgid "Failed to export tokens: {message}"
-msgstr ""
+msgstr "导出代币失败：{message}"
 
 #: src/lib/exportTransactions.ts:123
 #~ msgid "Failed to export transactions: {error}"
@@ -2529,7 +2529,7 @@ msgstr ""
 
 #: src/lib/exportTransactions.ts:124
 msgid "Failed to export transactions: {message}"
-msgstr ""
+msgstr "导出交易失败：{message}"
 
 #: src/components/TokenColumns.tsx:190
 #: src/components/TokenCard.tsx:164
@@ -2551,11 +2551,11 @@ msgstr "无法将报价上传到 {marketplaceName}：{message}"
 
 #: src/lib/fees.ts:61
 msgid "Fast"
-msgstr ""
+msgstr "快速"
 
 #: src/components/ThemeSelector.tsx:65
 msgid "Featured Themes"
-msgstr ""
+msgstr "精选主题"
 
 #: src/components/AdvancedTransactionSummary.tsx:107
 #: src/components/ConfirmationDialog.tsx:476
@@ -2599,7 +2599,7 @@ msgstr "手续费、追回、有效期与冷钱包"
 
 #: src/lib/exportNfts.ts:51
 msgid "Fetching NFTs..."
-msgstr ""
+msgstr "正在获取 NFT…"
 
 #: src/pages/Offer.tsx:55
 msgid "Fetching offer details..."
@@ -2607,7 +2607,7 @@ msgstr "正在获取报价详情..."
 
 #: src/lib/exportTransactions.ts:30
 msgid "Fetching transactions..."
-msgstr ""
+msgstr "正在获取交易…"
 
 #: src/pages/PeerList.tsx:603
 msgid "Files Processed"
@@ -2645,7 +2645,7 @@ msgstr "完成追回详情"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:73
 msgid "Fingerprint"
-msgstr ""
+msgstr "指纹"
 
 #: src/pages/Addresses.tsx:143
 msgid "Fresh Address"
@@ -2657,7 +2657,7 @@ msgstr "前端"
 
 #: src/components/NftPageTitle.tsx:59
 msgid "Full title: {title}"
-msgstr ""
+msgstr "完整标题：{title}"
 
 #: src/pages/Settings.tsx:60
 msgid "General"
@@ -2741,7 +2741,7 @@ msgstr "分组选项：当前按 {groupMode} 分组"
 
 #: src/components/HandleChangeDialog.tsx:40
 msgid "Handle changed"
-msgstr ""
+msgstr "别名已变更"
 
 #: src/components/ConfirmationDialog.tsx:270
 msgid "Handles"
@@ -2875,7 +2875,7 @@ msgstr "日志的详细程度。反馈问题时更详细的信息更有帮助。
 
 #: src/components/HandleChangeDialog.tsx:85
 msgid "I want to send to the new addresses"
-msgstr ""
+msgstr "我要发送到新地址"
 
 #: src/pages/CollectionMetaData.tsx:194
 msgid "Icon for {collectionName}"
@@ -2928,15 +2928,15 @@ msgstr "正在导入"
 
 #: src/components/dialogs/MigrationDialog.tsx:39
 msgid "In order to proceed with the update, the address book and handle mappings shared by the wallets on this network will be reset, and the wallet will be fully resynced. You can add contacts and custom asset names again after if needed."
-msgstr ""
+msgstr "为继续此更新，此网络各钱包共享的地址簿与别名映射将被重置，钱包也会完整重新同步。之后如有需要，你可以重新添加联系人与自定义资产名称。"
 
 #: src/components/dialogs/MigrationDialog.tsx:46
 msgid "In order to proceed with the update, the wallet will be fully resynced. This means any imported offer files or custom asset names will be removed, but you can manually add them again after if needed."
-msgstr ""
+msgstr "为继续此更新，钱包将完整重新同步。这意味着已导入的报价文件与自定义资产名称会被移除，但之后如有需要可以手动重新添加。"
 
 #: src/components/dialogs/MigrationDialog.tsx:53
 msgid "In order to proceed with the update, the wallet will be fully resynced. This means custom asset names will be removed, but you can manually add them again after if needed."
-msgstr ""
+msgstr "为继续此更新，钱包将完整重新同步。这意味着自定义资产名称会被移除，但之后如有需要可以手动重新添加。"
 
 #: src/pages/Swap.tsx:318
 #~ msgid "Includes a 1% swap fee"
@@ -2972,7 +2972,7 @@ msgstr "输入框示例"
 
 #: src/components/contacts/ContactPicker.tsx:164
 msgid "Insert a recipient from your contacts"
-msgstr ""
+msgstr "从联系人中插入收款方"
 
 #: src/components/WalletAddressPicker.tsx:73
 msgid "Insert address from another wallet"
@@ -3000,7 +3000,7 @@ msgstr "地址或别名无效"
 #: src/components/TransferDialog.tsx:57
 #: src/pages/MintNft.tsx:69
 msgid "Invalid handle"
-msgstr ""
+msgstr "别名无效"
 
 #: src/components/ui/masked-input.tsx:41
 msgid "Invalid number {pastedText}"
@@ -3020,7 +3020,7 @@ msgstr "IP 地址"
 
 #: src/pages/TokenList.tsx:182
 msgid "Issue new token"
-msgstr ""
+msgstr "发行新代币"
 
 #: src/pages/IssueToken.tsx:72
 #: src/pages/IssueToken.tsx:203
@@ -3058,7 +3058,7 @@ msgstr "密钥操作"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:66
 msgid "Key Details"
-msgstr ""
+msgstr "密钥详情"
 
 #: src/pages/Settings.tsx:77
 #: src/pages/settings/SecuritySettings.tsx:138
@@ -3118,7 +3118,7 @@ msgstr "最近更新于区块高度 {updatedHeight}"
 
 #: src/components/contacts/ResolvedHandlesView.tsx:230
 msgid "Last verified {lastVerified}, at height {height}"
-msgstr ""
+msgstr "最近验证于 {lastVerified}，区块高度 {height}"
 
 #: src/components/contacts/ContactsView.tsx:571
 msgid "Last verified {lastVerified}, at height {verifiedHeight}"
@@ -3158,7 +3158,7 @@ msgstr "启动器 ID"
 #: src/components/confirmations/AddUrlConfirmation.tsx:56
 #: src/components/confirmations/NftConfirmation.tsx:129
 msgid "Launcher Id copied to clipboard"
-msgstr ""
+msgstr "启动器 ID 已复制到剪贴板"
 
 #: src/components/AssetCoin.tsx:113
 msgid "Launcher ID copied to clipboard"
@@ -3166,7 +3166,7 @@ msgstr "启动器 ID 已复制到剪贴板"
 
 #: src/components/TokenCard.tsx:221
 msgid "Learn more"
-msgstr ""
+msgstr "了解更多"
 
 #: src/pages/settings/TransactionSettings.tsx:265
 msgid "Let cold wallets build transactions and export the unsigned spend bundle to sign elsewhere"
@@ -3194,7 +3194,7 @@ msgstr "链接"
 
 #: src/components/MarketplaceCard.tsx:123
 msgid "Link copied to clipboard"
-msgstr ""
+msgstr "链接已复制到剪贴板"
 
 #: src/pages/settings/AppearanceSettings.tsx:27
 msgid "Lists"
@@ -3251,7 +3251,7 @@ msgstr "正在加载代币详情…"
 #: src/components/TransactionListView.tsx:188
 #: src/pages/Transactions.tsx:222
 msgid "Loading transactions..."
-msgstr ""
+msgstr "正在加载交易…"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:188
 #~ msgid "Loading XCH details..."
@@ -3263,7 +3263,7 @@ msgstr "正在加载…"
 
 #: src/components/selectors/MultiAssetPicker.tsx:168
 msgid "Loading…"
-msgstr ""
+msgstr "正在加载…"
 
 #: src/pages/Nft.tsx:593
 #: src/pages/Option.tsx:235
@@ -3449,7 +3449,7 @@ msgstr "铸造者 ID 已复制到剪贴板"
 
 #: src/components/NftPageTitle.tsx:42
 msgid "Minters"
-msgstr ""
+msgstr "铸造者"
 
 #: src/pages/MakeOffer.tsx:405
 #~ msgid "MintGarden Link"
@@ -3474,7 +3474,7 @@ msgstr "助记词"
 
 #: src/components/dialogs/AddKeyDialog.tsx:73
 msgid "Mnemonic or key"
-msgstr ""
+msgstr "助记词或密钥"
 
 #: src/components/ui/auto-fee-input.tsx:168
 msgid "mojos/cost"
@@ -3486,7 +3486,7 @@ msgstr "更多地址簿操作"
 
 #: src/components/TokenCard.tsx:166
 msgid "More options"
-msgstr ""
+msgstr "更多选项"
 
 #: src/components/selectors/AssetSelector.tsx:284
 msgid "More than your spendable balance"
@@ -3502,11 +3502,11 @@ msgstr "更多主题…"
 
 #: src/components/MutableNftBadge.tsx:38
 msgid "Mutable"
-msgstr ""
+msgstr "可变"
 
 #: src/components/MutableNftBadge.tsx:34
 msgid "Mutable NFT"
-msgstr ""
+msgstr "可变 NFT"
 
 #: src/pages/Addresses.tsx:124
 msgid "My Addresses"
@@ -3539,7 +3539,7 @@ msgstr "名称最多 64 个字符"
 
 #: src/components/TokenCard.tsx:251
 msgid "Name of this token"
-msgstr ""
+msgstr "此代币的名称"
 
 #: src/components/WalletCard.tsx:479
 msgid "Name of your wallet"
@@ -3559,11 +3559,11 @@ msgstr "名称、表情、网络覆盖与找零地址"
 
 #: src/components/LabeledItem.tsx:75
 msgid "Navigate to: {contentText}"
-msgstr ""
+msgstr "跳转到：{contentText}"
 
 #: src/components/MobileNavSheet.tsx:42
 msgid "Navigation menu"
-msgstr ""
+msgstr "导航菜单"
 
 #: src/components/contacts/ContactStatusBadge.tsx:36
 msgid "Needs verification"
@@ -3623,7 +3623,7 @@ msgstr "网络、节点与同步"
 
 #: src/components/HandleChangeDialog.tsx:68
 msgid "New address"
-msgstr ""
+msgstr "新地址"
 
 #: src/pages/MakeOffer.tsx:131
 msgid "New Offer"
@@ -3662,7 +3662,7 @@ msgstr "{nftName} 的 NFT 图像"
 
 #: src/pages/NftList.tsx:200
 msgid "NFT Collection"
-msgstr ""
+msgstr "NFT 合集"
 
 #: src/components/NftCard.tsx:394
 msgid "NFT details"
@@ -3678,7 +3678,7 @@ msgstr "已找到 NFT"
 
 #: src/components/NftCardList.tsx:175
 msgid "NFT Gallery"
-msgstr ""
+msgstr "NFT 画廊"
 
 #: src/components/selectors/AssetSelector.tsx:622
 msgid "NFT ID"
@@ -3725,7 +3725,7 @@ msgstr "NFT"
 
 #: src/lib/exportNfts.ts:115
 msgid "NFTs exported successfully"
-msgstr ""
+msgstr "NFT 导出成功"
 
 #: src/components/confirmations/TokenConfirmation.tsx:224
 msgid "No"
@@ -3755,7 +3755,7 @@ msgstr "无集合"
 #: src/components/NftPageTitle.tsx:25
 #: src/components/NftPageTitle.tsx:26
 msgid "No Collection"
-msgstr ""
+msgstr "无合集"
 
 #: src/pages/CollectionMetaData.tsx:153
 msgid "No Collection Found"
@@ -3763,7 +3763,7 @@ msgstr "未找到合集"
 
 #: src/components/contacts/ContactPicker.tsx:180
 msgid "No contacts found. You can add contacts on the Addresses page."
-msgstr ""
+msgstr "未找到联系人。你可以在“地址”页面添加联系人。"
 
 #: src/components/contacts/ContactsView.tsx:354
 msgid "No contacts match your search."
@@ -3789,7 +3789,7 @@ msgstr "不分组"
 
 #: src/components/contacts/ResolvedHandlesView.tsx:121
 msgid "No handles have been resolved yet. Enter an @handle as a recipient to resolve it."
-msgstr ""
+msgstr "还没有已解析的别名。把 @别名 作为收款方输入即可解析。"
 
 #: src/pages/CollectionMetaData.tsx:298
 #~ msgid "No Icon"
@@ -3797,7 +3797,7 @@ msgstr ""
 
 #: src/components/selectors/SearchableSelect.tsx:113
 msgid "No items found."
-msgstr ""
+msgstr "未找到项目。"
 
 #: src/pages/settings/AboutSettings.tsx:455
 msgid "No matching log entries found"
@@ -3805,11 +3805,11 @@ msgstr "未找到匹配的日志条目"
 
 #: src/components/selectors/NftPicker.tsx:65
 msgid "No NFTs found."
-msgstr ""
+msgstr "未找到 NFT。"
 
 #: src/pages/NftList.tsx:182
 msgid "No NFTs match your search."
-msgstr ""
+msgstr "没有符合搜索的 NFT。"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:331
 msgid "No NFTs offered or details unavailable."
@@ -3821,7 +3821,7 @@ msgstr "未请求 NFT，或详情不可用。"
 
 #: src/lib/exportNfts.ts:56
 msgid "No NFTs to export"
-msgstr ""
+msgstr "没有可导出的 NFT"
 
 #: src/pages/Offers.tsx:315
 msgid "No offers match your filters."
@@ -3842,7 +3842,7 @@ msgstr "没有可导出的期权"
 
 #: src/hooks/useScannerOrClipboard.ts:42
 msgid "No QR code found in that image."
-msgstr ""
+msgstr "该图片中未找到二维码。"
 
 #: src/components/ui/data-table.tsx:173
 msgid "No results."
@@ -3855,15 +3855,15 @@ msgstr "无可用主题"
 
 #: src/components/selectors/TokenSelector.tsx:162
 msgid "No tokens found."
-msgstr ""
+msgstr "未找到代币。"
 
 #: src/components/selectors/TokenPicker.tsx:144
 msgid "No tokens match. Paste an asset ID to request any CAT."
-msgstr ""
+msgstr "没有匹配的代币。粘贴资产 ID 即可请求任意 CAT。"
 
 #: src/lib/exportTokens.ts:13
 msgid "No tokens to export"
-msgstr ""
+msgstr "没有可导出的代币"
 
 #: src/pages/Settings.tsx:184
 #~ msgid "No Wallet Connected"
@@ -3896,7 +3896,7 @@ msgstr "规范化个人资料"
 
 #: src/components/ReadOnlyButton.tsx:51
 msgid "Not available for read-only wallets"
-msgstr ""
+msgstr "只读钱包不可用"
 
 #: src/pages/MakeOffer.tsx:284
 msgid "Not available when each NFT gets its own offer."
@@ -3908,7 +3908,7 @@ msgstr "余额不足以支付手续费"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:101
 msgid "Not stored. Only the public key is in the keychain."
-msgstr ""
+msgstr "未保存。钥匙串中只有公钥。"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:84
 #: src/pages/settings/SecuritySettings.tsx:168
@@ -4044,7 +4044,7 @@ msgstr "请求此 NFT 的报价"
 
 #: src/components/dialogs/MigrationDialog.tsx:66
 msgid "OK"
-msgstr ""
+msgstr "确定"
 
 #: src/pages/settings/WalletSettings.tsx:447
 msgid "On"
@@ -4084,11 +4084,11 @@ msgstr "打开操作菜单"
 
 #: src/components/AddressContacts.tsx:129
 msgid "Open Contacts"
-msgstr ""
+msgstr "打开联系人"
 
 #: src/components/LabeledItem.tsx:61
 msgid "Open external link: {content}"
-msgstr ""
+msgstr "打开外部链接：{content}"
 
 #: src/components/OptionColumns.tsx:187
 #: src/components/TokenColumns.tsx:141
