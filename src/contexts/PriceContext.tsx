@@ -10,6 +10,9 @@ import {
   useState,
 } from 'react';
 
+// Reported once per session: the refresh loop would otherwise repeat it every few seconds.
+let warnedMissingListing = false;
+
 // Add an interface for the price data structure
 interface CatPriceData {
   lastPrice: number | null;
@@ -119,7 +122,14 @@ export function PriceProvider({ children }: { children: ReactNode }) {
         if (newPrice && newPrice >= 0) {
           setXchFiatPrice(newPrice);
         } else {
-          console.warn('Invalid XCH price received:', newPrice);
+          // Chik is not listed on CoinGecko, so this is expected rather than a failure worth
+          // reporting on every refresh. Say it once and keep the previous value.
+          if (!warnedMissingListing) {
+            warnedMissingListing = true;
+            console.warn(
+              'No CoinGecko listing for "chik", so fiat prices stay unavailable.',
+            );
+          }
           // Don't update the price if it's invalid, keep the previous value
         }
       } catch (error) {

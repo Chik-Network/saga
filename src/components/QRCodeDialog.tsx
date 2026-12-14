@@ -33,7 +33,12 @@ const getImageDataUrl = async (url: string) => {
       reader.readAsDataURL(blob);
     });
   } catch (error) {
-    console.error('Failed to load image:', error);
+    // The icon hosts (Dexie's CDN) send no CORS headers, so fetching them from the app origin
+    // always fails and the QR code is drawn without the logo. Not an error worth an alert.
+    console.warn(
+      `Could not inline the icon from ${url}, drawing the QR code without it:`,
+      error instanceof Error ? error.message : String(error),
+    );
     return null;
   }
 };
@@ -81,11 +86,10 @@ export function QRCodeDialog({
 
   useEffect(() => {
     if (asset?.icon_url) {
-      getImageDataUrl(asset.icon_url)
-        .then((dataUrl) => setImageDataUrl(dataUrl as string))
-        .catch((error) => {
-          console.error('Failed to load image:', error);
-        });
+      // Resolves to null when the fetch fails, so there is no rejection to handle here.
+      getImageDataUrl(asset.icon_url).then((dataUrl) =>
+        setImageDataUrl(dataUrl as string),
+      );
     }
   }, [asset?.icon_url]);
 
