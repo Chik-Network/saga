@@ -76,21 +76,21 @@ export function MobileNavSheet() {
               : {}
           }
         >
-          <div className='mt-4 mb-2'>
-            <TooltipProvider>
+          <TooltipProvider>
+            <div className='mt-4 mb-2'>
               <WalletSwitcher wallet={wallet ?? undefined} />
-            </TooltipProvider>
-          </div>
+            </div>
 
-          <TopNav />
+            <TopNav />
 
-          <div
-            className={`mt-auto grid gap-1 text-md font-medium font-body ${
-              !isMobile ? 'pb-4' : ''
-            }`}
-          >
-            <BottomNav />
-          </div>
+            <div
+              className={`mt-auto grid gap-1 text-md font-medium font-body ${
+                !isMobile ? 'pb-4' : ''
+              }`}
+            >
+              <BottomNav />
+            </div>
+          </TooltipProvider>
         </div>
       </SheetContent>
     </Sheet>
