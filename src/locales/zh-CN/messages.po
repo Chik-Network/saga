@@ -333,11 +333,11 @@ msgstr ""
 
 #: src/pages/settings/NetworkSettings.tsx:185
 msgid "A more lightweight sync that only checks unseen blocks"
-msgstr ""
+msgstr "更轻量的同步方式，只检查未见过的区块"
 
 #: src/pages/settings/WalletSettings.tsx:425
 msgid "A more lightweight sync that only checks unseen blocks. Takes effect the next time you open the wallet."
-msgstr ""
+msgstr "更轻量的同步方式，只检查未见过的区块。下次打开钱包时生效。"
 
 #: src/components/contacts/ContactStatusBadge.tsx:47
 msgid "A raw address, which is used exactly as saved."
@@ -361,7 +361,7 @@ msgstr ""
 
 #: src/pages/Settings.tsx:130
 msgid "About"
-msgstr ""
+msgstr "关于"
 
 #: src/lib/fees.ts:75
 msgid "About 5 minutes"
@@ -408,7 +408,7 @@ msgstr ""
 #: src/components/dialogs/AddKeyDialog.tsx:98
 #: src/pages/settings/SecuritySettings.tsx:147
 msgid "Add"
-msgstr ""
+msgstr "添加"
 
 #: src/components/OptionCard.tsx:133
 #~ msgid "Add {0} to offer"
@@ -615,7 +615,7 @@ msgstr "所有地址"
 
 #: src/pages/settings/AboutSettings.tsx:404
 msgid "All Levels"
-msgstr ""
+msgstr "全部级别"
 
 #: src/pages/MakeOffer.tsx:262
 msgid "All of the NFTs are taken together."
@@ -631,11 +631,11 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:436
 msgid "All Sources"
-msgstr ""
+msgstr "全部来源"
 
 #: src/pages/settings/TransactionSettings.tsx:264
 msgid "Allow Unsigned Transactions"
-msgstr ""
+msgstr "允许未签名交易"
 
 #: src/components/WalletCard.tsx:435
 msgid "Also remove its keys from the keychain"
@@ -671,7 +671,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:719
 msgid "Analyze Duration"
-msgstr ""
+msgstr "分析耗时"
 
 #: src/components/StartupError.tsx:48
 msgid "Another instance of Saga is already using this wallet data. Close this one and use the other instance instead."
@@ -683,15 +683,15 @@ msgstr ""
 
 #: src/pages/Settings.tsx:158
 msgid "App"
-msgstr ""
+msgstr "应用"
 
 #: src/pages/Settings.tsx:68
 msgid "Appearance"
-msgstr ""
+msgstr "外观"
 
 #: src/pages/settings/AboutSettings.tsx:129
 msgid "Application"
-msgstr ""
+msgstr "应用程序"
 
 #: src/contexts/WalletConnectContext.tsx:1159
 msgid "Approve"
@@ -715,11 +715,11 @@ msgstr ""
 
 #: src/pages/settings/SecuritySettings.tsx:236
 msgid "Are you sure you want to delete this key? Its secret key will be removed from this device, so make sure you have a backup. This cannot be undone."
-msgstr ""
+msgstr "确定要删除这个密钥吗？其私钥将从本设备移除，请确保已备份。此操作无法撤销。"
 
 #: src/pages/settings/SecuritySettings.tsx:242
 msgid "Are you sure you want to delete this key? This cannot be undone."
-msgstr ""
+msgstr "确定要删除这个密钥吗？此操作无法撤销。"
 
 #: src/components/WalletCard.tsx:412
 msgid "Are you sure you want to delete this wallet? Its addresses and their funds aren't affected, and you can watch them again later."
@@ -748,7 +748,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:98
 msgid "Ask GitHub for the latest release when Saga starts and every few hours."
-msgstr ""
+msgstr "在 Saga 启动时以及每隔几小时向 GitHub 查询最新版本。"
 
 #: src/components/TokenListView.tsx:23
 msgid "asset"
@@ -814,7 +814,7 @@ msgstr "属性"
 
 #: src/pages/settings/SecuritySettings.tsx:53
 msgid "Authentication"
-msgstr ""
+msgstr "身份验证"
 
 #: src/components/OwnedCoinsCard.tsx:610
 #~ msgid "Auto Combine {0}"
@@ -837,7 +837,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:87
 msgid "Automatic checks are off."
-msgstr ""
+msgstr "自动检查已关闭。"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:646
 msgid "Automatic, {shownSplitFeeRate} mojos per cost"
@@ -845,7 +845,7 @@ msgstr ""
 
 #: src/pages/settings/NetworkSettings.tsx:102
 msgid "Automatically discover and connect to peers"
-msgstr ""
+msgstr "自动发现并连接节点"
 
 #: src/pages/Settings.tsx:628
 #~ msgid "Automatically generate new addresses as needed"
@@ -853,7 +853,7 @@ msgstr ""
 
 #: src/pages/settings/ConnectionSettings.tsx:182
 msgid "Automatically start the RPC server when the app launches"
-msgstr ""
+msgstr "应用启动时自动启动 RPC 服务器"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:298
 #: src/components/Header.tsx:50
@@ -867,7 +867,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:439
 msgid "Backend"
-msgstr ""
+msgstr "后端"
 
 #: src/components/TokenColumns.tsx:109
 msgid "Balance"
@@ -896,7 +896,7 @@ msgstr ""
 
 #: src/pages/settings/SecuritySettings.tsx:55
 msgid "Biometric Authentication"
-msgstr ""
+msgstr "生物识别验证"
 
 #: src/hooks/useOfferProcessor.ts:68
 msgid "Biometric authentication failed or was cancelled"
@@ -904,7 +904,7 @@ msgstr ""
 
 #: src/pages/Settings.tsx:77
 msgid "Biometrics and keychain"
-msgstr ""
+msgstr "生物识别与钥匙串"
 
 #: src/components/TransactionColumns.tsx:35
 #~ msgid "Block #"
@@ -1090,7 +1090,7 @@ msgstr "已取消"
 
 #: src/pages/settings/WalletSettings.tsx:146
 msgid "Cannot send change to external address. Setting not updated."
-msgstr ""
+msgstr "无法向外部地址发送找零。设置未更新。"
 
 #: src/pages/Themes.tsx:209
 msgid "Card Component"
@@ -1111,7 +1111,7 @@ msgstr "修改"
 
 #: src/pages/settings/WalletSettings.tsx:270
 msgid "Change Address"
-msgstr ""
+msgstr "找零地址"
 
 #: src/components/selectors/AssetSelector.tsx:312
 msgid "Change token"
@@ -1131,7 +1131,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:97
 msgid "Check for Updates"
-msgstr ""
+msgstr "检查更新"
 
 #: src/pages/Addresses.tsx:171
 msgid "Check if an address is owned by this wallet."
@@ -1139,12 +1139,12 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:115
 msgid "Check Now"
-msgstr ""
+msgstr "立即检查"
 
 #: src/pages/settings/AboutSettings.tsx:87
 #: src/pages/settings/AboutSettings.tsx:88
 msgid "Checking for updates..."
-msgstr ""
+msgstr "正在检查更新…"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:283
 msgid "Chik"
@@ -1162,11 +1162,11 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:202
 msgid "Choose emoji"
-msgstr ""
+msgstr "选择表情"
 
 #: src/pages/settings/NetworkSettings.tsx:60
 msgid "Choose the network to connect to"
-msgstr ""
+msgstr "选择要连接的网络"
 
 #: src/components/selectors/AssetSelector.tsx:464
 msgid "Choose token"
@@ -1174,11 +1174,11 @@ msgstr ""
 
 #: src/pages/settings/GeneralSettings.tsx:29
 msgid "Choose your preferred language"
-msgstr ""
+msgstr "选择你偏好的语言"
 
 #: src/pages/settings/AppearanceSettings.tsx:15
 msgid "Choose your preferred theme"
-msgstr ""
+msgstr "选择你偏好的主题"
 
 #: src/pages/Themes.tsx:124
 msgid "Choose Your Theme"
@@ -1277,7 +1277,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:754
 msgid "Close"
-msgstr ""
+msgstr "关闭"
 
 #: src/components/ClawbackCoinsCard.tsx:325
 #: src/components/CoinList.tsx:628
@@ -1342,7 +1342,7 @@ msgstr ""
 
 #: src/pages/settings/TransactionSettings.tsx:262
 msgid "Cold Wallets"
-msgstr ""
+msgstr "冷钱包"
 
 #: src/components/ReadOnlyButton.tsx:49
 msgid "Cold wallets cannot sign offers"
@@ -1429,11 +1429,11 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:545
 msgid "Compactable Pages"
-msgstr ""
+msgstr "可压缩页数"
 
 #: src/pages/settings/WalletSettings.tsx:528
 msgid "Compactable Space"
-msgstr ""
+msgstr "可压缩空间"
 
 #: src/components/OfferOptions.tsx:69
 #: src/components/OfferStatusBadge.tsx:21
@@ -1496,11 +1496,11 @@ msgstr "连接"
 
 #: src/pages/Settings.tsx:100
 msgid "Connected Apps"
-msgstr ""
+msgstr "已连接应用"
 
 #: src/pages/settings/NetworkSettings.tsx:143
 msgid "Connected Peers"
-msgstr ""
+msgstr "已连接节点"
 
 #: src/components/Layout.tsx:119
 #~ msgid "Connected to {peerCount}"
@@ -1517,7 +1517,7 @@ msgstr "连接中..."
 #: src/components/Nav.tsx:174
 #: src/pages/settings/ConnectionSettings.tsx:95
 msgid "Connecting..."
-msgstr ""
+msgstr "正在连接…"
 
 #: src/components/contacts/ContactDialog.tsx:177
 msgid "Contact name"
@@ -1662,7 +1662,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:91
 msgid "Couldn't reach GitHub to check for updates."
-msgstr ""
+msgstr "无法连接 GitHub 检查更新。"
 
 #: src/pages/Login.tsx:153
 msgid "Create"
@@ -1741,7 +1741,7 @@ msgstr ""
 #: src/pages/settings/GeneralSettings.tsx:63
 #: src/pages/settings/GeneralSettings.tsx:71
 msgid "Currency"
-msgstr ""
+msgstr "货币"
 
 #: src/pages/IssueToken.tsx:103
 msgid "Currency Symbol"
@@ -1749,7 +1749,7 @@ msgstr "货币符号"
 
 #: src/pages/settings/WalletSettings.tsx:479
 msgid "Current database statistics and health information"
-msgstr ""
+msgstr "当前数据库的统计与健康信息"
 
 #: src/components/Pagination.tsx:76
 msgid "Current page {page} of {totalPages}"
@@ -1777,7 +1777,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:573
 msgid "Danger Zone"
-msgstr ""
+msgstr "危险区域"
 
 #: src/pages/Settings.tsx:287
 #~ msgid "Dark Mode"
@@ -1813,11 +1813,11 @@ msgstr "数据URL"
 
 #: src/pages/settings/WalletSettings.tsx:476
 msgid "Database"
-msgstr ""
+msgstr "数据库"
 
 #: src/pages/settings/WalletSettings.tsx:692
 msgid "Database Maintenance Complete"
-msgstr ""
+msgstr "数据库维护完成"
 
 #: src/components/dialogs/MigrationDialog.tsx:35
 msgid "Database Migration Required"
@@ -1825,15 +1825,15 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:695
 msgid "Database optimization has completed successfully."
-msgstr ""
+msgstr "数据库优化已成功完成。"
 
 #: src/pages/settings/WalletSettings.tsx:520
 msgid "Database Size"
-msgstr ""
+msgstr "数据库大小"
 
 #: src/pages/settings/WalletSettings.tsx:478
 msgid "Database Stats"
-msgstr ""
+msgstr "数据库统计"
 
 #: src/components/ExpirationInput.tsx:136
 msgid "Date & time"
@@ -1848,32 +1848,32 @@ msgstr "天"
 
 #: src/pages/settings/WalletSettings.tsx:442
 msgid "Default"
-msgstr ""
+msgstr "默认"
 
 #: src/pages/settings/WalletSettings.tsx:445
 msgid "Default (Off)"
-msgstr ""
+msgstr "默认（关闭）"
 
 #: src/pages/settings/WalletSettings.tsx:444
 msgid "Default (On)"
-msgstr ""
+msgstr "默认（开启）"
 
 #: src/pages/settings/TransactionSettings.tsx:106
 msgid "Default Clawback"
-msgstr ""
+msgstr "默认追回期限"
 
 #: src/pages/settings/TransactionSettings.tsx:92
 msgid "Default Fee"
-msgstr ""
+msgstr "默认手续费"
 
 #: src/pages/settings/NetworkSettings.tsx:59
 #: src/pages/settings/NetworkSettings.tsx:82
 msgid "Default Network"
-msgstr ""
+msgstr "默认网络"
 
 #: src/pages/settings/TransactionSettings.tsx:144
 msgid "Default Offer Expiry"
-msgstr ""
+msgstr "默认报价有效期"
 
 #: src/components/ThemeSelector.tsx:85
 msgid "Default Themes"
@@ -1881,7 +1881,7 @@ msgstr ""
 
 #: src/pages/settings/TransactionSettings.tsx:90
 msgid "Defaults"
-msgstr ""
+msgstr "默认值"
 
 #: src/components/contacts/ContactsView.tsx:449
 #: src/components/contacts/ContactsView.tsx:544
@@ -1922,7 +1922,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:576
 msgid "Delete and redownload coin data from the network"
-msgstr ""
+msgstr "删除硬币数据并从网络重新下载"
 
 #: src/components/dialogs/ResyncDialog.tsx:59
 msgid "Delete coin data"
@@ -1942,7 +1942,7 @@ msgstr ""
 
 #: src/pages/settings/SecuritySettings.tsx:232
 msgid "Delete Key"
-msgstr ""
+msgstr "删除密钥"
 
 #: src/components/dialogs/DeleteOfferDialog.tsx:35
 msgid "Delete offer record?"
@@ -1986,20 +1986,20 @@ msgstr ""
 #: src/pages/settings/WalletSettings.tsx:424
 #: src/pages/settings/WalletSettings.tsx:436
 msgid "Delta Sync"
-msgstr ""
+msgstr "增量同步"
 
 #: src/pages/Settings.tsx:120
 msgid "Delta sync, derivation index, database and resync"
-msgstr ""
+msgstr "增量同步、派生索引、数据库与重新同步"
 
 #: src/pages/settings/WalletSettings.tsx:617
 msgid "Derivation index"
-msgstr ""
+msgstr "派生索引"
 
 #: src/pages/settings/WalletSettings.tsx:458
 #: src/pages/settings/WalletSettings.tsx:611
 msgid "Derivation Index"
-msgstr ""
+msgstr "派生索引"
 
 #: src/pages/Addresses.tsx:238
 #~ msgid "Derivation index: {derivationIndex}"
@@ -2073,7 +2073,7 @@ msgstr "已保存好助记词?"
 
 #: src/pages/settings/NetworkSettings.tsx:101
 msgid "Discover Peers"
-msgstr ""
+msgstr "发现节点"
 
 #: src/pages/Settings.tsx:241
 #~ msgid "Discover peers automatically"
@@ -2175,7 +2175,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:197
 msgid "Emoji"
-msgstr ""
+msgstr "表情"
 
 #: src/pages/Send.tsx:552
 msgid "Enable clawback"
@@ -2229,7 +2229,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:276
 msgid "Enter change address"
-msgstr ""
+msgstr "输入找零地址"
 
 #: src/pages/MintNft.tsx:219
 #: src/pages/MintNft.tsx:241
@@ -2243,7 +2243,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:616
 msgid "Enter derivation index"
-msgstr ""
+msgstr "输入派生索引"
 
 #: src/components/TransferDialog.tsx:101
 #~ msgid "Enter fee amount"
@@ -2595,7 +2595,7 @@ msgstr ""
 
 #: src/pages/Settings.tsx:85
 msgid "Fees, clawback, expiration and cold wallets"
-msgstr ""
+msgstr "手续费、追回、有效期与冷钱包"
 
 #: src/lib/exportNfts.ts:51
 msgid "Fetching NFTs..."
@@ -2653,7 +2653,7 @@ msgstr "刷新地址"
 
 #: src/pages/settings/AboutSettings.tsx:442
 msgid "Frontend"
-msgstr ""
+msgstr "前端"
 
 #: src/components/NftPageTitle.tsx:59
 msgid "Full title: {title}"
@@ -2661,11 +2661,11 @@ msgstr ""
 
 #: src/pages/Settings.tsx:60
 msgid "General"
-msgstr ""
+msgstr "常规"
 
 #: src/pages/settings/WalletSettings.tsx:671
 msgid "Generate"
-msgstr ""
+msgstr "生成"
 
 #: src/pages/Settings.tsx:627
 #~ msgid "Generate Addresses"
@@ -2677,7 +2677,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:669
 msgid "Generating"
-msgstr ""
+msgstr "正在生成"
 
 #: src/pages/Themes.tsx:240
 msgid "Ghost"
@@ -2685,7 +2685,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:167
 msgid "Give your wallet a memorable name"
-msgstr ""
+msgstr "给钱包起一个好记的名字"
 
 #: src/pages/Settings.tsx:72
 #~ msgid "Global"
@@ -2762,7 +2762,7 @@ msgstr ""
 #: src/pages/ImportWallet.tsx:270
 #: src/pages/settings/WalletSettings.tsx:644
 msgid "Hardened Keys"
-msgstr ""
+msgstr "强化密钥"
 
 #: src/pages/Themes.tsx:182
 #~ msgid "Heading Font"
@@ -2871,7 +2871,7 @@ msgstr "小时"
 
 #: src/pages/settings/AboutSettings.tsx:42
 msgid "How much detail is written to the logs. More detail helps when reporting a problem."
-msgstr ""
+msgstr "日志的详细程度。反馈问题时更详细的信息更有帮助。"
 
 #: src/components/HandleChangeDialog.tsx:85
 msgid "I want to send to the new addresses"
@@ -2944,15 +2944,15 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:468
 msgid "Increase"
-msgstr ""
+msgstr "增加"
 
 #: src/pages/settings/WalletSettings.tsx:593
 msgid "Increase Derivation Index"
-msgstr ""
+msgstr "增加派生索引"
 
 #: src/pages/settings/WalletSettings.tsx:596
 msgid "Increase the derivation index to generate new addresses. Setting this too high can cause issues, and it can't be reversed without resyncing the wallet."
-msgstr ""
+msgstr "提高派生索引以生成新地址。设置过高可能引发问题，且除非重新同步钱包否则无法还原。"
 
 #: src/components/AddressList.tsx:12
 msgid "Index"
@@ -3054,7 +3054,7 @@ msgstr ""
 
 #: src/pages/settings/SecuritySettings.tsx:180
 msgid "Key actions"
-msgstr ""
+msgstr "密钥操作"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:66
 msgid "Key Details"
@@ -3063,15 +3063,15 @@ msgstr ""
 #: src/pages/Settings.tsx:77
 #: src/pages/settings/SecuritySettings.tsx:138
 msgid "Keychain"
-msgstr ""
+msgstr "钥匙串"
 
 #: src/pages/settings/SecuritySettings.tsx:136
 msgid "Keys"
-msgstr ""
+msgstr "密钥"
 
 #: src/pages/settings/SecuritySettings.tsx:139
 msgid "Keys are added and removed along with their wallets. Keys that aren't wallets can be managed here."
-msgstr ""
+msgstr "密钥会随钱包一起添加和移除。不属于钱包的密钥可在此管理。"
 
 #: src/components/confirmations/AddUrlConfirmation.tsx:69
 #: src/components/NftCard.tsx:664
@@ -3098,7 +3098,7 @@ msgstr "语言"
 
 #: src/pages/Settings.tsx:61
 msgid "Language, currency and price lookups"
-msgstr ""
+msgstr "语言、货币与价格查询"
 
 #: src/components/NftOptions.tsx:192
 #: src/components/OfferOptions.tsx:270
@@ -3143,7 +3143,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:102
 msgid "Latest Version"
-msgstr ""
+msgstr "最新版本"
 
 #: src/components/confirmations/AddUrlConfirmation.tsx:54
 #: src/components/confirmations/NftConfirmation.tsx:127
@@ -3170,7 +3170,7 @@ msgstr ""
 
 #: src/pages/settings/TransactionSettings.tsx:265
 msgid "Let cold wallets build transactions and export the unsigned spend bundle to sign elsewhere"
-msgstr ""
+msgstr "允许冷钱包构建交易并导出未签名支出包，以便在其他设备上签名"
 
 #: src/components/NftCard.tsx:683
 msgid "License"
@@ -3198,7 +3198,7 @@ msgstr ""
 
 #: src/pages/settings/AppearanceSettings.tsx:27
 msgid "Lists"
-msgstr ""
+msgstr "列表"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:351
 #: src/components/ui/loading-button.tsx:26
@@ -3259,7 +3259,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:507
 msgid "Loading..."
-msgstr ""
+msgstr "正在加载…"
 
 #: src/components/selectors/MultiAssetPicker.tsx:168
 msgid "Loading…"
@@ -3286,15 +3286,15 @@ msgstr ""
 #: src/pages/settings/AboutSettings.tsx:57
 #: src/pages/settings/AboutSettings.tsx:400
 msgid "Log Level"
-msgstr ""
+msgstr "日志级别"
 
 #: src/pages/settings/AboutSettings.tsx:369
 msgid "Log Viewer"
-msgstr ""
+msgstr "日志查看器"
 
 #: src/pages/settings/AboutSettings.tsx:39
 msgid "Logging"
-msgstr ""
+msgstr "日志"
 
 #: src/components/WalletCard.tsx:278
 msgid "Login"
@@ -3308,11 +3308,11 @@ msgstr "退出"
 
 #: src/pages/settings/NetworkSettings.tsx:199
 msgid "Look up pending transactions with Coinset, so they show before they're confirmed, even after a resync."
-msgstr ""
+msgstr "通过 Coinset 查询待处理交易，使其在确认前、甚至在重新同步后也能显示。"
 
 #: src/pages/settings/GeneralSettings.tsx:51
 msgid "Look up token prices with CoinGecko and Dexie to show what your balances are worth"
-msgstr ""
+msgstr "通过 CoinGecko 与 Dexie 查询代币价格，以显示余额的价值"
 
 #: src/components/selectors/OfferAssetRow.tsx:98
 msgid "Looking up NFT…"
@@ -3366,7 +3366,7 @@ msgstr ""
 
 #: src/pages/settings/NetworkSettings.tsx:198
 msgid "Mempool Discovery"
-msgstr ""
+msgstr "内存池发现"
 
 #: src/components/dialogs/SignMessageDialog.tsx:159
 msgid "Message"
@@ -3498,7 +3498,7 @@ msgstr ""
 
 #: src/pages/settings/AppearanceSettings.tsx:21
 msgid "More Themes..."
-msgstr ""
+msgstr "更多主题…"
 
 #: src/components/MutableNftBadge.tsx:38
 msgid "Mutable"
@@ -3547,7 +3547,7 @@ msgstr "钱包名称"
 
 #: src/pages/Settings.tsx:111
 msgid "Name, emoji, network override and change address"
-msgstr ""
+msgstr "名称、表情、网络覆盖与找零地址"
 
 #: src/components/LabeledItem.tsx:74
 #~ msgid "Navigate to: {0}"
@@ -3576,7 +3576,7 @@ msgstr "网络"
 
 #: src/pages/Settings.tsx:92
 msgid "Network & Sync"
-msgstr ""
+msgstr "网络与同步"
 
 #: src/components/AssignNftDialog.tsx:128
 #: src/components/dialogs/CancelOfferDialog.tsx:68
@@ -3619,7 +3619,7 @@ msgstr ""
 
 #: src/pages/Settings.tsx:93
 msgid "Network, peers and syncing"
-msgstr ""
+msgstr "网络、节点与同步"
 
 #: src/components/HandleChangeDialog.tsx:68
 msgid "New address"
@@ -3801,7 +3801,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:455
 msgid "No matching log entries found"
-msgstr ""
+msgstr "未找到匹配的日志条目"
 
 #: src/components/selectors/NftPicker.tsx:65
 msgid "No NFTs found."
@@ -3913,7 +3913,7 @@ msgstr ""
 #: src/components/dialogs/KeyDetailsDialog.tsx:84
 #: src/pages/settings/SecuritySettings.tsx:168
 msgid "Not used by a wallet"
-msgstr ""
+msgstr "未关联钱包"
 
 #: src/components/AddressHandles.tsx:56
 msgid "Not verified recently"
@@ -3947,11 +3947,11 @@ msgstr ""
 
 #: src/pages/settings/NetworkSettings.tsx:117
 msgid "Number of peers to maintain connections with"
-msgstr ""
+msgstr "要保持连接的节点数量"
 
 #: src/pages/settings/WalletSettings.tsx:448
 msgid "Off"
-msgstr ""
+msgstr "关闭"
 
 #: src/components/OfferCard.tsx:62
 msgid "Offer"
@@ -4048,7 +4048,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:447
 msgid "On"
-msgstr ""
+msgstr "开启"
 
 #: src/components/confirmations/TokenConfirmation.tsx:346
 msgid "Once issued, this token will appear in your wallet. You can then send it to other addresses or create offers to trade it."
@@ -4099,11 +4099,11 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:494
 msgid "Optimize"
-msgstr ""
+msgstr "优化"
 
 #: src/pages/settings/WalletSettings.tsx:492
 msgid "Optimizing..."
-msgstr ""
+msgstr "正在优化…"
 
 #: src/components/OptionListView.tsx:28
 msgid "option"
@@ -4225,11 +4225,11 @@ msgstr "转出数量"
 
 #: src/pages/settings/WalletSettings.tsx:222
 msgid "Override Network"
-msgstr ""
+msgstr "覆盖网络"
 
 #: src/pages/settings/WalletSettings.tsx:225
 msgid "Override the default network for this wallet"
-msgstr ""
+msgstr "为此钱包覆盖默认网络"
 
 #: src/pages/Settings.tsx:1210
 #~ msgid "Override the default of whether to sync old blocks"
@@ -4282,11 +4282,11 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:553
 msgid "Page Size"
-msgstr ""
+msgstr "每页条目数"
 
 #: src/pages/settings/WalletSettings.tsx:711
 msgid "Pages Vacuumed"
-msgstr ""
+msgstr "已压缩页数"
 
 #: src/components/Pagination.tsx:48
 msgid "Pagination"
@@ -4350,7 +4350,7 @@ msgstr ""
 
 #: src/pages/settings/NetworkSettings.tsx:99
 msgid "Peers"
-msgstr ""
+msgstr "节点"
 
 #: src/components/CoinList.tsx:314
 #: src/components/OptionColumns.tsx:160
@@ -4479,7 +4479,7 @@ msgstr ""
 
 #: src/pages/settings/GeneralSettings.tsx:48
 msgid "Price Lookups"
-msgstr ""
+msgstr "价格查询"
 
 #: src/components/TokenColumns.tsx:247
 msgid "Price per token: "
@@ -4487,7 +4487,7 @@ msgstr ""
 
 #: src/pages/settings/GeneralSettings.tsx:46
 msgid "Prices"
-msgstr ""
+msgstr "价格"
 
 #: src/pages/Themes.tsx:157
 #: src/pages/Themes.tsx:231
@@ -4650,7 +4650,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:509
 msgid "Refresh"
-msgstr ""
+msgstr "刷新"
 
 #: src/components/TokenCard.tsx:177
 #: src/components/TokenColumns.tsx:156
@@ -4724,16 +4724,16 @@ msgstr ""
 
 #: src/pages/settings/SecuritySettings.tsx:56
 msgid "Require biometrics for sensitive actions"
-msgstr ""
+msgstr "敏感操作需要生物识别"
 
 #: src/contexts/WalletConnectContext.tsx:513
 #: src/pages/settings/AppearanceSettings.tsx:40
 msgid "Reset"
-msgstr ""
+msgstr "重置"
 
 #: src/pages/settings/AppearanceSettings.tsx:30
 msgid "Reset sorting, filters, page sizes, card sizes and view modes to their defaults"
-msgstr ""
+msgstr "将排序、筛选、每页条目数、卡片尺寸与视图模式恢复为默认"
 
 #: src/components/contacts/ContactPicker.tsx:208
 msgid "Resolved handles"
@@ -4754,7 +4754,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:72
 msgid "Restart Saga for the new log level to apply."
-msgstr ""
+msgstr "重启 Saga 以应用新的日志级别。"
 
 #: src/components/confirmations/TokenConfirmation.tsx:309
 msgid "Result"
@@ -4852,20 +4852,20 @@ msgstr "版税支付给"
 
 #: src/pages/settings/ConnectionSettings.tsx:154
 msgid "RPC Server"
-msgstr ""
+msgstr "RPC 服务器"
 
 #: src/pages/settings/ConnectionSettings.tsx:181
 msgid "Run on startup"
-msgstr ""
+msgstr "开机启动"
 
 #: src/pages/settings/ConnectionSettings.tsx:164
 msgid "Running"
-msgstr ""
+msgstr "运行中"
 
 #: src/components/UpdateToast.tsx:20
 #: src/pages/settings/AboutSettings.tsx:90
 msgid "Saga {updateVersion} is available."
-msgstr ""
+msgstr "有新版本 Saga {updateVersion} 可用。"
 
 #: src/components/Nav.tsx:223
 #: src/pages/Login.tsx:133
@@ -4882,7 +4882,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:89
 msgid "Saga is up to date."
-msgstr ""
+msgstr "Saga 已是最新版本。"
 
 #: src/components/contacts/ContactDialog.tsx:248
 msgid "Save"
@@ -5000,7 +5000,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:389
 msgid "Search logs..."
-msgstr ""
+msgstr "搜索日志…"
 
 #: src/components/NftOptions.tsx:61
 #: src/components/NftOptions.tsx:62
@@ -5075,7 +5075,7 @@ msgstr "私钥"
 
 #: src/pages/Settings.tsx:76
 msgid "Security"
-msgstr ""
+msgstr "安全"
 
 #: src/components/MultiSelectActionBar.tsx:59
 msgid "Select"
@@ -5126,7 +5126,7 @@ msgstr "选择种类"
 
 #: src/pages/settings/AboutSettings.tsx:375
 msgid "Select log file"
-msgstr ""
+msgstr "选择日志文件"
 
 #: src/pages/settings/NetworkSettings.tsx:85
 #: src/pages/settings/WalletSettings.tsx:254
@@ -5265,15 +5265,15 @@ msgstr "已发送"
 
 #: src/pages/settings/TransactionSettings.tsx:107
 msgid "Set a default clawback time for transactions"
-msgstr ""
+msgstr "为交易设置默认追回期限"
 
 #: src/pages/settings/TransactionSettings.tsx:145
 msgid "Set a default expiration time for new offers"
-msgstr ""
+msgstr "为新报价设置默认有效期"
 
 #: src/pages/settings/WalletSettings.tsx:271
 msgid "Set a specific address to send change to"
-msgstr ""
+msgstr "设置一个固定的找零地址"
 
 #: src/components/Nav.tsx:239
 #: src/pages/Settings.tsx:177
@@ -5283,7 +5283,7 @@ msgstr "设置"
 
 #: src/pages/Settings.tsx:206
 msgid "Settings sections"
-msgstr ""
+msgstr "设置分区"
 
 #: src/components/MarketplaceCard.tsx:162
 msgid "Share marketplace link"
@@ -5410,7 +5410,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:198
 msgid "Shown next to the wallet's name"
-msgstr ""
+msgstr "显示在钱包名称旁"
 
 #: src/components/Layout.tsx:107
 msgid "Sidebar navigation"
@@ -5539,7 +5539,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:432
 msgid "Source"
-msgstr ""
+msgstr "来源"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:172
 msgid "Spend bundle copied to clipboard"
@@ -5594,11 +5594,11 @@ msgstr ""
 
 #: src/pages/settings/TransactionSettings.tsx:181
 msgid "Split Coins for Offers"
-msgstr ""
+msgstr "为报价拆分硬币"
 
 #: src/pages/settings/TransactionSettings.tsx:182
 msgid "Split coins to the exact amounts before making an offer, so the rest of your balance stays spendable. This can still be changed for each offer."
-msgstr ""
+msgstr "在创建报价前把硬币拆分为精确金额，使其余余额仍可花费。每个报价仍可单独调整。"
 
 #: src/components/OwnedCoinsCard.tsx:359
 msgid "Split Details"
@@ -5624,7 +5624,7 @@ msgstr ""
 
 #: src/pages/settings/ConnectionSettings.tsx:172
 msgid "Start"
-msgstr ""
+msgstr "启动"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:93
 #: src/components/OfferOptions.tsx:160
@@ -5644,7 +5644,7 @@ msgstr ""
 
 #: src/pages/settings/ConnectionSettings.tsx:172
 msgid "Stop"
-msgstr ""
+msgstr "停止"
 
 #: src/components/WatchedAddressesCard.tsx:106
 msgid "Stop watching {address}"
@@ -5656,7 +5656,7 @@ msgstr ""
 
 #: src/pages/settings/ConnectionSettings.tsx:164
 msgid "Stopped"
-msgstr ""
+msgstr "已停止"
 
 #: src/components/Assets.tsx:205
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:107
@@ -5761,7 +5761,7 @@ msgstr ""
 
 #: src/pages/Settings.tsx:119
 msgid "Sync & Storage"
-msgstr ""
+msgstr "同步与存储"
 
 #: src/pages/PeerList.tsx:569
 msgid "Sync Status"
@@ -5774,7 +5774,7 @@ msgstr ""
 #: src/pages/settings/NetworkSettings.tsx:182
 #: src/pages/settings/WalletSettings.tsx:422
 msgid "Syncing"
-msgstr ""
+msgstr "同步中"
 
 #: src/components/Nav.tsx:182
 msgid "Syncing {syncedCoins} / {totalCoins}"
@@ -5824,7 +5824,7 @@ msgstr ""
 
 #: src/pages/settings/GeneralSettings.tsx:52
 msgid "Temporarily unavailable: no market lists this coin yet, so balances stay in coin amounts only"
-msgstr ""
+msgstr "暂不可用：目前还没有市场为该币种报价，余额仅以币的数量显示"
 
 #: src/hooks/useScannerOrClipboard.ts:45
 msgid "That file could not be read as an image."
@@ -5872,7 +5872,7 @@ msgstr ""
 
 #: src/pages/settings/GeneralSettings.tsx:64
 msgid "The currency that values and prices are shown in"
-msgstr ""
+msgstr "金额与价格所用的货币"
 
 #: src/pages/Settings.tsx:344
 #~ msgid "The default fee to use for transactions"
@@ -5880,11 +5880,11 @@ msgstr ""
 
 #: src/pages/settings/TransactionSettings.tsx:245
 msgid "The expiration must be at least 5 minutes"
-msgstr ""
+msgstr "有效期至少为 5 分钟"
 
 #: src/pages/settings/TransactionSettings.tsx:93
 msgid "The fee new transactions start with"
-msgstr ""
+msgstr "新交易的初始手续费"
 
 #: src/components/ConfirmationDialog.tsx:232
 msgid "The fee pays {feeRateLabel} mojos per cost, below the minimum of {minimumRateLabel}. The transaction may never be confirmed."
@@ -5900,7 +5900,7 @@ msgstr ""
 
 #: src/pages/settings/SecuritySettings.tsx:154
 msgid "The keychain is empty."
-msgstr ""
+msgstr "钥匙串为空。"
 
 #: src/components/contacts/ContactStatusBadge.tsx:59
 msgid "The last lookup was rejected or the handle is no longer registered. Only the last verified address is shown."
@@ -5916,7 +5916,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:459
 msgid "The number of addresses managed by this wallet"
-msgstr ""
+msgstr "此钱包管理的地址数量"
 
 #: src/pages/MakeOffer.tsx:213
 msgid "The offer closes automatically once the time runs out."
@@ -5944,11 +5944,11 @@ msgstr ""
 
 #: src/pages/settings/ConnectionSettings.tsx:246
 msgid "The port must be between 1 and 65535"
-msgstr ""
+msgstr "端口必须在 1 到 65535 之间"
 
 #: src/pages/settings/ConnectionSettings.tsx:230
 msgid "The port the RPC server listens on. A change applies the next time the server starts."
-msgstr ""
+msgstr "RPC 服务器监听的端口。更改将在服务器下次启动时生效。"
 
 #: src/contexts/WalletConnectContext.tsx:909
 msgid "The site chose this name. Only save it if you know this recipient belongs to who the name says, since the contact will be offered when you pick a recipient."
@@ -5977,11 +5977,11 @@ msgstr "钱包仍在同步中. 同步完成之前, 余额可能不准确."
 #: src/components/NftCard.tsx:387
 #: src/pages/settings/AppearanceSettings.tsx:14
 msgid "Theme"
-msgstr ""
+msgstr "主题"
 
 #: src/pages/Settings.tsx:69
 msgid "Theme and list views"
-msgstr ""
+msgstr "主题与列表视图"
 
 #: src/components/ThemeCard.tsx:55
 msgid "Theme deleted successfully"
@@ -6503,7 +6503,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:703
 msgid "Total Duration"
-msgstr ""
+msgstr "总耗时"
 
 #: src/pages/TokenList.tsx:243
 msgid "Total Estimated Balance"
@@ -6519,7 +6519,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:537
 msgid "Total Pages"
-msgstr ""
+msgstr "总页数"
 
 #: src/components/ConfirmationDialog.tsx:336
 msgid "Total:"
@@ -6555,7 +6555,7 @@ msgstr ""
 
 #: src/pages/settings/TransactionSettings.tsx:192
 msgid "Transaction Expiration"
-msgstr ""
+msgstr "交易有效期"
 
 #: src/hooks/useTransactionFailures.ts:26
 #~ msgid "Transaction failed: {0}..."
@@ -6615,7 +6615,7 @@ msgstr ""
 
 #: src/pages/settings/TransactionSettings.tsx:193
 msgid "Transactions that aren't confirmed in time are dropped. This doesn't apply to offers."
-msgstr ""
+msgstr "未及时确认的交易会被丢弃。此设置不适用于报价。"
 
 #: src/components/AssignNftDialog.tsx:146
 #: src/components/FeeOnlyDialog.tsx:41
@@ -6715,7 +6715,7 @@ msgstr ""
 #: src/pages/ImportWallet.tsx:256
 #: src/pages/settings/WalletSettings.tsx:630
 msgid "Unhardened Keys"
-msgstr ""
+msgstr "非强化密钥"
 
 #: src/components/AdvancedTransactionSummary.tsx:273
 #: src/components/AdvancedTransactionSummary.tsx:287
@@ -6845,7 +6845,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:95
 msgid "Updates"
-msgstr ""
+msgstr "更新"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:591
 #: src/components/MarketplaceCard.tsx:150
@@ -6966,11 +6966,11 @@ msgstr ""
 
 #: src/pages/settings/SecuritySettings.tsx:168
 msgid "Used by {walletName}"
-msgstr ""
+msgstr "被 {walletName} 使用"
 
 #: src/pages/settings/WalletSettings.tsx:226
 msgid "Using the default network ({defaultNetwork})"
-msgstr ""
+msgstr "使用默认网络（{defaultNetwork}）"
 
 #: src/pages/Send.tsx:542
 msgid "UTF-8 string"
@@ -6978,7 +6978,7 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:743
 msgid "Vacuum Duration"
-msgstr ""
+msgstr "压缩耗时"
 
 #: src/components/TokenColumns.tsx:222
 msgid "Value"
@@ -7020,7 +7020,7 @@ msgstr ""
 
 #: src/pages/settings/AboutSettings.tsx:131
 msgid "Version"
-msgstr ""
+msgstr "版本"
 
 #: src/pages/Settings.tsx:116
 #~ msgid "Version {version}"
@@ -7028,7 +7028,7 @@ msgstr ""
 
 #: src/pages/Settings.tsx:131
 msgid "Version, updates, log level and logs"
-msgstr ""
+msgstr "版本、更新、日志级别与日志"
 
 #: src/components/TokenColumns.tsx:71
 #~ msgid "View {0} token details"
@@ -7049,7 +7049,7 @@ msgstr ""
 
 #: src/pages/settings/NetworkSettings.tsx:144
 msgid "View and manage the peers you're connected to"
-msgstr ""
+msgstr "查看并管理已连接的节点"
 
 #: src/components/TokenColumns.tsx:70
 #~ msgid "View Chik token details"
@@ -7126,19 +7126,19 @@ msgstr ""
 
 #: src/pages/settings/NetworkSettings.tsx:148
 msgid "View Peers"
-msgstr ""
+msgstr "查看节点"
 
 #: src/pages/settings/AppearanceSettings.tsx:29
 msgid "View Preferences"
-msgstr ""
+msgstr "视图偏好"
 
 #: src/pages/settings/AppearanceSettings.tsx:37
 msgid "View preferences reset"
-msgstr ""
+msgstr "视图偏好已重置"
 
 #: src/pages/settings/AboutSettings.tsx:107
 msgid "View Release"
-msgstr ""
+msgstr "查看版本发布"
 
 #: src/components/TokenColumns.tsx:72
 #~ msgid "View Unknown CAT token details"
@@ -7146,15 +7146,15 @@ msgstr ""
 
 #: src/pages/settings/WalletSettings.tsx:727
 msgid "WAL Checkpoint Duration"
-msgstr ""
+msgstr "WAL 检查点耗时"
 
 #: src/pages/settings/WalletSettings.tsx:561
 msgid "WAL Pages"
-msgstr ""
+msgstr "WAL 页数"
 
 #: src/pages/settings/WalletSettings.tsx:735
 msgid "WAL Pages Checkpointed"
-msgstr ""
+msgstr "已检查点 WAL 页数"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:81
 #: src/components/Nav.tsx:53
@@ -7208,11 +7208,11 @@ msgstr "WalletConnect"
 
 #: src/pages/Settings.tsx:103
 msgid "WalletConnect and RPC server"
-msgstr ""
+msgstr "WalletConnect 与 RPC 服务器"
 
 #: src/pages/settings/ConnectionSettings.tsx:86
 msgid "WalletConnect URI"
-msgstr ""
+msgstr "WalletConnect 链接"
 
 #: src/pages/Login.tsx:126
 msgid "Wallets"
