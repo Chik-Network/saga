@@ -362,6 +362,16 @@ impl Saga {
         Ok(())
     }
 
+    /// Closes the loaded wallet's connections before dropping it, so its database file can be
+    /// deleted or replaced right away. Dropping a pool only asks connections to close, and on
+    /// Windows the file stays locked until they actually do.
+    async fn close_loaded_wallet(&mut self) {
+        if let Some(wallet) = self.wallet.take() {
+            wallet.db.close().await;
+            wallet.shared_db.close().await;
+        }
+    }
+
     pub async fn switch_wallet(&mut self) -> Result<()> {
         self.pending_handle_sends
             .lock()
@@ -369,7 +379,7 @@ impl Saga {
             .clear();
 
         let Some(fingerprint) = self.config.global.fingerprint else {
-            self.wallet = None;
+            self.close_loaded_wallet().await;
             self.switch_network().await?;
 
             self.command_sender
@@ -418,6 +428,7 @@ impl Saga {
 
         wallet.set_transaction_expiration(self.wallet_config.defaults.transaction_expiration());
 
+        self.close_loaded_wallet().await;
         self.wallet = Some(wallet.clone());
         self.unit = Unit {
             ticker: self.network().ticker.clone(),

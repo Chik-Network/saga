@@ -30,6 +30,12 @@ impl Database {
         Self { pool }
     }
 
+    /// Closes every connection. Dropping a pool only asks connections to close, which on Windows
+    /// leaves the file locked for a while, so deleting or replacing it has to wait for this.
+    pub async fn close(&self) {
+        self.pool.close().await;
+    }
+
     /// Begins a transaction that may write.
     pub async fn tx(&self) -> Result<DatabaseTx<'_>> {
         let tx = self.pool.begin_with("BEGIN IMMEDIATE").await?;
@@ -130,6 +136,11 @@ pub struct SharedDatabase {
 impl SharedDatabase {
     pub fn new(pool: SqlitePool) -> Self {
         Self { pool }
+    }
+
+    /// Closes every connection, for the same reason as [`Database::close`].
+    pub async fn close(&self) {
+        self.pool.close().await;
     }
 
     /// Begins a transaction that may write.
