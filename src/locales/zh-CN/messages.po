@@ -19,7 +19,7 @@ msgstr ""
 
 #: src/components/dialogs/ViewOfferDialog.tsx:36
 msgid "(Dexie, OfferCo.de URLs are supported)"
-msgstr ""
+msgstr "（支持 Dexie、OfferCo.de 链接）"
 
 #: src/components/dialogs/ViewOfferDialog.tsx:36
 #~ msgid "(Dexie, OfferCo.de, chik-offer.com URLs are supported)"
@@ -269,11 +269,11 @@ msgstr "{skipped} 个因无效或已保存而被跳过。"
 
 #: src/components/OfferTileCard.tsx:209
 msgid "{status} offer: {offeredAssets} for {requestedAssets}"
-msgstr ""
+msgstr "{status}报价：{offeredAssets} 换 {requestedAssets}"
 
 #: src/components/OfferTileCard.tsx:215
 msgid "{summary}, expires {expiry}"
-msgstr ""
+msgstr "{summary}，到期 {expiry}"
 
 #: src/components/Nav.tsx:137
 #~ msgid "{syncedCoins} / {totalCoins} coins synced"
@@ -297,7 +297,7 @@ msgstr "以 {underlying} 换 {strike}，到期 {expires}"
 
 #: src/components/OfferHandleNftWarning.tsx:57
 msgid "@{handle} couldn't be checked for a pending transfer. Try again later."
-msgstr ""
+msgstr "无法检查 @{handle} 是否存在待处理的转移，请稍后重试。"
 
 #: src/components/AddressHandles.tsx:104
 msgid "@{name} ({label})"
@@ -349,7 +349,7 @@ msgstr "仅请求资产的报价需要支付网络手续费。"
 
 #: src/components/OfferHandleNftWarning.tsx:52
 msgid "A transfer of @{handle} is pending, so the seller could take the handle back after the trade."
-msgstr ""
+msgstr "@{handle} 有一笔待处理的转移，卖家可能在交易后收回该别名。"
 
 #: src/components/WatchedAddressesCard.tsx:109
 msgid "A watch wallet needs at least one address"
@@ -391,7 +391,7 @@ msgstr ""
 
 #: src/components/OffersMultiSelectActions.tsx:72
 msgid "Actions for {selectedCount} selected offers"
-msgstr ""
+msgstr "已选 {selectedCount} 个报价的操作"
 
 #: src/pages/NftList.tsx:227
 msgid "Actions for selected NFTs"
@@ -667,7 +667,7 @@ msgstr ""
 
 #: src/components/OfferHandleNftWarning.tsx:85
 msgid "An NFT in this offer is named @{handle}, but the XCHandles registry doesn't list it as the owner of that handle. Buying it won't give you the handle."
-msgstr ""
+msgstr "此报价中的某个 NFT 名为 @{handle}，但 XCHandles 注册表中并未记录其为该别名的所有者。买下它不会让你获得该别名。"
 
 #: src/pages/settings/WalletSettings.tsx:719
 msgid "Analyze Duration"
@@ -900,7 +900,7 @@ msgstr "生物识别验证"
 
 #: src/hooks/useOfferProcessor.ts:68
 msgid "Biometric authentication failed or was cancelled"
-msgstr ""
+msgstr "生物识别验证失败或被取消"
 
 #: src/pages/Settings.tsx:77
 msgid "Biometrics and keychain"
@@ -1040,7 +1040,7 @@ msgstr "取消"
 
 #: src/components/OffersMultiSelectActions.tsx:86
 msgid "Cancel {selectedCount} selected offers"
-msgstr ""
+msgstr "取消已选的 {selectedCount} 个报价"
 
 #: src/pages/Offers.tsx:389
 #~ msgid "Cancel All Active"
@@ -1066,12 +1066,12 @@ msgstr "取消报价"
 
 #: src/components/dialogs/CancelOfferDialog.tsx:49
 msgid "Cancel offer?"
-msgstr ""
+msgstr "取消报价？"
 
 #: src/components/dialogs/CancelOffersFlow.tsx:93
 #: src/components/OffersMultiSelectActions.tsx:90
 msgid "Cancel Offers"
-msgstr ""
+msgstr "取消报价"
 
 #: src/hooks/useOptionActions.tsx:166
 #: src/hooks/useOptionActions.tsx:188
@@ -1081,7 +1081,7 @@ msgstr "取消期权"
 
 #: src/components/OffersMultiSelectActions.tsx:116
 msgid "Cancel selected offers?"
-msgstr ""
+msgstr "取消已选的报价？"
 
 #: src/components/OfferOptions.tsx:70
 #: src/components/OfferStatusBadge.tsx:23
@@ -1243,7 +1243,7 @@ msgstr ""
 
 #: src/pages/Offers.tsx:329
 msgid "Clear filters"
-msgstr ""
+msgstr "清除筛选"
 
 #: src/components/DebouncedSearchInput.tsx:82
 #: src/components/DebouncedSearchInput.tsx:83
@@ -1654,11 +1654,11 @@ msgstr "复制 NFT ID"
 
 #: src/components/OfferCard.tsx:109
 msgid "Copy offer"
-msgstr ""
+msgstr "复制报价"
 
 #: src/components/selectors/OfferAssetRow.tsx:104
 msgid "Couldn't find this NFT. Check the ID, or try again once you're connected to a peer."
-msgstr ""
+msgstr "未找到此 NFT。请检查 ID，或在连接到节点后重试。"
 
 #: src/pages/settings/AboutSettings.tsx:91
 msgid "Couldn't reach GitHub to check for updates."
@@ -1898,11 +1898,11 @@ msgstr "删除"
 
 #: src/components/dialogs/DeleteOfferDialog.tsx:33
 msgid "Delete {offerCount} offer records?"
-msgstr ""
+msgstr "删除 {offerCount} 条报价记录？"
 
 #: src/components/OffersMultiSelectActions.tsx:102
 msgid "Delete {selectedCount} selected offers"
-msgstr ""
+msgstr "删除已选的 {selectedCount} 个报价"
 
 #: src/pages/PeerList.tsx:454
 msgid "Delete {selectedPeersCount}"
@@ -2022,7 +2022,7 @@ msgstr "取消选择 NFT"
 #: src/components/OfferSummaryCard.tsx:29
 #: src/components/OfferTileCard.tsx:38
 msgid "Deselect offer"
-msgstr ""
+msgstr "取消选择报价"
 
 #: src/pages/Themes.tsx:175
 #: src/pages/Themes.tsx:237
@@ -2291,7 +2291,7 @@ msgstr "输入网络手续费"
 
 #: src/components/dialogs/ViewOfferDialog.tsx:33
 msgid "Enter Offer String or URL"
-msgstr ""
+msgstr "输入报价字符串或链接"
 
 #: src/components/ImportWatchWalletForm.tsx:120
 msgid "Enter one or more addresses, separated by spaces, commas or new lines. The first one is shown as the receive address. You can add or remove addresses later."
@@ -2438,7 +2438,7 @@ msgstr ""
 
 #: src/components/OfferTileCard.tsx:180
 msgid "Expires at block {height}"
-msgstr ""
+msgstr "在区块 {height} 到期"
 
 #: src/components/Assets.tsx:226
 msgid "Expires:"
@@ -2543,7 +2543,7 @@ msgstr "无法打开 dexie.space：{error}"
 
 #: src/lib/pendingOfferUploads.ts:164
 msgid "Failed to upload offer to {marketplaceName}: {message}"
-msgstr ""
+msgstr "无法将报价上传到 {marketplaceName}：{message}"
 
 #: src/pages/Offers.tsx:424
 #~ msgid "Failed to upload to Dexie"
@@ -2909,7 +2909,7 @@ msgstr "导入已有钱包"
 
 #: src/pages/Offer.tsx:166
 msgid "Import Offer"
-msgstr ""
+msgstr "导入报价"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:213
 #: src/components/TransactionOptions.tsx:165
@@ -3316,7 +3316,7 @@ msgstr "通过 CoinGecko 与 Dexie 查询代币价格，以显示余额的价值
 
 #: src/components/selectors/OfferAssetRow.tsx:98
 msgid "Looking up NFT…"
-msgstr ""
+msgstr "正在查找 NFT…"
 
 #: src/components/ConfirmationDialog.tsx:229
 msgid "Low Transaction Fee"
@@ -3332,7 +3332,7 @@ msgstr "请确保已保存助记词. 以后无法访问它, 因为它不会保�
 
 #: src/components/OfferCard.tsx:185
 msgid "Maker Fee"
-msgstr ""
+msgstr "挂单方手续费"
 
 #: src/pages/Offers.tsx:241
 #~ msgid "Manage offers"
@@ -3346,7 +3346,7 @@ msgstr ""
 
 #: src/components/OfferCard.tsx:249
 msgid "Marketplaces"
-msgstr ""
+msgstr "市场"
 
 #: src/components/OwnedCoinsCard.tsx:711
 msgid "Maximum Coin Amount"
@@ -3598,7 +3598,7 @@ msgstr "网络手续费"
 
 #: src/components/dialogs/CancelOffersFlow.tsx:80
 msgid "Network Fee (per offer)"
-msgstr ""
+msgstr "网络手续费（每个报价）"
 
 #: src/components/ui/masked-input.tsx:421
 msgid "Network fee amount"
@@ -3674,7 +3674,7 @@ msgstr "NFT 筛选与排序选项"
 
 #: src/components/selectors/OfferAssetRow.tsx:129
 msgid "NFT found"
-msgstr ""
+msgstr "已找到 NFT"
 
 #: src/components/NftCardList.tsx:175
 msgid "NFT Gallery"
@@ -3825,7 +3825,7 @@ msgstr ""
 
 #: src/pages/Offers.tsx:315
 msgid "No offers match your filters."
-msgstr ""
+msgstr "没有符合筛选条件的报价。"
 
 #: src/pages/Offers.tsx:274
 msgid "No offers yet"
@@ -3875,7 +3875,7 @@ msgstr "无"
 
 #: src/components/OffersMultiSelectActions.tsx:56
 msgid "None of the selected offers are active"
-msgstr ""
+msgstr "所选报价中没有仍有效的"
 
 #: src/pages/DidList.tsx:268
 #: src/pages/DidList.tsx:414
@@ -3955,7 +3955,7 @@ msgstr "关闭"
 
 #: src/components/OfferCard.tsx:62
 msgid "Offer"
-msgstr ""
+msgstr "报价"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:69
 #~ msgid "Offer {0}"
@@ -3963,11 +3963,11 @@ msgstr ""
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:75
 msgid "Offer {offerNumber}"
-msgstr ""
+msgstr "报价 {offerNumber}"
 
 #: src/components/OfferCard.tsx:75
 msgid "Offer copied to clipboard"
-msgstr ""
+msgstr "报价已复制到剪贴板"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:384
 msgid "Offer Created"
@@ -3976,7 +3976,7 @@ msgstr "创建的报价"
 #: src/components/confirmations/CancelOfferConfirmation.tsx:80
 #: src/components/OfferCard.tsx:100
 msgid "Offer Details"
-msgstr ""
+msgstr "报价详情"
 
 #: src/components/OfferOptions.tsx:89
 msgid "Offer filtering and sorting options"
@@ -3984,7 +3984,7 @@ msgstr "报价筛选与排序选项"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:84
 msgid "Offer ID"
-msgstr ""
+msgstr "报价 ID"
 
 #: src/pages/MakeOffer.tsx:88
 msgid "Offer must include at least one offered or requested asset."
@@ -4022,7 +4022,7 @@ msgstr "提供的交换内容："
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:106
 msgid "Offering"
-msgstr ""
+msgstr "提供"
 
 #: src/components/Nav.tsx:89
 #: src/pages/Offers.tsx:233
@@ -4204,7 +4204,7 @@ msgstr "{nftName} 的选项"
 
 #: src/pages/Offers.tsx:293
 msgid "or paste an offer with"
-msgstr ""
+msgstr "或使用以下方式粘贴报价"
 
 #: src/components/contacts/ContactStatusBadge.tsx:32
 msgid "Outdated"
@@ -4326,11 +4326,11 @@ msgstr "粘贴支出捆绑包 JSON"
 
 #: src/components/dialogs/ViewOfferDialog.tsx:41
 msgid "Paste your offer string or URL here..."
-msgstr ""
+msgstr "在此粘贴报价字符串或链接…"
 
 #: src/components/confirmations/TakeOfferConfirmation.tsx:53
 msgid "Paying"
-msgstr ""
+msgstr "支付"
 
 #: src/pages/PeerList.tsx:211
 #~ msgid "Peak Height"
@@ -4716,7 +4716,7 @@ msgstr "请求"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:119
 msgid "Requesting"
-msgstr ""
+msgstr "请求"
 
 #: src/pages/Nft.tsx:537
 msgid "Requesting in exchange:"
@@ -4938,15 +4938,15 @@ msgstr "正在保存…"
 
 #: src/pages/Offers.tsx:252
 msgid "Scan an offer from an NFC tag"
-msgstr ""
+msgstr "从 NFC 标签扫描报价"
 
 #: src/pages/Offers.tsx:188
 msgid "Scan an offer QR code from an image"
-msgstr ""
+msgstr "从图片扫描报价二维码"
 
 #: src/pages/Offers.tsx:243
 msgid "Scan an offer QR code with the camera"
-msgstr ""
+msgstr "用相机扫描报价二维码"
 
 #: src/pages/QrScanner.tsx:105
 msgid "Scan QR Code"
@@ -5100,7 +5100,7 @@ msgstr ""
 
 #: src/components/OffersMultiSelectActions.tsx:73
 msgid "Select all offers on this page"
-msgstr ""
+msgstr "选择本页全部报价"
 
 #: src/components/selectors/TokenSelector.tsx:141
 #: src/components/selectors/TokenSelector.tsx:160
@@ -5140,7 +5140,7 @@ msgstr "选择 NFT"
 #: src/components/OfferSummaryCard.tsx:29
 #: src/components/OfferTileCard.tsx:38
 msgid "Select offer"
-msgstr ""
+msgstr "选择报价"
 
 #: src/components/selectors/OptionSelector.tsx:198
 #~ msgid "Select option"
@@ -5212,7 +5212,7 @@ msgstr "所选 NFT 已在报价中"
 
 #: src/components/OffersMultiSelectActions.tsx:71
 msgid "Selected offers actions"
-msgstr ""
+msgstr "已选报价的操作"
 
 #: src/components/confirmations/NftConfirmation.tsx:97
 msgid "Selected Profile"
@@ -5291,11 +5291,11 @@ msgstr ""
 
 #: src/components/OfferCard.tsx:119
 msgid "Share offer"
-msgstr ""
+msgstr "分享报价"
 
 #: src/components/OfferCard.tsx:252
 msgid "Share your offer on these marketplaces."
-msgstr ""
+msgstr "在这些市场上分享你的报价。"
 
 #: src/components/NftCard.tsx:579
 #: src/components/NftGroupCard.tsx:355
@@ -5807,11 +5807,11 @@ msgstr "接受报价"
 
 #: src/components/confirmations/TakeOfferConfirmation.tsx:37
 msgid "Taking Offer"
-msgstr ""
+msgstr "正在成交报价"
 
 #: src/components/confirmations/TakeOfferConfirmation.tsx:40
 msgid "Taking this offer will send the assets you are paying to the recipient."
-msgstr ""
+msgstr "成交此报价会把你要支付的资产发送给收款方。"
 
 #: src/pages/settings/NetworkSettings.tsx:116
 msgid "Target Peers"
@@ -5836,7 +5836,7 @@ msgstr ""
 
 #: src/components/OfferCard.tsx:235
 msgid "The assets being given to the taker in the offer."
-msgstr ""
+msgstr "报价中给予成交方的资产。"
 
 #: src/components/OfferCard.tsx:206
 #~ msgid "The assets being given to you in the offer."
@@ -5844,19 +5844,19 @@ msgstr ""
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:123
 msgid "The assets being requested."
-msgstr ""
+msgstr "请求的资产。"
 
 #: src/components/OfferCard.tsx:217
 msgid "The assets the taker will have to pay to fulfill the offer."
-msgstr ""
+msgstr "成交方为完成报价需要支付的资产。"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:110
 msgid "The assets you are offering."
-msgstr ""
+msgstr "你提供的资产。"
 
 #: src/components/confirmations/TakeOfferConfirmation.tsx:57
 msgid "The assets you are paying."
-msgstr ""
+msgstr "你支付的资产。"
 
 #: src/components/OfferCard.tsx:190
 #~ msgid "The assets you have to pay to fulfill the offer."
@@ -5864,11 +5864,11 @@ msgstr ""
 
 #: src/components/confirmations/TakeOfferConfirmation.tsx:70
 msgid "The assets you will receive."
-msgstr ""
+msgstr "你将收到的资产。"
 
 #: src/components/OfferCard.tsx:258
 msgid "The coins for this offer are still being split, so marketplaces won't accept it yet. If you chose to upload it when you made it, that will happen once the split is confirmed."
-msgstr ""
+msgstr "此报价的硬币仍在拆分中，因此市场暂时不会接受它。若你在创建时选择了上传，将在拆分确认后执行。"
 
 #: src/pages/settings/GeneralSettings.tsx:64
 msgid "The currency that values and prices are shown in"
@@ -5964,7 +5964,7 @@ msgstr "该网站想要读取你地址簿中的联系人，包括其名称、备
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:49
 msgid "The transaction fee of {fee} applies to each offer being canceled."
-msgstr ""
+msgstr "每个被取消的报价都会收取 {fee} 的交易手续费。"
 
 #: src/pages/Addresses.tsx:153
 msgid "The wallet generates a new address after each transaction. Old ones stay valid."
@@ -6134,7 +6134,7 @@ msgstr "这是该交易的原始 JSON 支出捆绑包. 如果签署它, 交易�
 
 #: src/components/selectors/OfferAssetRow.tsx:91
 msgid "This isn't a valid NFT ID."
-msgstr ""
+msgstr "这不是有效的 NFT ID。"
 
 #: src/components/selectors/AssetSelector.tsx:554
 msgid "This isn't a valid option ID."
@@ -6166,7 +6166,7 @@ msgstr ""
 
 #: src/components/OfferHandleNftWarning.tsx:44
 msgid "This offer can't be taken"
-msgstr ""
+msgstr "此报价无法成交"
 
 #: src/components/MutableNftWarning.tsx:29
 msgid "This offer contains a mutable NFT"
@@ -6174,7 +6174,7 @@ msgstr ""
 
 #: src/pages/Offer.tsx:112
 msgid "This offer contains expired options and cannot be taken."
-msgstr ""
+msgstr "此报价包含已到期的期权，无法成交。"
 
 #: src/components/MutableNftWarning.tsx:31
 msgid "This offer contains mutable NFTs"
@@ -6310,11 +6310,11 @@ msgstr "这将批量转移 {selectedCount} 个 NFT 到另一个钱包. 确定要
 
 #: src/components/OffersMultiSelectActions.tsx:118
 msgid "This will cancel the {cancelOffersCount} active offers in your selection on-chain with a transaction, preventing them from being taken even if someone has the original offer files."
-msgstr ""
+msgstr "这会通过一笔交易在链上取消所选中的 {cancelOffersCount} 个有效报价，即使他人持有原始报价文件也无法成交。"
 
 #: src/components/dialogs/CancelOfferDialog.tsx:52
 msgid "This will cancel the offer on-chain with a transaction, preventing it from being taken even if someone has the original offer file."
-msgstr ""
+msgstr "这会通过一笔交易在链上取消该报价，即使他人持有原始报价文件也无法成交。"
 
 #: src/hooks/useOptionActions.tsx:194
 msgid "This will cancel the option contract and return the underlying asset to you. The strike price is not paid, but you need a coin of any amount of the strike asset unless it is also the underlying asset, and of XCH unless it is the underlying or strike asset."
@@ -6342,7 +6342,7 @@ msgstr "这会为所有选中的硬币完成追回，并把资金发送给原收
 
 #: src/components/dialogs/DeleteOfferDialog.tsx:40
 msgid "This will delete {offerCount} offers from the wallet, but if they're shared externally they can still be accepted. The only way to truly cancel public offers is by spending one or more of their coins."
-msgstr ""
+msgstr "这会从钱包中删除 {offerCount} 个报价，但若已在外部分享，它们仍可能被接受。真正取消公开报价的唯一方式是花费其一个或多个硬币。"
 
 #: src/components/dialogs/DeleteOfferDialog.tsx:47
 msgid "This will delete the offer from the wallet, but if it's shared externally it can still be accepted. The only way to truly cancel a public offer is by spending one or more of its coins."
@@ -6868,7 +6868,7 @@ msgstr "上传到 {marketplaceName}"
 
 #: src/lib/pendingOfferUploads.ts:136
 msgid "Uploaded offer to {marketplaceName}"
-msgstr ""
+msgstr "已上传报价到 {marketplaceName}"
 
 #: src/components/MarketplaceCard.tsx:79
 #~ msgid "Uploaded to {0}!"
@@ -7327,7 +7327,7 @@ msgstr ""
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:41
 msgid "You are canceling {offerCount} offers on-chain. This will prevent them from being taken even if someone has the original offer files."
-msgstr ""
+msgstr "你正在链上取消 {offerCount} 个报价。即使他人持有原始报价文件，也无法成交。"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:40
 #~ msgid "You are canceling {offerCount} offers on-chain. This will prevent them from being taken even if someone has the original offer files.{0}"
@@ -7335,7 +7335,7 @@ msgstr ""
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:57
 msgid "You are canceling this offer on-chain. This will prevent it from being taken even if someone has the original offer file."
-msgstr ""
+msgstr "你正在链上取消此报价。即使他人持有原始报价文件，也无法成交。"
 
 #: src/components/confirmations/TokenConfirmation.tsx:74
 msgid "You are combining multiple coins into a single coin. This can help reduce the number of coins in your wallet."
