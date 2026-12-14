@@ -75,7 +75,7 @@ msgstr ""
 
 #: src/components/NftCard.tsx:375
 msgid "{activeOfferCount} active offers"
-msgstr ""
+msgstr "{activeOfferCount} 个进行中的报价"
 
 #: src/components/contacts/ContactsView.tsx:250
 msgid "{added, plural, one {Imported # contact.} other {Imported # contacts.}}"
@@ -159,7 +159,7 @@ msgstr ""
 
 #: src/components/NftCard.tsx:338
 msgid "{editionNumber} of {editionTotal}"
-msgstr ""
+msgstr "第 {editionNumber} / {editionTotal} 版"
 
 #: src/components/ConfirmationDialog.tsx:642
 msgid "{feeRateLabel} mojos per cost"
@@ -321,7 +321,7 @@ msgstr "<0/> {ticker} 可用"
 
 #: src/components/NftCard.tsx:374
 msgid "1 active offer"
-msgstr ""
+msgstr "1 个进行中的报价"
 
 #: src/components/confirmations/TokenConfirmation.tsx:316
 msgid "1 combined coin"
@@ -416,7 +416,7 @@ msgstr "添加"
 
 #: src/components/NftCard.tsx:535
 msgid "Add {nftName} to offer"
-msgstr ""
+msgstr "将 {nftName} 加入报价"
 
 #: src/components/OptionCard.tsx:158
 msgid "Add {optionName} to offer"
@@ -433,11 +433,11 @@ msgstr ""
 #: src/components/NftGroupCard.tsx:488
 #: src/components/NftGroupCard.tsx:491
 msgid "Add all NFTs in {cardName} to an offer"
-msgstr ""
+msgstr "将 {cardName} 中的所有 NFT 加入报价"
 
 #: src/components/NftGroupCard.tsx:492
 msgid "Add All to Offer"
-msgstr ""
+msgstr "全部加入报价"
 
 #: src/components/contacts/ContactDialog.tsx:148
 #: src/components/contacts/ContactDialog.tsx:248
@@ -485,7 +485,7 @@ msgstr "添加你要请求的资产；留空则表示无偿给出所提供资产
 #: src/components/NftCard.tsx:539
 #: src/components/OptionCard.tsx:162
 msgid "Add to Offer"
-msgstr ""
+msgstr "加入报价"
 
 #: src/components/confirmations/AddUrlConfirmation.tsx:31
 #: src/components/NftCard.tsx:486
@@ -495,11 +495,11 @@ msgstr "添加网址"
 
 #: src/components/NftCard.tsx:482
 msgid "Add URL to {nftName}"
-msgstr ""
+msgstr "为 {nftName} 添加链接"
 
 #: src/components/NftCard.tsx:782
 msgid "Add URL to NFT"
-msgstr ""
+msgstr "为 NFT 添加链接"
 
 #: src/components/selectors/TokenPicker.tsx:217
 msgid "Added"
@@ -508,7 +508,7 @@ msgstr ""
 #: src/components/MultiSelectActions.tsx:269
 #: src/components/NftGroupCard.tsx:470
 msgid "Added {addedCount} {nfts} to offer"
-msgstr ""
+msgstr "已将 {addedCount} 个 {nfts} 加入报价"
 
 #: src/components/NftCard.tsx:384
 #~ msgid "Added NFT to offer"
@@ -791,7 +791,7 @@ msgstr "资产"
 
 #: src/components/NftCard.tsx:460
 msgid "Assign profile"
-msgstr ""
+msgstr "指定个人资料"
 
 #: src/components/NftCard.tsx:466
 #: src/components/NftCard.tsx:614
@@ -800,7 +800,7 @@ msgstr "分配个人资料"
 
 #: src/components/NftCard.tsx:618
 msgid "Assign profile for {nftName}"
-msgstr ""
+msgstr "为 {nftName} 指定个人资料"
 
 #: src/components/Layout.tsx:89
 #: src/components/Header.tsx:133
@@ -863,7 +863,7 @@ msgstr "返回"
 #: src/components/NftOptions.tsx:129
 #: src/components/NftOptions.tsx:130
 msgid "Back to groups"
-msgstr ""
+msgstr "返回分组"
 
 #: src/pages/settings/AboutSettings.tsx:439
 msgid "Backend"
@@ -962,7 +962,7 @@ msgstr "销毁"
 
 #: src/components/NftCard.tsx:498
 msgid "Burn {nftName}"
-msgstr ""
+msgstr "销毁 {nftName}"
 
 #: src/components/MultiSelectActions.tsx:229
 msgid "Burn {selectedCount} selected NFTs"
@@ -1269,7 +1269,7 @@ msgstr ""
 #: src/components/NftCard.tsx:524
 #: src/components/OptionCard.tsx:149
 msgid "Click here to go to offer."
-msgstr ""
+msgstr "点击此处前往报价。"
 
 #: src/components/UpdateToast.tsx:21
 msgid "Click to view the release."
@@ -1299,7 +1299,7 @@ msgstr ""
 #: src/pages/Nft.tsx:639
 #: src/pages/Option.tsx:279
 msgid "Coin ID"
-msgstr ""
+msgstr "硬币 ID"
 
 #: src/components/AssetCoin.tsx:121
 #: src/components/ConfirmationDialog.tsx:452
@@ -1360,11 +1360,11 @@ msgstr ""
 
 #: src/pages/Nft.tsx:296
 msgid "Collection"
-msgstr ""
+msgstr "合集"
 
 #: src/components/NftGroupCard.tsx:199
 msgid "Collection {cardName}"
-msgstr ""
+msgstr "合集 {cardName}"
 
 #: src/pages/CollectionMetaData.tsx:204
 #: src/pages/CollectionMetaData.tsx:385
@@ -1373,7 +1373,7 @@ msgstr ""
 
 #: src/components/NftGroupCard.tsx:386
 msgid "Collection ID copied to clipboard"
-msgstr ""
+msgstr "合集 ID 已复制到剪贴板"
 
 #: src/pages/CollectionMetaData.tsx:380
 msgid "Collection Information"
@@ -1446,7 +1446,7 @@ msgstr ""
 
 #: src/components/NftOptions.tsx:218
 msgid "Conceal Hidden Items"
-msgstr ""
+msgstr "收起隐藏项"
 
 #: src/components/OptionOptions.tsx:146
 msgid "Conceal Hidden Options"
@@ -1584,7 +1584,7 @@ msgstr "复制"
 
 #: src/components/NftGroupCard.tsx:392
 msgid "Copy {cardName} ID to clipboard"
-msgstr ""
+msgstr "复制 {cardName} 的 ID"
 
 #: src/components/CopyBox.tsx:123
 msgid "Copy {copyValue}"
@@ -1650,7 +1650,7 @@ msgstr ""
 
 #: src/components/NftCard.tsx:590
 msgid "Copy NFT ID to clipboard"
-msgstr ""
+msgstr "复制 NFT ID"
 
 #: src/components/OfferCard.tsx:109
 msgid "Copy offer"
@@ -1720,7 +1720,7 @@ msgstr "已创建"
 #: src/pages/Nft.tsx:600
 #: src/pages/Option.tsx:242
 msgid "Created: {createdAt}"
-msgstr ""
+msgstr "创建于：{createdAt}"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:373
 msgid "Creating Offer"
@@ -1789,7 +1789,7 @@ msgstr "数据"
 
 #: src/pages/Nft.tsx:653
 msgid "Data and License Details"
-msgstr ""
+msgstr "数据与许可详情"
 
 #: src/components/confirmations/TokenConfirmation.tsx:185
 msgid "Data copied to clipboard"
@@ -2017,7 +2017,7 @@ msgstr "描述"
 
 #: src/components/NftCard.tsx:353
 msgid "Deselect NFT"
-msgstr ""
+msgstr "取消选择 NFT"
 
 #: src/components/OfferSummaryCard.tsx:29
 #: src/components/OfferTileCard.tsx:38
@@ -2043,7 +2043,7 @@ msgstr "详情"
 #: src/pages/Nft.tsx:508
 #: src/pages/Nft.tsx:560
 msgid "Dexie"
-msgstr ""
+msgstr "Dexie"
 
 #: src/pages/MakeOffer.tsx:380
 #~ msgid "Dexie Link"
@@ -2124,7 +2124,7 @@ msgstr ""
 
 #: src/components/NftCard.tsx:794
 msgid "Edit Nft Profile"
-msgstr ""
+msgstr "编辑 NFT 个人资料"
 
 #: src/components/MultiSelectActions.tsx:364
 msgid "Edit NFT Profile"
@@ -2132,14 +2132,14 @@ msgstr ""
 
 #: src/components/NftCard.tsx:460
 msgid "Edit profile"
-msgstr ""
+msgstr "编辑个人资料"
 
 #: src/components/confirmations/NftConfirmation.tsx:59
 #: src/components/MultiSelectActions.tsx:218
 #: src/components/MultiSelectActions.tsx:303
 #: src/components/NftCard.tsx:468
 msgid "Edit Profile"
-msgstr ""
+msgstr "编辑个人资料"
 
 #: src/components/MultiSelectActions.tsx:214
 msgid "Edit profile for {selectedCount} selected NFTs"
@@ -2155,7 +2155,7 @@ msgstr ""
 
 #: src/pages/Nft.tsx:285
 msgid "Edition"
-msgstr ""
+msgstr "版本"
 
 #: src/pages/Nft.tsx:163
 #~ msgid "Edition {0} of {1}"
@@ -2460,7 +2460,7 @@ msgstr ""
 #: src/components/NftOptions.tsx:139
 #: src/components/NftOptions.tsx:140
 msgid "Export NFTs"
-msgstr ""
+msgstr "导出 NFT"
 
 #: src/components/OptionOptions.tsx:118
 #: src/components/OptionOptions.tsx:119
@@ -2485,7 +2485,7 @@ msgstr "外部链接"
 
 #: src/components/NftGroupCard.tsx:484
 msgid "Failed to add NFTs to offer"
-msgstr ""
+msgstr "无法将 NFT 加入报价"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:115
 #~ msgid "Failed to auto-upload offer {0} to {1}. Stopping.: {error}"
@@ -2714,17 +2714,17 @@ msgstr ""
 #: src/components/NftOptions.tsx:309
 #: src/components/NftOptions.tsx:313
 msgid "Group by Collections"
-msgstr ""
+msgstr "按合集分组"
 
 #: src/components/NftOptions.tsx:345
 #: src/components/NftOptions.tsx:349
 msgid "Group by Minters"
-msgstr ""
+msgstr "按铸造者分组"
 
 #: src/components/NftOptions.tsx:327
 #: src/components/NftOptions.tsx:331
 msgid "Group by Owners"
-msgstr ""
+msgstr "按持有人分组"
 
 #: src/components/NftOptions.tsx:179
 #~ msgid "Group Collections"
@@ -2737,7 +2737,7 @@ msgstr ""
 
 #: src/components/NftOptions.tsx:89
 msgid "Group options: currently grouped by {groupMode}"
-msgstr ""
+msgstr "分组选项：当前按 {groupMode} 分组"
 
 #: src/components/HandleChangeDialog.tsx:40
 msgid "Handle changed"
@@ -2806,11 +2806,11 @@ msgstr "隐藏"
 
 #: src/components/NftGroupCard.tsx:341
 msgid "Hide {cardName}"
-msgstr ""
+msgstr "隐藏 {cardName}"
 
 #: src/components/NftCard.tsx:570
 msgid "Hide {nftName}"
-msgstr ""
+msgstr "隐藏 {nftName}"
 
 #: src/components/OptionCard.tsx:187
 msgid "Hide {optionName}"
@@ -2822,7 +2822,7 @@ msgstr ""
 
 #: src/components/NftOptions.tsx:208
 msgid "Hide hidden items"
-msgstr ""
+msgstr "不显示隐藏项"
 
 #: src/components/NftOptions.tsx:240
 #~ msgid "Hide Hidden Items"
@@ -2883,11 +2883,11 @@ msgstr ""
 
 #: src/components/NftGroupCard.tsx:217
 msgid "Icon for {name}"
-msgstr ""
+msgstr "{name} 的图标"
 
 #: src/components/NftGroupCard.tsx:277
 msgid "ID: {cardId}"
-msgstr ""
+msgstr "ID：{cardId}"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:668
 msgid "If the coins you're offering add up to more than the offered amounts, they will first be split into coins of the exact amounts, so the rest of your balance stays spendable. The offer stays pending, and won't be uploaded to marketplaces, until that transaction is confirmed."
@@ -3153,7 +3153,7 @@ msgstr "启动器Id"
 #: src/components/AssetCoin.tsx:112
 #: src/pages/Nft.tsx:267
 msgid "Launcher ID"
-msgstr ""
+msgstr "启动器 ID"
 
 #: src/components/confirmations/AddUrlConfirmation.tsx:56
 #: src/components/confirmations/NftConfirmation.tsx:129
@@ -3212,7 +3212,7 @@ msgstr ""
 
 #: src/components/NftGroupCard.tsx:160
 msgid "Loading collection"
-msgstr ""
+msgstr "正在加载合集"
 
 #: src/pages/CollectionMetaData.tsx:134
 msgid "Loading Collection..."
@@ -3236,7 +3236,7 @@ msgstr ""
 
 #: src/components/NftGroupCard.tsx:160
 msgid "Loading profile"
-msgstr ""
+msgstr "正在加载个人资料"
 
 #: src/components/ThemeSelector.tsx:17
 #: src/components/ThemeSelector.tsx:134
@@ -3268,7 +3268,7 @@ msgstr ""
 #: src/pages/Nft.tsx:593
 #: src/pages/Option.tsx:235
 msgid "Local Offer"
-msgstr ""
+msgstr "本地报价"
 
 #: src/pages/Option.tsx:213
 msgid "Local Offers"
@@ -3431,7 +3431,7 @@ msgstr ""
 
 #: src/components/NftGroupCard.tsx:202
 msgid "Minter {cardName}"
-msgstr ""
+msgstr "铸造者 {cardName}"
 
 #: src/pages/CollectionMetaData.tsx:210
 #: src/pages/Nft.tsx:400
@@ -3445,7 +3445,7 @@ msgstr "铸造者DID"
 
 #: src/components/NftGroupCard.tsx:389
 msgid "Minter ID copied to clipboard"
-msgstr ""
+msgstr "铸造者 ID 已复制到剪贴板"
 
 #: src/components/NftPageTitle.tsx:42
 msgid "Minters"
@@ -3654,7 +3654,7 @@ msgstr "NFT"
 #: src/components/confirmations/NftConfirmation.tsx:116
 #: src/components/NftCard.tsx:322
 msgid "NFT artwork for {nftName}"
-msgstr ""
+msgstr "{nftName} 的 NFT 图像"
 
 #: src/components/NftCard.tsx:222
 #~ msgid "NFT artwork for unnamed NFT"
@@ -3666,11 +3666,11 @@ msgstr ""
 
 #: src/components/NftCard.tsx:394
 msgid "NFT details"
-msgstr ""
+msgstr "NFT 详情"
 
 #: src/components/NftOptions.tsx:98
 msgid "NFT filtering and sorting options"
-msgstr ""
+msgstr "NFT 筛选与排序选项"
 
 #: src/components/selectors/OfferAssetRow.tsx:129
 msgid "NFT found"
@@ -3690,7 +3690,7 @@ msgstr "NFT ID（nft1…）"
 
 #: src/components/NftCard.tsx:588
 msgid "NFT ID copied to clipboard"
-msgstr ""
+msgstr "NFT ID 已复制到剪贴板"
 
 #: src/pages/MakeOffer.tsx:252
 msgid "NFT offers"
@@ -3710,11 +3710,11 @@ msgstr "NFT 报价"
 
 #: src/pages/Nft.tsx:185
 msgid "NFT Preview"
-msgstr ""
+msgstr "NFT 预览"
 
 #: src/components/NftOptions.tsx:122
 msgid "NFT view options"
-msgstr ""
+msgstr "NFT 视图选项"
 
 #: src/components/MultiSelectActions.tsx:266
 #: src/components/Nav.tsx:62
@@ -3775,7 +3775,7 @@ msgstr ""
 
 #: src/pages/Nft.tsx:464
 msgid "No Dexie offers requesting this NFT"
-msgstr ""
+msgstr "没有在 Dexie 上请求此 NFT 的报价"
 
 #: src/components/CoinList.tsx:301
 #: src/components/CoinList.tsx:306
@@ -3785,7 +3785,7 @@ msgstr ""
 #: src/components/NftOptions.tsx:291
 #: src/components/NftOptions.tsx:295
 msgid "No Grouping"
-msgstr ""
+msgstr "不分组"
 
 #: src/components/contacts/ResolvedHandlesView.tsx:121
 msgid "No handles have been resolved yet. Enter an @handle as a recipient to resolve it."
@@ -4010,7 +4010,7 @@ msgstr "提供"
 
 #: src/pages/Nft.tsx:473
 msgid "Offered in exchange:"
-msgstr ""
+msgstr "提供的交换内容："
 
 #: src/pages/MakeOffer.tsx:83
 #~ msgid "Offered XCH amount must be a positive number."
@@ -4036,7 +4036,7 @@ msgstr "报价已创建"
 
 #: src/pages/Nft.tsx:459
 msgid "Offers Requesting This NFT"
-msgstr ""
+msgstr "请求此 NFT 的报价"
 
 #: src/pages/MakeOffer.tsx:421
 #~ msgid "Ok"
@@ -4196,11 +4196,11 @@ msgstr ""
 
 #: src/components/NftGroupCard.tsx:294
 msgid "Options for {cardName}"
-msgstr ""
+msgstr "{cardName} 的选项"
 
 #: src/components/NftCard.tsx:429
 msgid "Options for {nftName}"
-msgstr ""
+msgstr "{nftName} 的选项"
 
 #: src/pages/Offers.tsx:293
 msgid "or paste an offer with"
@@ -4257,7 +4257,7 @@ msgstr ""
 
 #: src/pages/Nft.tsx:394
 msgid "Ownership"
-msgstr ""
+msgstr "所有权"
 
 #: src/components/Pagination.tsx:51
 #: src/components/Pagination.tsx:52
@@ -4507,7 +4507,7 @@ msgstr "个人资料"
 
 #: src/components/NftGroupCard.tsx:201
 msgid "Profile {cardName}"
-msgstr ""
+msgstr "个人资料 {cardName}"
 
 #: src/components/confirmations/CreateProfileConfirmation.tsx:17
 msgid "Profile Creation"
@@ -4524,7 +4524,7 @@ msgstr ""
 #: src/components/confirmations/NftConfirmation.tsx:102
 #: src/components/NftGroupCard.tsx:388
 msgid "Profile ID copied to clipboard"
-msgstr ""
+msgstr "个人资料 ID 已复制到剪贴板"
 
 #: src/components/AssignNftDialog.tsx:54
 #: src/pages/MintNft.tsx:61
@@ -4573,7 +4573,7 @@ msgstr ""
 
 #: src/components/NftCard.tsx:553
 msgid "Re-downloading NFT data"
-msgstr ""
+msgstr "正在重新下载 NFT 数据"
 
 #: src/components/Layout.tsx:60
 msgid "Read-only wallet"
@@ -4638,11 +4638,11 @@ msgstr ""
 
 #: src/components/NftCard.tsx:559
 msgid "Redownload"
-msgstr ""
+msgstr "重新下载"
 
 #: src/components/NftCard.tsx:555
 msgid "Redownload {nftName}"
-msgstr ""
+msgstr "重新下载 {nftName}"
 
 #: src/components/NftCard.tsx:382
 #~ msgid "Redownloading NFT data"
@@ -4720,7 +4720,7 @@ msgstr ""
 
 #: src/pages/Nft.tsx:537
 msgid "Requesting in exchange:"
-msgstr ""
+msgstr "请求的交换内容："
 
 #: src/pages/settings/SecuritySettings.tsx:56
 msgid "Require biometrics for sensitive actions"
@@ -4789,7 +4789,7 @@ msgstr ""
 
 #: src/components/NftOptions.tsx:220
 msgid "Reveal Hidden Items"
-msgstr ""
+msgstr "显示隐藏项"
 
 #: src/components/OptionOptions.tsx:147
 msgid "Reveal Hidden Options"
@@ -4910,7 +4910,7 @@ msgstr "保存助记词"
 
 #: src/pages/Nft.tsx:260
 msgid "Save Theme"
-msgstr ""
+msgstr "保存主题"
 
 #: src/components/AddressContacts.tsx:152
 msgid "Saved as @{handle}, which resolves to this address"
@@ -4934,7 +4934,7 @@ msgstr ""
 
 #: src/pages/Nft.tsx:259
 msgid "Saving..."
-msgstr ""
+msgstr "正在保存…"
 
 #: src/pages/Offers.tsx:252
 msgid "Scan an offer from an NFC tag"
@@ -5015,7 +5015,7 @@ msgstr "搜索日志…"
 
 #: src/components/NftOptions.tsx:103
 msgid "Search NFTs..."
-msgstr ""
+msgstr "搜索 NFT…"
 
 #: src/components/selectors/OptionPicker.tsx:47
 msgid "Search options or paste an option ID"
@@ -5135,7 +5135,7 @@ msgstr "选择网络"
 
 #: src/components/NftCard.tsx:353
 msgid "Select NFT"
-msgstr ""
+msgstr "选择 NFT"
 
 #: src/components/OfferSummaryCard.tsx:29
 #: src/components/OfferTileCard.tsx:38
@@ -5208,7 +5208,7 @@ msgstr ""
 #: src/components/MultiSelectActions.tsx:270
 #: src/components/NftGroupCard.tsx:471
 msgid "Selected NFTs are already in the offer"
-msgstr ""
+msgstr "所选 NFT 已在报价中"
 
 #: src/components/OffersMultiSelectActions.tsx:71
 msgid "Selected offers actions"
@@ -5314,11 +5314,11 @@ msgstr "显示"
 
 #: src/components/NftGroupCard.tsx:341
 msgid "Show {cardName}"
-msgstr ""
+msgstr "显示 {cardName}"
 
 #: src/components/NftCard.tsx:570
 msgid "Show {nftName}"
-msgstr ""
+msgstr "显示 {nftName}"
 
 #: src/components/OptionCard.tsx:188
 msgid "Show {optionName}"
@@ -5343,7 +5343,7 @@ msgstr "显示强化地址"
 
 #: src/components/NftOptions.tsx:208
 msgid "Show hidden items"
-msgstr ""
+msgstr "显示隐藏项"
 
 #: src/components/NftOptions.tsx:242
 #~ msgid "Show Hidden Items"
@@ -5510,7 +5510,7 @@ msgstr ""
 #: src/components/OptionOptions.tsx:154
 #: src/components/TokenOptions.tsx:186
 msgid "Sort by Name"
-msgstr ""
+msgstr "按名称排序"
 
 #: src/components/NftOptions.tsx:254
 #~ msgid "Sort by recent"
@@ -5519,7 +5519,7 @@ msgstr ""
 #: src/components/NftOptions.tsx:249
 #: src/components/OptionOptions.tsx:161
 msgid "Sort by Recent"
-msgstr ""
+msgstr "按时间排序"
 
 #: src/components/TransactionOptions.tsx:143
 msgid "Sort Descending"
@@ -5640,7 +5640,7 @@ msgstr "状态"
 #: src/pages/Nft.tsx:596
 #: src/pages/Option.tsx:238
 msgid "Status: {offerStatus}"
-msgstr ""
+msgstr "状态：{offerStatus}"
 
 #: src/pages/settings/ConnectionSettings.tsx:172
 msgid "Stop"
@@ -5730,7 +5730,7 @@ msgstr ""
 #: src/components/CardSizeToggle.tsx:27
 #: src/components/NftOptions.tsx:180
 msgid "Switch to large card size"
-msgstr ""
+msgstr "切换到大卡片"
 
 #: src/components/ViewToggle.tsx:18
 msgid "Switch to list view"
@@ -5740,15 +5740,15 @@ msgstr ""
 #: src/components/CardSizeToggle.tsx:26
 #: src/components/NftOptions.tsx:179
 msgid "Switch to small card size"
-msgstr ""
+msgstr "切换到小卡片"
 
 #: src/components/NftOptions.tsx:239
 msgid "Switch to sort by name"
-msgstr ""
+msgstr "切换为按名称排序"
 
 #: src/components/NftOptions.tsx:238
 msgid "Switch to sort by recent"
-msgstr ""
+msgstr "切换为按时间排序"
 
 #: src/components/WalletSwitcher.tsx:272
 #: src/components/WalletSwitcher.tsx:386
@@ -5820,7 +5820,7 @@ msgstr "目标节点"
 #: src/pages/Nft.tsx:634
 #: src/pages/Option.tsx:271
 msgid "Technical Information"
-msgstr ""
+msgstr "技术信息"
 
 #: src/pages/settings/GeneralSettings.tsx:52
 msgid "Temporarily unavailable: no market lists this coin yet, so balances stay in coin amounts only"
@@ -5989,7 +5989,7 @@ msgstr ""
 
 #: src/pages/Nft.tsx:257
 msgid "Theme Saved"
-msgstr ""
+msgstr "主题已保存"
 
 #: src/components/ThemeCard.tsx:155
 msgid "Theme selected"
@@ -6142,7 +6142,7 @@ msgstr "这不是有效的期权 ID。"
 
 #: src/pages/Nft.tsx:526
 msgid "This NFT is not currently offered for sale on Dexie"
-msgstr ""
+msgstr "此 NFT 目前在 Dexie 上未被挂售"
 
 #: src/components/selectors/AssetSelector.tsx:485
 msgid "This NFT is part of an open offer"
@@ -6154,7 +6154,7 @@ msgstr ""
 
 #: src/pages/Nft.tsx:521
 msgid "This NFT Offered For Sale"
-msgstr ""
+msgstr "此 NFT 正在挂售"
 
 #: src/lib/nftUpdater.ts:14
 msgid "This NFT uses an unrecognized metadata updater, so its owner may be able to change or replace its metadata, including its name and image."
@@ -6632,7 +6632,7 @@ msgstr "转移"
 #: src/components/NftCard.tsx:444
 #: src/components/NftCard.tsx:608
 msgid "Transfer {nftName}"
-msgstr ""
+msgstr "转移 {nftName}"
 
 #: src/components/MultiSelectActions.tsx:199
 msgid "Transfer {selectedCount} selected NFTs"
@@ -6650,7 +6650,7 @@ msgstr ""
 
 #: src/components/NftCard.tsx:770
 msgid "Transfer Nft"
-msgstr ""
+msgstr "转移 NFT"
 
 #: src/components/MultiSelectActions.tsx:352
 #: src/components/NftCard.tsx:604
@@ -6783,14 +6783,14 @@ msgstr "未命名"
 #: src/components/NftGroupCard.tsx:124
 #: src/pages/CollectionMetaData.tsx:164
 msgid "Unnamed Collection"
-msgstr ""
+msgstr "未命名合集"
 
 #: src/components/confirmations/AddUrlConfirmation.tsx:25
 #: src/components/confirmations/NftConfirmation.tsx:108
 #: src/components/NftCard.tsx:296
 #: src/components/selectors/NftPicker.tsx:111
 msgid "Unnamed NFT"
-msgstr ""
+msgstr "未命名 NFT"
 
 #: src/components/selectors/OptionPicker.tsx:72
 msgid "Unnamed option"
@@ -7036,12 +7036,12 @@ msgstr "版本、更新、日志级别与日志"
 
 #: src/components/NftGroupCard.tsx:311
 msgid "View {cardName} Metadata"
-msgstr ""
+msgstr "查看 {cardName} 的元数据"
 
 #: src/components/NftGroupCard.tsx:325
 #: src/components/NftGroupCard.tsx:370
 msgid "View {cardName} on Mintgarden"
-msgstr ""
+msgstr "在 Mintgarden 上查看 {cardName}"
 
 #: src/components/TokenColumns.tsx:68
 msgid "View {name} token details"
@@ -7077,7 +7077,7 @@ msgstr ""
 
 #: src/components/NftGroupCard.tsx:315
 msgid "View Metadata"
-msgstr ""
+msgstr "查看元数据"
 
 #: src/components/dialogs/ViewOfferDialog.tsx:47
 #: src/pages/Nft.tsx:494
@@ -7102,7 +7102,7 @@ msgstr "在 dexie 上查看"
 #: src/components/NftGroupCard.tsx:329
 #: src/components/NftGroupCard.tsx:374
 msgid "View on Mintgarden"
-msgstr ""
+msgstr "在 Mintgarden 上查看"
 
 #: src/pages/CollectionMetaData.tsx:302
 msgid "View on MintGarden"
@@ -7111,7 +7111,7 @@ msgstr ""
 #: src/pages/CollectionMetaData.tsx:323
 #: src/pages/Nft.tsx:352
 msgid "View on Spacescan.io"
-msgstr ""
+msgstr "在 Spacescan.io 上查看"
 
 #: src/components/NftOptions.tsx:92
 #: src/components/OfferOptions.tsx:83
