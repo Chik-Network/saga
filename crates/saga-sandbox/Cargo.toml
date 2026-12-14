@@ -1,6 +1,6 @@
 [package]
 name = "saga-sandbox"
-version = "0.14.0"
+version = "0.14.1"
 edition = "2024"
 license = "Apache-2.0"
 description = "A throwaway Saga backend on a simulated chain, for testing the UI in a browser."

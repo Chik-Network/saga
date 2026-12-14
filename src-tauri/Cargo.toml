@@ -1,6 +1,6 @@
 [package]
 name = "saga-tauri"
-version = "0.14.0"
+version = "0.14.1"
 default-run = "saga-tauri"
 description = "A next generation Chik wallet."
 authors = ["Rigidity <me@rigidnetwork.com>"]
