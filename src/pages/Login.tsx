@@ -243,7 +243,7 @@ function Welcome() {
 
       <div className='text-center mt-4'>
         <Trans>
-          Create or import a local wallet on this device. No Sage account is
+          Create or import a local wallet on this device. No Saga account is
           required.
         </Trans>
       </div>

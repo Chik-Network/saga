@@ -1776,8 +1776,12 @@ msgid "Create Offer"
 msgstr "Crear Oferta"
 
 #: src/pages/Login.tsx:245
-msgid "Create or import a local wallet on this device. No Sage account is required."
+msgid "Create or import a local wallet on this device. No Saga account is required."
 msgstr ""
+
+#: src/pages/Login.tsx:245
+#~ msgid "Create or import a local wallet on this device. No Sage account is required."
+#~ msgstr ""
 
 #: src/pages/CreateProfile.tsx:57
 #: src/pages/CreateProfile.tsx:99

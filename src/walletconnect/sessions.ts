@@ -27,7 +27,7 @@ export const USER_REJECTED_PROPOSAL = {
 export const WRONG_WALLET_ERROR = {
   code: 4100,
   message:
-    'This session is for a wallet or network which is not active in Sage',
+    'This session is for a wallet or network which is not active in Saga',
   data: JSON.stringify({ code: 'wrong_wallet' }),
 };
 
