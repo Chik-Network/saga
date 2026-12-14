@@ -56,4 +56,18 @@ jobs:
         # Trusted publishing keeps this step credential-free. A token cannot take over: the
         # publishing account requires 2FA, and npm answers a non-bypass token by staging the
         # release behind a "0.0.0-stage" placeholder instead of publishing it.
-        run: npm publish
+        #
+        # Published versions are immutable, so a tag whose version already sits on the registry
+        # (a re-run, or a release reverted and re-tagged) has nothing to do. Ask first: npm
+        # answers the upload itself with "cannot publish over the previously published version",
+        # which fails the run for no benefit.
+        run: |
+          name=$(node -p "require('./package.json').name")
+          version=$(node -p "require('./package.json').version")
+
+          if npm view "$name@$version" version > /dev/null 2>&1; then
+            echo "::notice::$name@$version is already published, so there is nothing to upload."
+            exit 0
+          fi
+
+          npm publish
