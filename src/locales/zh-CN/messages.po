@@ -208,11 +208,11 @@ msgstr "{outputCount} 个硬币"
 #: src/components/Pagination.tsx:137
 #: src/components/SimplePagination.tsx:51
 msgid "{pageSize} items per page"
-msgstr ""
+msgstr "每页 {pageSize} 条"
 
 #: src/components/Nav.tsx:168
 msgid "{peerCount, plural, one {# peer synced} other {# peers synced}}"
-msgstr ""
+msgstr "已同步 {peerCount} 个节点"
 
 #: src/components/Layout.tsx:83
 #: src/components/Header.tsx:131
@@ -241,7 +241,7 @@ msgstr "{peersToDeleteCount, plural, one {将暂时阻止与该节点的连接.}
 
 #: src/components/ui/auto-fee-input.tsx:114
 msgid "{rate} mojos/cost"
-msgstr ""
+msgstr "{rate} mojos/单位成本"
 
 #: src/components/ClawbackCoinsCard.tsx:405
 msgid "{selectedCoinCount} {selectedCoinLabel} selected"
@@ -261,7 +261,7 @@ msgstr "已选择 {selectedCount}"
 
 #: src/components/ui/auto-fee-input.tsx:148
 msgid "{shownRate} mojos/cost"
-msgstr ""
+msgstr "{shownRate} mojos/单位成本"
 
 #: src/components/contacts/ContactsView.tsx:254
 msgid "{skipped, plural, one {# was skipped because it was invalid or already saved.} other {# were skipped because they were invalid or already saved.}}"
@@ -329,7 +329,7 @@ msgstr "1 个已合并硬币"
 
 #: src/components/contacts/ContactStatusBadge.tsx:57
 msgid "A chain reorganization may have undone the coins this was verified against. It must be verified again before it can be used."
-msgstr ""
+msgstr "链上重组可能已撤销此验证所依据的硬币，必须重新验证后才能使用。"
 
 #: src/pages/settings/NetworkSettings.tsx:185
 msgid "A more lightweight sync that only checks unseen blocks"
@@ -341,7 +341,7 @@ msgstr "更轻量的同步方式，只检查未见过的区块。下次打开钱
 
 #: src/components/contacts/ContactStatusBadge.tsx:47
 msgid "A raw address, which is used exactly as saved."
-msgstr ""
+msgstr "原始地址，将完全按保存的内容使用。"
 
 #: src/pages/MakeOffer.tsx:101
 msgid "A request-only offer requires a network fee."
@@ -543,7 +543,7 @@ msgstr "此地址属于你的钱包"
 
 #: src/components/contacts/ContactStatusBadge.tsx:34
 msgid "Address changed"
-msgstr ""
+msgstr "地址已变更"
 
 #: src/components/AddressHandles.tsx:142
 #: src/components/AssetCoin.tsx:93
@@ -576,7 +576,7 @@ msgstr "在钱包中未找到该地址"
 
 #: src/components/contacts/ContactDialog.tsx:190
 msgid "Address or Handle"
-msgstr ""
+msgstr "地址或别名"
 
 #: src/pages/Addresses.tsx:177
 msgid "Address to check"
@@ -703,7 +703,7 @@ msgstr ""
 
 #: src/components/Nav.tsx:113
 msgid "Apps"
-msgstr ""
+msgstr "应用"
 
 #: src/components/ThemeCard.tsx:204
 #~ msgid "Are you sure you want to delete the theme \"{0}\"?"
@@ -884,7 +884,7 @@ msgstr "余额已复制到剪贴板"
 
 #: src/components/ui/masked-input.tsx:182
 msgid "Balance minus fee"
-msgstr ""
+msgstr "余额扣除手续费"
 
 #: src/pages/CollectionMetaData.tsx:184
 msgid "Banner for {collectionName}"
@@ -892,7 +892,7 @@ msgstr ""
 
 #: src/components/ui/auto-fee-input.tsx:181
 msgid "Below the minimum of {minimumRate} mojos per cost. The transaction may never be confirmed."
-msgstr ""
+msgstr "低于每单位成本 {minimumRate} mojos 的下限。交易可能永远无法确认。"
 
 #: src/pages/settings/SecuritySettings.tsx:55
 msgid "Biometric Authentication"
@@ -998,7 +998,7 @@ msgstr "禁用此功能后, 将创建一个冷钱包, 该钱包无法签署交�
 #: src/components/ui/masked-input.tsx:385
 #: src/components/ui/masked-input.tsx:399
 msgid "Calculate the fee automatically"
-msgstr ""
+msgstr "自动计算手续费"
 
 #: src/components/AssignNftDialog.tsx:143
 #: src/components/ConfirmationDialog.tsx:651
@@ -1356,7 +1356,7 @@ msgstr "冷钱包无法签名交易。请复制 JSON 并在外部签名。"
 #: src/components/Layout.tsx:121
 #: src/components/Layout.tsx:132
 msgid "Collapse sidebar"
-msgstr ""
+msgstr "收起侧栏"
 
 #: src/pages/Nft.tsx:296
 msgid "Collection"
@@ -1521,7 +1521,7 @@ msgstr "正在连接…"
 
 #: src/components/contacts/ContactDialog.tsx:177
 msgid "Contact name"
-msgstr ""
+msgstr "联系人名称"
 
 #: src/components/AddressContacts.tsx:71
 msgid "Contact: {name}"
@@ -1753,7 +1753,7 @@ msgstr "当前数据库的统计与健康信息"
 
 #: src/components/Pagination.tsx:76
 msgid "Current page {page} of {totalPages}"
-msgstr ""
+msgstr "当前第 {page} 页，共 {totalPages} 页"
 
 #: src/pages/Themes.tsx:104
 #~ msgid "Current Theme"
@@ -1769,11 +1769,11 @@ msgstr "当前主题：{currentThemeName}"
 
 #: src/components/ui/auto-fee-input.tsx:99
 msgid "Custom"
-msgstr ""
+msgstr "自定义"
 
 #: src/components/ui/auto-fee-input.tsx:126
 msgid "Custom rate"
-msgstr ""
+msgstr "自定义费率"
 
 #: src/pages/settings/WalletSettings.tsx:573
 msgid "Danger Zone"
@@ -2093,7 +2093,7 @@ msgstr "确定"
 
 #: src/components/Nav.tsx:178
 msgid "Downloading {checkedFiles} / {totalFiles}"
-msgstr ""
+msgstr "正在下载 {checkedFiles} / {totalFiles}"
 
 #: src/components/ExpirationInput.tsx:133
 msgid "Duration"
@@ -2120,7 +2120,7 @@ msgstr "编辑"
 
 #: src/components/contacts/ContactDialog.tsx:148
 msgid "Edit Contact"
-msgstr ""
+msgstr "编辑联系人"
 
 #: src/components/NftCard.tsx:794
 msgid "Edit Nft Profile"
@@ -2188,7 +2188,7 @@ msgstr "启用追回"
 #: src/components/ui/masked-input.tsx:384
 #: src/components/ui/masked-input.tsx:397
 msgid "Enter a custom fee"
-msgstr ""
+msgstr "输入自定义手续费"
 
 #: src/components/dialogs/AddKeyDialog.tsx:82
 msgid "Enter a mnemonic, secret key or public key"
@@ -2221,7 +2221,7 @@ msgstr "输入地址或 @别名"
 #: src/components/ui/masked-input.tsx:193
 #: src/components/ui/masked-input.tsx:199
 msgid "Enter an amount instead"
-msgstr ""
+msgstr "改为输入金额"
 
 #: src/components/ImportWatchWalletForm.tsx:37
 msgid "Enter at least one address"
@@ -2259,7 +2259,7 @@ msgstr ""
 
 #: src/components/ui/auto-fee-input.tsx:129
 msgid "Enter mojos per cost"
-msgstr ""
+msgstr "输入每单位成本 mojos"
 
 #: src/pages/Send.tsx:395
 msgid "Enter multiple distinct addresses"
@@ -2375,7 +2375,7 @@ msgstr "行权期权"
 #: src/components/Layout.tsx:121
 #: src/components/Layout.tsx:132
 msgid "Expand sidebar"
-msgstr ""
+msgstr "展开侧栏"
 
 #: src/components/Layout.tsx:119
 #: src/components/Layout.tsx:128
@@ -2566,7 +2566,7 @@ msgstr "手续费"
 
 #: src/components/ui/auto-fee-input.tsx:135
 msgid "Fee estimates aren't available, so every speed pays the recommended rate."
-msgstr ""
+msgstr "无法获取手续费估算，因此所有速度档均按推荐费率计费。"
 
 #: src/components/ConfirmationDialog.tsx:218
 msgid "Fee exceeds recommended maximum of 0.001 {ticker}"
@@ -2579,11 +2579,11 @@ msgstr "每个报价手续费："
 #: src/components/ui/auto-fee-input.tsx:146
 #: src/components/ui/auto-fee-input.tsx:154
 msgid "Fee rate in mojos per cost"
-msgstr ""
+msgstr "手续费费率（每单位成本 mojos）"
 
 #: src/components/ui/auto-fee-input.tsx:91
 msgid "Fee speed"
-msgstr ""
+msgstr "手续费速度"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:575
 msgid "Fees"
@@ -2591,7 +2591,7 @@ msgstr "手续费"
 
 #: src/components/ui/masked-input.tsx:248
 msgid "Fees subtracted when applicable"
-msgstr ""
+msgstr "适用时扣除手续费"
 
 #: src/pages/Settings.tsx:85
 msgid "Fees, clawback, expiration and cold wallets"
@@ -2693,7 +2693,7 @@ msgstr "给钱包起一个好记的名字"
 
 #: src/components/Pagination.tsx:115
 msgid "Go to next page"
-msgstr ""
+msgstr "下一页"
 
 #: src/components/Pagination.tsx:87
 #~ msgid "Go to page {0}"
@@ -2701,11 +2701,11 @@ msgstr ""
 
 #: src/components/Pagination.tsx:89
 msgid "Go to page {page}"
-msgstr ""
+msgstr "转到第 {page} 页"
 
 #: src/components/Pagination.tsx:60
 msgid "Go to previous page"
-msgstr ""
+msgstr "上一页"
 
 #: src/components/Header.tsx:122
 #~ msgid "Go to wallet"
@@ -2753,7 +2753,7 @@ msgstr "提交前会再次检查别名。若届时某些别名解析到其他地
 
 #: src/components/contacts/ContactDialog.tsx:76
 msgid "Handles are not supported in this build"
-msgstr ""
+msgstr "此版本不支持别名"
 
 #: src/pages/Addresses.tsx:228
 #~ msgid "Hardened addresses"
@@ -3004,7 +3004,7 @@ msgstr ""
 
 #: src/components/ui/masked-input.tsx:41
 msgid "Invalid number {pastedText}"
-msgstr ""
+msgstr "数字无效：{pastedText}"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:280
 msgid "Invalid spend bundle"
@@ -3030,7 +3030,7 @@ msgstr "发行代币"
 
 #: src/components/Pagination.tsx:125
 msgid "Items per page"
-msgstr ""
+msgstr "每页条目数"
 
 #: src/components/WalletCard.tsx:440
 msgid "Its keys will stay in the keychain, under Advanced in Settings."
@@ -3139,7 +3139,7 @@ msgstr "最近验证的地址"
 
 #: src/components/contacts/ContactStatusBadge.tsx:53
 msgid "Last verified more than a day ago, so it may have changed. It's verified again when you send to it."
-msgstr ""
+msgstr "上次验证已超过一天，可能已变更。向其发送时会重新验证。"
 
 #: src/pages/settings/AboutSettings.tsx:102
 msgid "Latest Version"
@@ -3324,7 +3324,7 @@ msgstr "交易手续费偏低"
 
 #: src/components/Nav.tsx:46
 msgid "Main navigation"
-msgstr ""
+msgstr "主导航"
 
 #: src/pages/CreateWallet.tsx:302
 msgid "Make sure you have saved your mnemonic. You will not be able to access it later, since it will not be saved in the wallet. You will also not be able to make transactions with this wallet."
@@ -3478,7 +3478,7 @@ msgstr ""
 
 #: src/components/ui/auto-fee-input.tsx:168
 msgid "mojos/cost"
-msgstr ""
+msgstr "mojos/单位成本"
 
 #: src/components/contacts/ContactsView.tsx:333
 msgid "More address book actions"
@@ -3535,7 +3535,7 @@ msgstr "需提供名称"
 
 #: src/components/contacts/ContactDialog.tsx:68
 msgid "Name must be at most 64 characters"
-msgstr ""
+msgstr "名称最多 64 个字符"
 
 #: src/components/TokenCard.tsx:251
 msgid "Name of this token"
@@ -3567,7 +3567,7 @@ msgstr ""
 
 #: src/components/contacts/ContactStatusBadge.tsx:36
 msgid "Needs verification"
-msgstr ""
+msgstr "需要验证"
 
 #: src/components/WalletCard.tsx:522
 #: src/pages/settings/NetworkSettings.tsx:57
@@ -3921,7 +3921,7 @@ msgstr "近期未验证"
 
 #: src/components/contacts/ContactStatusBadge.tsx:28
 msgid "Not verified yet"
-msgstr ""
+msgstr "尚未验证"
 
 #: src/components/contacts/ContactDialog.tsx:227
 #: src/contexts/WalletConnectContext.tsx:939
@@ -3931,7 +3931,7 @@ msgstr "备注"
 
 #: src/components/contacts/ContactDialog.tsx:82
 msgid "Note must be at most 1000 characters"
-msgstr ""
+msgstr "备注最多 1000 个字符"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:412
 msgid "Nothing offered."
@@ -4180,7 +4180,7 @@ msgstr "正在铸造期权"
 
 #: src/components/contacts/ContactDialog.tsx:232
 msgid "Optional private note"
-msgstr ""
+msgstr "可选的私有备注"
 
 #: src/components/OptionListView.tsx:29
 msgid "options"
@@ -4188,7 +4188,7 @@ msgstr "个期权"
 
 #: src/components/Nav.tsx:79
 msgid "Options"
-msgstr ""
+msgstr "期权"
 
 #: src/lib/exportOptions.ts:77
 msgid "Options exported successfully"
@@ -4208,7 +4208,7 @@ msgstr ""
 
 #: src/components/contacts/ContactStatusBadge.tsx:32
 msgid "Outdated"
-msgstr ""
+msgstr "已过期"
 
 #: src/pages/Themes.tsx:234
 msgid "Outline"
@@ -4266,7 +4266,7 @@ msgstr "所有权"
 
 #: src/components/Pagination.tsx:103
 msgid "Page {page}"
-msgstr ""
+msgstr "第 {page} 页"
 
 #: src/pages/OptionList.tsx:165
 #~ msgid "Page {page} of {0}"
@@ -4290,7 +4290,7 @@ msgstr "已压缩页数"
 
 #: src/components/Pagination.tsx:48
 msgid "Pagination"
-msgstr ""
+msgstr "分页"
 
 #: src/pages/MakeOffer.tsx:188
 msgid "Paid by you when the offer is taken. Required if you are only requesting assets."
@@ -4338,7 +4338,7 @@ msgstr ""
 
 #: src/components/Nav.tsx:189
 msgid "peer"
-msgstr ""
+msgstr "个节点"
 
 #: src/pages/PeerList.tsx:416
 msgid "Peer List"
@@ -4346,7 +4346,7 @@ msgstr "节点列表"
 
 #: src/components/Nav.tsx:189
 msgid "peers"
-msgstr ""
+msgstr "个节点"
 
 #: src/pages/settings/NetworkSettings.tsx:99
 msgid "Peers"
@@ -4577,11 +4577,11 @@ msgstr "正在重新下载 NFT 数据"
 
 #: src/components/Layout.tsx:60
 msgid "Read-only wallet"
-msgstr ""
+msgstr "只读钱包"
 
 #: src/components/Layout.tsx:59
 msgid "Read-only wallet — transactions require private keys"
-msgstr ""
+msgstr "只读钱包——交易需要私钥"
 
 #: src/components/dialogs/SignMessageDialog.tsx:227
 msgid "Read-only wallets cannot sign"
@@ -4634,7 +4634,7 @@ msgstr "收款地址"
 
 #: src/components/ui/auto-fee-input.tsx:110
 msgid "Recommended rate"
-msgstr ""
+msgstr "推荐费率"
 
 #: src/components/NftCard.tsx:559
 msgid "Redownload"
@@ -4870,7 +4870,7 @@ msgstr "有新版本 Saga {updateVersion} 可用。"
 #: src/components/Nav.tsx:223
 #: src/pages/Login.tsx:133
 msgid "Saga {updateVersion} is available. Open its release page to download it."
-msgstr ""
+msgstr "有新版本 Saga {updateVersion} 可用。打开其发布页面即可下载。"
 
 #: src/components/StartupError.tsx:43
 msgid "Saga could not start"
@@ -4886,15 +4886,15 @@ msgstr "Saga 已是最新版本。"
 
 #: src/components/contacts/ContactDialog.tsx:248
 msgid "Save"
-msgstr ""
+msgstr "保存"
 
 #: src/components/contacts/ContactDialog.tsx:157
 msgid "Save an address or an @handle under a name. Handles are verified again every time you send to them."
-msgstr ""
+msgstr "用一个名称保存地址或 @别名。每次向别名发送时都会重新验证。"
 
 #: src/components/contacts/ContactDialog.tsx:162
 msgid "Save an address under a name."
-msgstr ""
+msgstr "用一个名称保存地址。"
 
 #: src/components/contacts/ResolvedHandlesView.tsx:210
 msgid "Save as Contact"
@@ -5065,7 +5065,7 @@ msgstr "次色"
 
 #: src/components/Nav.tsx:159
 msgid "Secondary navigation"
-msgstr ""
+msgstr "次级导航"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:98
 #: src/components/dialogs/KeyDetailsDialog.tsx:111
@@ -5152,7 +5152,7 @@ msgstr ""
 
 #: src/components/Pagination.tsx:72
 msgid "Select page number"
-msgstr ""
+msgstr "选择页码"
 
 #: src/components/AssignNftDialog.tsx:93
 #: src/components/AssignNftDialog.tsx:95
@@ -5327,7 +5327,7 @@ msgstr "显示 {optionName}"
 #: src/components/Pagination.tsx:147
 #: src/components/SimplePagination.tsx:60
 msgid "Show {size} items per page"
-msgstr ""
+msgstr "每页显示 {size} 条"
 
 #: src/components/CoinList.tsx:267
 #~ msgid "Show all coins"
@@ -5414,7 +5414,7 @@ msgstr "显示在钱包名称旁"
 
 #: src/components/Layout.tsx:107
 msgid "Sidebar navigation"
-msgstr ""
+msgstr "侧栏导航"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:328
 #: src/components/dialogs/SignMessageDialog.tsx:241
@@ -5769,7 +5769,7 @@ msgstr ""
 
 #: src/components/Nav.tsx:192
 msgid "synced to peak {peerMaxHeight}"
-msgstr ""
+msgstr "已同步至峰值 {peerMaxHeight}"
 
 #: src/pages/settings/NetworkSettings.tsx:182
 #: src/pages/settings/WalletSettings.tsx:422
@@ -5904,7 +5904,7 @@ msgstr "钥匙串为空。"
 
 #: src/components/contacts/ContactStatusBadge.tsx:59
 msgid "The last lookup was rejected or the handle is no longer registered. Only the last verified address is shown."
-msgstr ""
+msgstr "上次查询被拒绝，或该别名已不再注册。仅显示上次验证的地址。"
 
 #: src/pages/MintNft.tsx:323
 msgid "The maximum royalty percent is 655.36%"
@@ -6094,11 +6094,11 @@ msgstr ""
 
 #: src/components/contacts/ContactStatusBadge.tsx:61
 msgid "This handle has expired since it was last verified."
-msgstr ""
+msgstr "此别名自上次验证后已过期。"
 
 #: src/components/contacts/ContactStatusBadge.tsx:49
 msgid "This handle hasn't been resolved yet. It's verified when you send to it."
-msgstr ""
+msgstr "此别名尚未解析。向其发送时会进行验证。"
 
 #: src/lib/handles.ts:28
 msgid "This handle isn't registered, or has expired"
@@ -6106,7 +6106,7 @@ msgstr ""
 
 #: src/components/contacts/ContactStatusBadge.tsx:55
 msgid "This handle now resolves to a different address than before. You'll have to confirm the new address before sending to it."
-msgstr ""
+msgstr "此别名现在解析到与之前不同的地址。向其发送前需要确认新地址。"
 
 #: src/components/AddressHandles.tsx:224
 msgid "This handle previously resolved to <0>{changedFrom}</0>, so it may belong to someone else now."
@@ -6515,7 +6515,7 @@ msgstr "{numberOfOffers} 个报价的总手续费："
 
 #: src/components/Pagination.tsx:159
 msgid "Total items: {total}"
-msgstr ""
+msgstr "总条目数：{total}"
 
 #: src/pages/settings/WalletSettings.tsx:537
 msgid "Total Pages"
@@ -6527,7 +6527,7 @@ msgstr "合计："
 
 #: src/components/Pagination.tsx:161
 msgid "Total: {total}"
-msgstr ""
+msgstr "合计：{total}"
 
 #: src/components/TransactionColumns.tsx:41
 msgid "Transaction"
@@ -6841,7 +6841,7 @@ msgstr "未命名个人资料"
 #: src/components/Nav.tsx:221
 #: src/pages/Login.tsx:139
 msgid "Update Available"
-msgstr ""
+msgstr "有可用更新"
 
 #: src/pages/settings/AboutSettings.tsx:95
 msgid "Updates"
@@ -6990,7 +6990,7 @@ msgstr "以 {currency} 计的价值："
 
 #: src/components/contacts/ContactStatusBadge.tsx:38
 msgid "Verification failed"
-msgstr ""
+msgstr "验证失败"
 
 #: src/components/AddressHandles.tsx:54
 #: src/components/ConfirmationDialog.tsx:288
@@ -6999,7 +6999,7 @@ msgstr "已验证"
 
 #: src/components/contacts/ContactStatusBadge.tsx:51
 msgid "Verified against the blockchain within the last day. It's verified again whenever you send to it."
-msgstr ""
+msgstr "在过去一天内已对照区块链验证。每次向其发送时都会重新验证。"
 
 #: src/components/ConfirmationDialog.tsx:284
 #: src/components/contacts/ContactStatusBadge.tsx:30
@@ -7238,11 +7238,11 @@ msgstr ""
 
 #: src/components/Layout.tsx:53
 msgid "Watch-only wallet"
-msgstr ""
+msgstr "观察钱包"
 
 #: src/components/Layout.tsx:52
 msgid "Watch-only wallet — these addresses can't be spent from here"
-msgstr ""
+msgstr "观察钱包——这些地址无法从此处花费"
 
 #: src/components/WalletCard.tsx:541
 #: src/components/WatchedAddressesCard.tsx:79
@@ -7263,7 +7263,7 @@ msgstr "虽然12个助记词单词已经足够安全, 仍然可以选择使用24
 
 #: src/components/Nav.tsx:197
 msgid "with {syncedCoins} / {totalCoins} coins synced"
-msgstr ""
+msgstr "已同步 {syncedCoins} / {totalCoins} 个硬币"
 
 #: src/lib/fees.ts:77
 msgid "Within an hour"
@@ -7375,7 +7375,7 @@ msgstr "也可以粘贴报价通过"
 
 #: src/components/contacts/ContactDialog.tsx:152
 msgid "You can rename a contact or change its note. To use a different recipient, add a new contact."
-msgstr ""
+msgstr "你可以重命名联系人或修改其备注。若要使用其他收款方，请新建联系人。"
 
 #: src/pages/NftList.tsx:190
 msgid "You do not currently have any NFTs. Would you like to mint one?"
@@ -7416,7 +7416,7 @@ msgstr "地址簿在此网络上的所有钱包间共享。"
 #: src/components/ui/masked-input.tsx:176
 #: src/components/ui/masked-input.tsx:177
 msgid "Your entire balance, minus the network fee"
-msgstr ""
+msgstr "全部余额，扣除网络手续费"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:413
 msgid "Your offer has been created and imported successfully and uploaded to the selected marketplaces. You will now be redirected to the offers page where you can view its details."
