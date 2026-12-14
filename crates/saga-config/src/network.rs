@@ -248,9 +248,11 @@ pub static MAINNET: LazyLock<Network> = LazyLock::new(|| Network {
     precision: 12,
     genesis_challenge: MAINNET_CONSTANTS.genesis_challenge,
     agg_sig_me: None,
-    // Chik mainnet has no DNS introducers deployed yet; peers are added manually.
-    additional_dns_introducers: Vec::new(),
-    additional_peer_introducers: Vec::new(),
+    // Taken from chik-blockchain's `util/initial-config.yaml`. The DNS entry publishes peer
+    // addresses as its A records, which is what the discovery loop expects, and the introducer
+    // answers the introducer request on the network port.
+    additional_dns_introducers: vec!["dns-introducer.chiknetwork.com".to_string()],
+    additional_peer_introducers: vec!["introducer.chiknetwork.com".to_string()],
     inherit: Some(InheritedNetwork::Mainnet),
     // XCHandles is a deployment on the Chia chain, so it doesn't exist on Chik.
     xchandles: None,
@@ -266,7 +268,9 @@ pub static TESTNET11: LazyLock<Network> = LazyLock::new(|| Network {
     precision: 12,
     genesis_challenge: TESTNET11_CONSTANTS.genesis_challenge,
     agg_sig_me: None,
-    additional_dns_introducers: Vec::new(),
+    // The DNS introducer serves every network this chain runs; the legacy introducer is
+    // mainnet-only, so testnet relies on the DNS entry alone.
+    additional_dns_introducers: vec!["dns-introducer.chiknetwork.com".to_string()],
     additional_peer_introducers: Vec::new(),
     inherit: Some(InheritedNetwork::Testnet11),
     // XCHandles is a deployment on the Chia chain, so it doesn't exist on Chik.
@@ -300,8 +304,15 @@ mod tests {
 
         // The naming service is deployed on the Chia chain, not this one.
         assert!(MAINNET.xchandles().is_none());
-        // No DNS introducers are published for Chik mainnet yet.
-        assert!(MAINNET.dns_introducers().is_empty());
+        // Peers come from the hosts published in chik-blockchain's initial-config.yaml.
+        assert_eq!(
+            MAINNET.dns_introducers(),
+            vec!["dns-introducer.chiknetwork.com".to_string()]
+        );
+        assert_eq!(
+            MAINNET.peer_introducers(),
+            vec!["introducer.chiknetwork.com".to_string()]
+        );
     }
 
     #[test]
