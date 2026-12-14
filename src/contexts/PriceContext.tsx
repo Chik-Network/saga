@@ -1,5 +1,9 @@
 import { useNetwork } from '@/hooks/useNetwork';
-import { FiatCurrency, usePriceSettings } from '@/hooks/usePriceSettings';
+import {
+  FiatCurrency,
+  PRICE_LOOKUPS_AVAILABLE,
+  usePriceSettings,
+} from '@/hooks/usePriceSettings';
 import { dexieApiUrl } from '@/lib/urls';
 import {
   createContext,
@@ -45,7 +49,14 @@ export const PriceContext = createContext<PriceContextType | undefined>(
   undefined,
 );
 
-export function PriceProvider({ children }: { children: ReactNode }) {
+export function PriceProvider({
+  children,
+  // Overridable so the quote logic stays testable while the shipped default keeps lookups off.
+  lookupsAvailable = PRICE_LOOKUPS_AVAILABLE,
+}: {
+  children: ReactNode;
+  lookupsAvailable?: boolean;
+}) {
   const { currency, pricesEnabled } = usePriceSettings();
   const [xchFiatPrice, setXchFiatPrice] = useState<number>(0);
   const [catPrices, setCatPrices] = useState<Record<string, CatPriceData>>({});
@@ -62,7 +73,8 @@ export function PriceProvider({ children }: { children: ReactNode }) {
     // A price in another currency, or one from before lookups were turned off, is wrong now.
     setXchFiatPrice(0);
 
-    if (!pricesEnabled) {
+    // No source quotes this coin, so polling would only produce failed lookups.
+    if (!pricesEnabled || !lookupsAvailable) {
       setCatPrices({});
       return;
     }

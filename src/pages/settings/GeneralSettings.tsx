@@ -10,6 +10,7 @@ import { useLanguage } from '@/contexts/LanguageContext';
 import {
   FIAT_CURRENCIES,
   FiatCurrency,
+  PRICE_LOOKUPS_AVAILABLE,
   usePriceSettings,
 } from '@/hooks/usePriceSettings';
 import { t } from '@lingui/core/macro';
@@ -45,10 +46,15 @@ export function GeneralSettings() {
       <SettingsSection title={t`Prices`}>
         <SettingItem
           label={t`Price Lookups`}
-          description={t`Look up token prices with CoinGecko and Dexie to show what your balances are worth`}
+          description={
+            PRICE_LOOKUPS_AVAILABLE
+              ? t`Look up token prices with CoinGecko and Dexie to show what your balances are worth`
+              : t`Temporarily unavailable: no market lists this coin yet, so balances stay in coin amounts only`
+          }
           control={
             <Switch
-              checked={pricesEnabled}
+              checked={PRICE_LOOKUPS_AVAILABLE && pricesEnabled}
+              disabled={!PRICE_LOOKUPS_AVAILABLE}
               onCheckedChange={setPricesEnabled}
             />
           }
@@ -59,7 +65,7 @@ export function GeneralSettings() {
           control={
             <Select
               value={currency}
-              disabled={!pricesEnabled}
+              disabled={!PRICE_LOOKUPS_AVAILABLE || !pricesEnabled}
               onValueChange={(value) => setCurrency(value as FiatCurrency)}
             >
               <SelectTrigger className='w-[140px]' aria-label={t`Currency`}>

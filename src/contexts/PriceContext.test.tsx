@@ -20,6 +20,10 @@ function respond(url: string) {
 }
 
 function wrapper({ children }: { children: ReactNode }) {
+  return <PriceProvider lookupsAvailable>{children}</PriceProvider>;
+}
+
+function shippedWrapper({ children }: { children: ReactNode }) {
   return <PriceProvider>{children}</PriceProvider>;
 }
 
@@ -73,6 +77,16 @@ describe('PriceProvider', () => {
 
     expect(result.current.fiatCurrency).toBeNull();
     // Give an effect that would fetch the chance to run.
+    await new Promise((resolve) => setTimeout(resolve, 10));
+    expect(fetchMock).not.toHaveBeenCalled();
+    expect(result.current.getPriceInFiat(null)).toBe(0);
+  });
+
+  it('makes no requests while no market lists the coin', async () => {
+    const { result } = renderHook(() => usePrices(), {
+      wrapper: shippedWrapper,
+    });
+
     await new Promise((resolve) => setTimeout(resolve, 10));
     expect(fetchMock).not.toHaveBeenCalled();
     expect(result.current.getPriceInFiat(null)).toBe(0);

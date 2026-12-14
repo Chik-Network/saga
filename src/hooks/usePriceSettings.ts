@@ -18,6 +18,13 @@ export const FIAT_CURRENCIES = [
 
 export type FiatCurrency = (typeof FIAT_CURRENCIES)[number];
 
+/**
+ * Chik is not listed by CoinGecko and Dexie quotes no native ticker, so there is nothing to look
+ * up. The setting stays visible so the UI keeps its shape, but it is inactive until a source
+ * exists; both the settings page and the fetch loop read this flag.
+ */
+export const PRICE_LOOKUPS_AVAILABLE = false;
+
 export function usePriceSettings() {
   const [storedCurrency, setCurrency] = useLocalStorage<FiatCurrency>(
     'saga-fiat-currency',

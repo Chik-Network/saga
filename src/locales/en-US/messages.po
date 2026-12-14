@@ -1172,7 +1172,7 @@ msgstr "Choose the network to connect to"
 msgid "Choose token"
 msgstr "Choose token"
 
-#: src/pages/settings/GeneralSettings.tsx:28
+#: src/pages/settings/GeneralSettings.tsx:29
 msgid "Choose your preferred language"
 msgstr "Choose your preferred language"
 
@@ -1568,13 +1568,13 @@ msgstr "Copied"
 
 #: src/components/CopyButton.tsx:36
 #: src/components/CopyButton.tsx:37
-#: src/components/QRCodeDialog.tsx:65
+#: src/components/QRCodeDialog.tsx:70
 msgid "Copied!"
 msgstr "Copied!"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:306
 #: src/components/OfferRowCard.tsx:74
-#: src/components/QRCodeDialog.tsx:65
+#: src/components/QRCodeDialog.tsx:70
 msgid "Copy"
 msgstr "Copy"
 
@@ -1738,8 +1738,8 @@ msgstr "Creating offer {offerNumber} of {totalOffers}..."
 msgid "Creating Offers"
 msgstr "Creating Offers"
 
-#: src/pages/settings/GeneralSettings.tsx:57
-#: src/pages/settings/GeneralSettings.tsx:65
+#: src/pages/settings/GeneralSettings.tsx:63
+#: src/pages/settings/GeneralSettings.tsx:71
 msgid "Currency"
 msgstr "Currency"
 
@@ -3090,9 +3090,9 @@ msgstr "Known handle for this address"
 msgid "Known handles for this address"
 msgstr "Known handles for this address"
 
-#: src/pages/settings/GeneralSettings.tsx:25
-#: src/pages/settings/GeneralSettings.tsx:27
-#: src/pages/settings/GeneralSettings.tsx:31
+#: src/pages/settings/GeneralSettings.tsx:26
+#: src/pages/settings/GeneralSettings.tsx:28
+#: src/pages/settings/GeneralSettings.tsx:32
 msgid "Language"
 msgstr "Language"
 
@@ -3310,7 +3310,7 @@ msgstr "Logout"
 msgid "Look up pending transactions with Coinset, so they show before they're confirmed, even after a resync."
 msgstr "Look up pending transactions with Coinset, so they show before they're confirmed, even after a resync."
 
-#: src/pages/settings/GeneralSettings.tsx:48
+#: src/pages/settings/GeneralSettings.tsx:51
 msgid "Look up token prices with CoinGecko and Dexie to show what your balances are worth"
 msgstr "Look up token prices with CoinGecko and Dexie to show what your balances are worth"
 
@@ -4477,7 +4477,7 @@ msgstr "Price"
 #~ msgid "Price (USD)"
 #~ msgstr "Price (USD)"
 
-#: src/pages/settings/GeneralSettings.tsx:47
+#: src/pages/settings/GeneralSettings.tsx:48
 msgid "Price Lookups"
 msgstr "Price Lookups"
 
@@ -4485,7 +4485,7 @@ msgstr "Price Lookups"
 msgid "Price per token: "
 msgstr "Price per token: "
 
-#: src/pages/settings/GeneralSettings.tsx:45
+#: src/pages/settings/GeneralSettings.tsx:46
 msgid "Prices"
 msgstr "Prices"
 
@@ -4599,7 +4599,7 @@ msgstr "Receive"
 #~ msgid "Receive {0}"
 #~ msgstr "Receive {0}"
 
-#: src/components/QRCodeDialog.tsx:99
+#: src/components/QRCodeDialog.tsx:103
 #: src/pages/Addresses.tsx:103
 msgid "Receive {ticker}"
 msgstr "Receive {ticker}"
@@ -5822,6 +5822,10 @@ msgstr "Target Peers"
 msgid "Technical Information"
 msgstr "Technical Information"
 
+#: src/pages/settings/GeneralSettings.tsx:52
+msgid "Temporarily unavailable: no market lists this coin yet, so balances stay in coin amounts only"
+msgstr "Temporarily unavailable: no market lists this coin yet, so balances stay in coin amounts only"
+
 #: src/hooks/useScannerOrClipboard.ts:45
 msgid "That file could not be read as an image."
 msgstr "That file could not be read as an image."
@@ -5866,7 +5870,7 @@ msgstr "The assets you will receive."
 msgid "The coins for this offer are still being split, so marketplaces won't accept it yet. If you chose to upload it when you made it, that will happen once the split is confirmed."
 msgstr "The coins for this offer are still being split, so marketplaces won't accept it yet. If you chose to upload it when you made it, that will happen once the split is confirmed."
 
-#: src/pages/settings/GeneralSettings.tsx:58
+#: src/pages/settings/GeneralSettings.tsx:64
 msgid "The currency that values and prices are shown in"
 msgstr "The currency that values and prices are shown in"
 
@@ -6954,7 +6958,7 @@ msgstr "Use maximum spendable balance"
 #~ msgid "Use this address to receive {0}"
 #~ msgstr "Use this address to receive {0}"
 
-#: src/components/QRCodeDialog.tsx:101
+#: src/components/QRCodeDialog.tsx:105
 msgid "Use this address to receive {name}"
 msgstr "Use this address to receive {name}"
 

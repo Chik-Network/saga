@@ -1172,7 +1172,7 @@ msgstr ""
 msgid "Choose token"
 msgstr ""
 
-#: src/pages/settings/GeneralSettings.tsx:28
+#: src/pages/settings/GeneralSettings.tsx:29
 msgid "Choose your preferred language"
 msgstr ""
 
@@ -1568,13 +1568,13 @@ msgstr ""
 
 #: src/components/CopyButton.tsx:36
 #: src/components/CopyButton.tsx:37
-#: src/components/QRCodeDialog.tsx:65
+#: src/components/QRCodeDialog.tsx:70
 msgid "Copied!"
 msgstr ""
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:306
 #: src/components/OfferRowCard.tsx:74
-#: src/components/QRCodeDialog.tsx:65
+#: src/components/QRCodeDialog.tsx:70
 msgid "Copy"
 msgstr "复制"
 
@@ -1738,8 +1738,8 @@ msgstr ""
 msgid "Creating Offers"
 msgstr ""
 
-#: src/pages/settings/GeneralSettings.tsx:57
-#: src/pages/settings/GeneralSettings.tsx:65
+#: src/pages/settings/GeneralSettings.tsx:63
+#: src/pages/settings/GeneralSettings.tsx:71
 msgid "Currency"
 msgstr ""
 
@@ -3090,9 +3090,9 @@ msgstr ""
 msgid "Known handles for this address"
 msgstr ""
 
-#: src/pages/settings/GeneralSettings.tsx:25
-#: src/pages/settings/GeneralSettings.tsx:27
-#: src/pages/settings/GeneralSettings.tsx:31
+#: src/pages/settings/GeneralSettings.tsx:26
+#: src/pages/settings/GeneralSettings.tsx:28
+#: src/pages/settings/GeneralSettings.tsx:32
 msgid "Language"
 msgstr "语言"
 
@@ -3310,7 +3310,7 @@ msgstr "退出"
 msgid "Look up pending transactions with Coinset, so they show before they're confirmed, even after a resync."
 msgstr ""
 
-#: src/pages/settings/GeneralSettings.tsx:48
+#: src/pages/settings/GeneralSettings.tsx:51
 msgid "Look up token prices with CoinGecko and Dexie to show what your balances are worth"
 msgstr ""
 
@@ -4477,7 +4477,7 @@ msgstr ""
 #~ msgid "Price (USD)"
 #~ msgstr ""
 
-#: src/pages/settings/GeneralSettings.tsx:47
+#: src/pages/settings/GeneralSettings.tsx:48
 msgid "Price Lookups"
 msgstr ""
 
@@ -4485,7 +4485,7 @@ msgstr ""
 msgid "Price per token: "
 msgstr ""
 
-#: src/pages/settings/GeneralSettings.tsx:45
+#: src/pages/settings/GeneralSettings.tsx:46
 msgid "Prices"
 msgstr ""
 
@@ -4599,7 +4599,7 @@ msgstr "接收"
 #~ msgid "Receive {0}"
 #~ msgstr ""
 
-#: src/components/QRCodeDialog.tsx:99
+#: src/components/QRCodeDialog.tsx:103
 #: src/pages/Addresses.tsx:103
 msgid "Receive {ticker}"
 msgstr "接收 {ticker}"
@@ -5822,6 +5822,10 @@ msgstr "目标节点"
 msgid "Technical Information"
 msgstr ""
 
+#: src/pages/settings/GeneralSettings.tsx:52
+msgid "Temporarily unavailable: no market lists this coin yet, so balances stay in coin amounts only"
+msgstr ""
+
 #: src/hooks/useScannerOrClipboard.ts:45
 msgid "That file could not be read as an image."
 msgstr ""
@@ -5866,7 +5870,7 @@ msgstr ""
 msgid "The coins for this offer are still being split, so marketplaces won't accept it yet. If you chose to upload it when you made it, that will happen once the split is confirmed."
 msgstr ""
 
-#: src/pages/settings/GeneralSettings.tsx:58
+#: src/pages/settings/GeneralSettings.tsx:64
 msgid "The currency that values and prices are shown in"
 msgstr ""
 
@@ -6952,7 +6956,7 @@ msgstr ""
 #~ msgid "Use this address to receive {0}"
 #~ msgstr ""
 
-#: src/components/QRCodeDialog.tsx:101
+#: src/components/QRCodeDialog.tsx:105
 msgid "Use this address to receive {name}"
 msgstr ""
 
