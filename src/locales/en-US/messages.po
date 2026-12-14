@@ -13,6 +13,11 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
+#. js-lingui-explicit-id
+#: src/components/ConfirmationDialog.tsx:351
+#~ msgid "sending_to_recipients"
+#~ msgstr "Sending <0>{0}</0> to <1>{1}</1> recipients"
+
 #: src/components/Nav.tsx:138
 #~ msgid "(connecting...)"
 #~ msgstr "(connecting...)"
@@ -5249,10 +5254,9 @@ msgstr "Send Token"
 msgid "Sending"
 msgstr "Sending"
 
-#. js-lingui-explicit-id
 #: src/components/ConfirmationDialog.tsx:351
-msgid "sending_to_recipients"
-msgstr "Sending <0>{0}</0> to <1>{1}</1> recipients"
+msgid "Sending <0>{groupLabel}</0> to <1>{recipientCount}</1> recipients"
+msgstr "Sending <0>{groupLabel}</0> to <1>{recipientCount}</1> recipients"
 
 #: src/components/AmountCell.tsx:35
 #: src/pages/Transaction.tsx:113

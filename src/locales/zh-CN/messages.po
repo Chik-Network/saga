@@ -13,6 +13,11 @@ msgstr ""
 "Plural-Forms: \n"
 "X-Generator: Poedit 3.5\n"
 
+#. js-lingui-explicit-id
+#: src/components/ConfirmationDialog.tsx:351
+#~ msgid "sending_to_recipients"
+#~ msgstr "正在将 <0>{groupLabel}</0> 发送给 <1>{recipientCount}</1> 个收款方"
+
 #: src/components/Nav.tsx:138
 #~ msgid "(connecting...)"
 #~ msgstr ""
@@ -5249,9 +5254,8 @@ msgstr "发送代币"
 msgid "Sending"
 msgstr "发送中"
 
-#. js-lingui-explicit-id
 #: src/components/ConfirmationDialog.tsx:351
-msgid "sending_to_recipients"
+msgid "Sending <0>{groupLabel}</0> to <1>{recipientCount}</1> recipients"
 msgstr "正在将 <0>{groupLabel}</0> 发送给 <1>{recipientCount}</1> 个收款方"
 
 #: src/components/AmountCell.tsx:35
