@@ -90,5 +90,7 @@ describe('PriceProvider', () => {
     await new Promise((resolve) => setTimeout(resolve, 10));
     expect(fetchMock).not.toHaveBeenCalled();
     expect(result.current.getPriceInFiat(null)).toBe(0);
+    // Null currency is what hides the fiat rows instead of showing a row of zeros.
+    expect(result.current.fiatCurrency).toBeNull();
   });
 });

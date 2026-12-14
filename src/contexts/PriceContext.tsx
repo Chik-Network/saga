@@ -223,8 +223,13 @@ export function PriceProvider({
         getBalanceInFiat,
         getPriceInFiat,
         getCatAskPriceInXch,
-        fiatCurrency: pricesEnabled ? currency : null,
-        isLoading: pricesEnabled && (network === null || isPriceLoading),
+        // Null hides every fiat value in the UI, which is what we want while no market quotes
+        // this coin: a row of US$0.00 reads as "worthless" rather than "unknown".
+        fiatCurrency: lookupsAvailable && pricesEnabled ? currency : null,
+        isLoading:
+          lookupsAvailable &&
+          pricesEnabled &&
+          (network === null || isPriceLoading),
       }}
     >
       {children}
