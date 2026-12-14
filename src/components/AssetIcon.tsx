@@ -1,5 +1,5 @@
 import { AssetKind } from '@/bindings';
-import chikNative from '@/images/chik-native.png';
+import chikNative from '@/images/chik-native.svg';
 import { Coins, FilePenLine, Image, UndoDot, User } from 'lucide-react';
 
 export interface AssetIconProps {
