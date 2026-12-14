@@ -6573,7 +6573,7 @@ dependencies = [
 
 [[package]]
 name = "saga"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "base64 0.22.1",
  "bech32 0.9.1",
@@ -6608,7 +6608,7 @@ dependencies = [
 
 [[package]]
 name = "saga-api"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "saga-api-macro",
  "saga-config",
@@ -6620,7 +6620,7 @@ dependencies = [
 
 [[package]]
 name = "saga-api-macro"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "convert_case 0.8.0",
  "indexmap 2.14.2",
@@ -6668,7 +6668,7 @@ dependencies = [
 
 [[package]]
 name = "saga-assets"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "base64 0.22.1",
  "chik-wallet-sdk",
@@ -6690,7 +6690,7 @@ dependencies = [
 
 [[package]]
 name = "saga-cli"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "clap",
@@ -6709,7 +6709,7 @@ dependencies = [
 
 [[package]]
 name = "saga-client"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "reqwest 0.12.28",
  "saga-api",
@@ -6723,7 +6723,7 @@ dependencies = [
 
 [[package]]
 name = "saga-config"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "chik-wallet-sdk",
  "dirs 5.0.1",
@@ -6740,7 +6740,7 @@ dependencies = [
 
 [[package]]
 name = "saga-database"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "chik-wallet-sdk",
@@ -6755,7 +6755,7 @@ dependencies = [
 
 [[package]]
 name = "saga-keychain"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "aes-gcm",
  "argon2",
@@ -6771,7 +6771,7 @@ dependencies = [
 
 [[package]]
 name = "saga-rpc"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "axum",
@@ -6804,7 +6804,7 @@ dependencies = [
 
 [[package]]
 name = "saga-sandbox"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "axum",
@@ -6828,7 +6828,7 @@ dependencies = [
 
 [[package]]
 name = "saga-tauri"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "aws-lc-rs",
@@ -6869,7 +6869,7 @@ dependencies = [
 
 [[package]]
 name = "saga-wallet"
-version = "0.14.1"
+version = "0.14.0"
 dependencies = [
  "anyhow",
  "chik-sha2 0.54.0",

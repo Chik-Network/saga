@@ -1,6 +1,6 @@
 {
   "name": "saga-system-app-sdk",
-  "version": "0.14.1",
+  "version": "0.14.0",
   "type": "module",
   "main": "./dist/index.js",
   "module": "./dist/index.js",
