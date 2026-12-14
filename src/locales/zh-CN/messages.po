@@ -79,11 +79,11 @@ msgstr "{activeOfferCount} 个进行中的报价"
 
 #: src/components/contacts/ContactsView.tsx:250
 msgid "{added, plural, one {Imported # contact.} other {Imported # contacts.}}"
-msgstr ""
+msgstr "已导入 {added} 个联系人。"
 
 #: src/components/contacts/ContactsView.tsx:261
 msgid "{added, plural, one {Imported # contact} other {Imported # contacts}}"
-msgstr ""
+msgstr "已导入 {added} 个联系人"
 
 #: src/components/confirmations/TokenConfirmation.tsx:330
 msgid "{coinCount, plural, one {# claimed coin} other {# claimed coins}}"
@@ -163,7 +163,7 @@ msgstr "第 {editionNumber} / {editionTotal} 版"
 
 #: src/components/ConfirmationDialog.tsx:642
 msgid "{feeRateLabel} mojos per cost"
-msgstr ""
+msgstr "每单位成本 {feeRateLabel} mojos"
 
 #: src/components/AddressItem.tsx:37
 msgid "{label} address section"
@@ -245,7 +245,7 @@ msgstr ""
 
 #: src/components/ClawbackCoinsCard.tsx:405
 msgid "{selectedCoinCount} {selectedCoinLabel} selected"
-msgstr ""
+msgstr "已选择 {selectedCoinCount} {selectedCoinLabel}"
 
 #: src/components/OwnedCoinsCard.tsx:480
 #~ msgid "{selectedCoinCount} {selectedCoinLabel} selected ({selectedCoinsTotal} {0})"
@@ -265,7 +265,7 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:254
 msgid "{skipped, plural, one {# was skipped because it was invalid or already saved.} other {# were skipped because they were invalid or already saved.}}"
-msgstr ""
+msgstr "{skipped} 个因无效或已保存而被跳过。"
 
 #: src/components/OfferTileCard.tsx:209
 msgid "{status} offer: {offeredAssets} for {requestedAssets}"
@@ -373,7 +373,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:169
 msgid "Accent"
-msgstr ""
+msgstr "强调色"
 
 #: src/components/AddressList.tsx:46
 #: src/components/MultiSelectActionBar.tsx:106
@@ -383,7 +383,7 @@ msgstr "操作"
 
 #: src/components/contacts/ContactsView.tsx:519
 msgid "Actions for {name}"
-msgstr ""
+msgstr "{name} 的操作"
 
 #: src/components/MultiSelectActions.tsx:187
 msgid "Actions for {selectedCount} selected NFTs"
@@ -443,7 +443,7 @@ msgstr "全部加入报价"
 #: src/components/contacts/ContactDialog.tsx:248
 #: src/components/contacts/ContactsView.tsx:326
 msgid "Add Contact"
-msgstr ""
+msgstr "添加联系人"
 
 #: src/components/dialogs/AddKeyDialog.tsx:59
 msgid "Add Key"
@@ -603,7 +603,7 @@ msgstr ""
 
 #: src/components/ConfirmationDialog.tsx:542
 msgid "Advanced Feature"
-msgstr ""
+msgstr "高级功能"
 
 #: src/pages/ImportWallet.tsx:215
 msgid "Advanced options"
@@ -930,7 +930,7 @@ msgstr ""
 #: src/pages/Themes.tsx:185
 #: src/pages/Themes.tsx:189
 msgid "Border Radius"
-msgstr ""
+msgstr "圆角半径"
 
 #: src/components/MultiSelectActions.tsx:179
 #~ msgid "Bulk Assign Profile"
@@ -989,7 +989,7 @@ msgstr "销毁个人资料"
 
 #: src/pages/Themes.tsx:227
 msgid "Buttons"
-msgstr ""
+msgstr "按钮"
 
 #: src/pages/CreateWallet.tsx:242
 msgid "By disabling this you are creating a cold wallet, with no ability to sign transactions. The mnemonic will need to be saved elsewhere."
@@ -1094,7 +1094,7 @@ msgstr "无法向外部地址发送找零。设置未更新。"
 
 #: src/pages/Themes.tsx:209
 msgid "Card Component"
-msgstr ""
+msgstr "卡片组件"
 
 #: src/components/OfferCard.tsx:127
 #~ msgid "CAT"
@@ -1182,16 +1182,16 @@ msgstr "选择你偏好的主题"
 
 #: src/pages/Themes.tsx:124
 msgid "Choose Your Theme"
-msgstr ""
+msgstr "选择你的主题"
 
 #: src/components/ClawbackCoinsCard.tsx:392
 #: src/components/ClawbackCoinsCard.tsx:458
 msgid "Claim"
-msgstr ""
+msgstr "领取"
 
 #: src/components/ClawbackCoinsCard.tsx:448
 msgid "Claim {ticker} Clawback"
-msgstr ""
+msgstr "领取 {ticker} 追回"
 
 #: src/components/confirmations/TokenConfirmation.tsx:130
 msgid "Claim Clawback"
@@ -1200,7 +1200,7 @@ msgstr "领取追回"
 #: src/components/ClawbackCoinsCard.tsx:453
 #: src/pages/Token.tsx:179
 msgid "Claim Clawback Details"
-msgstr ""
+msgstr "领取追回详情"
 
 #: src/components/ClawbackCoinsCard.tsx:370
 #: src/components/ClawbackCoinsCard.tsx:423
@@ -1214,7 +1214,7 @@ msgstr "追回"
 
 #: src/components/ClawbackCoinsCard.tsx:414
 msgid "Claw Back {ticker}"
-msgstr ""
+msgstr "追回 {ticker}"
 
 #: src/components/ClawbackCoinsCard.tsx:222
 #~ msgid "Claw back Details"
@@ -1223,11 +1223,11 @@ msgstr ""
 #: src/components/ClawbackCoinsCard.tsx:419
 #: src/pages/Token.tsx:155
 msgid "Claw Back Details"
-msgstr ""
+msgstr "追回详情"
 
 #: src/components/ClawbackCoinsCard.tsx:336
 msgid "Clawback Coins"
-msgstr ""
+msgstr "追回硬币"
 
 #: src/components/CoinList.tsx:246
 msgid "Clawback Expiration"
@@ -1264,7 +1264,7 @@ msgstr ""
 #: src/components/MultiSelectActionBar.tsx:91
 #: src/components/OwnedCoinsCard.tsx:525
 msgid "Clear Selection"
-msgstr ""
+msgstr "清除选择"
 
 #: src/components/NftCard.tsx:524
 #: src/components/OptionCard.tsx:149
@@ -1283,7 +1283,7 @@ msgstr "关闭"
 #: src/components/CoinList.tsx:628
 #: src/components/OwnedCoinsCard.tsx:446
 msgid "coin"
-msgstr ""
+msgstr "个硬币"
 
 #: src/components/CoinList.tsx:109
 #~ msgid "Coin"
@@ -1304,7 +1304,7 @@ msgstr "硬币 ID"
 #: src/components/AssetCoin.tsx:121
 #: src/components/ConfirmationDialog.tsx:452
 msgid "Coin ID copied to clipboard"
-msgstr ""
+msgstr "硬币 ID 已复制到剪贴板"
 
 #: src/pages/Transaction.tsx:135
 #~ msgid "Coin with id {coinId}"
@@ -1314,7 +1314,7 @@ msgstr ""
 #: src/components/CoinList.tsx:629
 #: src/components/OwnedCoinsCard.tsx:446
 msgid "coins"
-msgstr ""
+msgstr "个硬币"
 
 #: src/components/CoinsCard.tsx:361
 #~ msgid "Coins"
@@ -1351,7 +1351,7 @@ msgstr ""
 #: src/components/ConfirmationDialog.tsx:668
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:312
 msgid "Cold wallets cannot sign transactions. Copy the JSON and sign externally."
-msgstr ""
+msgstr "冷钱包无法签名交易。请复制 JSON 并在外部签名。"
 
 #: src/components/Layout.tsx:121
 #: src/components/Layout.tsx:132
@@ -1397,7 +1397,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:152
 msgid "Colors"
-msgstr ""
+msgstr "颜色"
 
 #: src/components/OwnedCoinsCard.tsx:515
 #: src/components/OwnedCoinsCard.tsx:579
@@ -1442,7 +1442,7 @@ msgstr "已完成"
 
 #: src/pages/Themes.tsx:203
 msgid "Component Examples"
-msgstr ""
+msgstr "组件示例"
 
 #: src/components/NftOptions.tsx:218
 msgid "Conceal Hidden Items"
@@ -1470,7 +1470,7 @@ msgstr "确认创建报价"
 
 #: src/components/ConfirmationDialog.tsx:154
 msgid "Confirm Transaction"
-msgstr ""
+msgstr "确认交易"
 
 #: src/components/ConfirmationDialog.tsx:122
 #~ msgid "Confirm transaction?"
@@ -1544,7 +1544,7 @@ msgstr "联系人"
 
 #: src/components/contacts/ContactsView.tsx:215
 msgid "Contacts exported"
-msgstr ""
+msgstr "联系人已导出"
 
 #: src/components/HandleChangeDialog.tsx:98
 msgid "Continue"
@@ -1564,7 +1564,7 @@ msgstr ""
 
 #: src/components/ConfirmationDialog.tsx:603
 msgid "Copied"
-msgstr ""
+msgstr "已复制"
 
 #: src/components/CopyButton.tsx:36
 #: src/components/CopyButton.tsx:37
@@ -1602,7 +1602,7 @@ msgstr ""
 #: src/components/contacts/ContactsView.tsx:564
 #: src/components/contacts/ResolvedHandlesView.tsx:225
 msgid "Copy address"
-msgstr ""
+msgstr "复制地址"
 
 #: src/components/TransactionColumns.tsx:183
 #: src/components/WalletCard.tsx:290
@@ -1642,7 +1642,7 @@ msgstr "复制ID"
 
 #: src/components/ConfirmationDialog.tsx:608
 msgid "Copy JSON"
-msgstr ""
+msgstr "复制 JSON"
 
 #: src/components/MarketplaceCard.tsx:173
 msgid "Copy marketplace link"
@@ -1765,7 +1765,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:139
 msgid "Current Theme: {currentThemeName}"
-msgstr ""
+msgstr "当前主题：{currentThemeName}"
 
 #: src/components/ui/auto-fee-input.tsx:99
 msgid "Custom"
@@ -1930,7 +1930,7 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:423
 msgid "Delete Contact"
-msgstr ""
+msgstr "删除联系人"
 
 #: src/pages/Login.tsx:689
 #~ msgid "Delete Data"
@@ -1976,7 +1976,7 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:182
 msgid "Deleted {name}"
-msgstr ""
+msgstr "已删除 {name}"
 
 #: src/components/ThemeCard.tsx:223
 msgid "Deleting..."
@@ -2027,7 +2027,7 @@ msgstr ""
 #: src/pages/Themes.tsx:175
 #: src/pages/Themes.tsx:237
 msgid "Destructive"
-msgstr ""
+msgstr "危险操作"
 
 #: src/components/TransactionOptions.tsx:155
 msgid "Detailed View"
@@ -2347,7 +2347,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:83
 msgid "Error loading themes"
-msgstr ""
+msgstr "加载主题出错"
 
 #: src/components/ThemeSelector.tsx:27
 msgid "Error loading themes: {error}"
@@ -2455,7 +2455,7 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:345
 msgid "Export Contacts"
-msgstr ""
+msgstr "导出联系人"
 
 #: src/components/NftOptions.tsx:139
 #: src/components/NftOptions.tsx:140
@@ -2624,7 +2624,7 @@ msgstr ""
 #: src/components/ClawbackCoinsCard.tsx:381
 #: src/components/ClawbackCoinsCard.tsx:438
 msgid "Finalize"
-msgstr ""
+msgstr "完成"
 
 #: src/components/ClawbackCoinsCard.tsx:410
 #~ msgid "Finalize {0} Clawback"
@@ -2632,7 +2632,7 @@ msgstr ""
 
 #: src/components/ClawbackCoinsCard.tsx:429
 msgid "Finalize {ticker} Clawback"
-msgstr ""
+msgstr "完成 {ticker} 追回"
 
 #: src/components/confirmations/TokenConfirmation.tsx:118
 msgid "Finalize Clawback"
@@ -2641,7 +2641,7 @@ msgstr "完成追回"
 #: src/components/ClawbackCoinsCard.tsx:434
 #: src/pages/Token.tsx:167
 msgid "Finalize Clawback Details"
-msgstr ""
+msgstr "完成追回详情"
 
 #: src/components/dialogs/KeyDetailsDialog.tsx:73
 msgid "Fingerprint"
@@ -2681,7 +2681,7 @@ msgstr "正在生成"
 
 #: src/pages/Themes.tsx:240
 msgid "Ghost"
-msgstr ""
+msgstr "幽灵"
 
 #: src/pages/settings/WalletSettings.tsx:167
 msgid "Give your wallet a memorable name"
@@ -2745,11 +2745,11 @@ msgstr ""
 
 #: src/components/ConfirmationDialog.tsx:270
 msgid "Handles"
-msgstr ""
+msgstr "别名"
 
 #: src/components/ConfirmationDialog.tsx:299
 msgid "Handles are checked again before submitting. If any resolve to a different address by then, nothing is sent."
-msgstr ""
+msgstr "提交前会再次检查别名。若届时某些别名解析到其他地址，则不会发送任何内容。"
 
 #: src/components/contacts/ContactDialog.tsx:76
 msgid "Handles are not supported in this build"
@@ -2901,7 +2901,7 @@ msgstr "导入"
 
 #: src/components/contacts/ContactsView.tsx:341
 msgid "Import Contacts"
-msgstr ""
+msgstr "导入联系人"
 
 #: src/pages/ImportWallet.tsx:115
 msgid "Import Existing Wallet"
@@ -2914,7 +2914,7 @@ msgstr ""
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:213
 #: src/components/TransactionOptions.tsx:165
 msgid "Import Spend Bundle"
-msgstr ""
+msgstr "导入支出捆绑包"
 
 #: src/pages/ImportWallet.tsx:110
 #: src/pages/Login.tsx:252
@@ -2968,7 +2968,7 @@ msgstr "正在初始化..."
 
 #: src/pages/Themes.tsx:220
 msgid "Input field example"
-msgstr ""
+msgstr "输入框示例"
 
 #: src/components/contacts/ContactPicker.tsx:164
 msgid "Insert a recipient from your contacts"
@@ -3008,7 +3008,7 @@ msgstr ""
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:280
 msgid "Invalid spend bundle"
-msgstr ""
+msgstr "支出捆绑包无效"
 
 #: src/pages/PeerList.tsx:136
 msgid "IP Address"
@@ -3042,7 +3042,7 @@ msgstr "JSON"
 
 #: src/components/ConfirmationDialog.tsx:144
 msgid "JSON copied to clipboard"
-msgstr ""
+msgstr "JSON 已复制到剪贴板"
 
 #: src/pages/MakeOffer.tsx:286
 msgid "Keeps the rest of your balance spendable. The offer is shared once the split is confirmed."
@@ -3108,7 +3108,7 @@ msgstr "大卡片"
 #: src/components/contacts/ContactsView.tsx:582
 #: src/components/contacts/ResolvedHandlesView.tsx:240
 msgid "Last sent to <0>{lastSent}</0>"
-msgstr ""
+msgstr "上次发送至 <0>{lastSent}</0>"
 
 #: src/components/AddressHandles.tsx:233
 #: src/components/ConfirmationDialog.tsx:738
@@ -3122,7 +3122,7 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:571
 msgid "Last verified {lastVerified}, at height {verifiedHeight}"
-msgstr ""
+msgstr "最近验证于 {lastVerified}，区块高度 {verifiedHeight}"
 
 #: src/components/AddressHandles.tsx:218
 msgid "Last verified {verifiedAt}"
@@ -3135,7 +3135,7 @@ msgstr "最近验证于 {verifiedAt}。现在可能已解析到别处。"
 #: src/components/contacts/ContactsView.tsx:556
 #: src/components/contacts/ResolvedHandlesView.tsx:218
 msgid "Last verified address"
-msgstr ""
+msgstr "最近验证的地址"
 
 #: src/components/contacts/ContactStatusBadge.tsx:53
 msgid "Last verified more than a day ago, so it may have changed. It's verified again when you send to it."
@@ -3190,7 +3190,7 @@ msgstr "许可证网址"
 
 #: src/pages/Themes.tsx:243
 msgid "Link"
-msgstr ""
+msgstr "链接"
 
 #: src/components/MarketplaceCard.tsx:123
 msgid "Link copied to clipboard"
@@ -3204,7 +3204,7 @@ msgstr "列表"
 #: src/components/ui/loading-button.tsx:26
 #: src/components/ui/loading-button.tsx:28
 msgid "Loading"
-msgstr ""
+msgstr "正在加载"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:188
 #~ msgid "Loading {0} details..."
@@ -3242,7 +3242,7 @@ msgstr "正在加载个人资料"
 #: src/components/ThemeSelector.tsx:134
 #: src/pages/Themes.tsx:65
 msgid "Loading themes..."
-msgstr ""
+msgstr "正在加载主题…"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:256
 msgid "Loading token details..."
@@ -3320,7 +3320,7 @@ msgstr ""
 
 #: src/components/ConfirmationDialog.tsx:229
 msgid "Low Transaction Fee"
-msgstr ""
+msgstr "交易手续费偏低"
 
 #: src/components/Nav.tsx:46
 msgid "Main navigation"
@@ -3482,7 +3482,7 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:333
 msgid "More address book actions"
-msgstr ""
+msgstr "更多地址簿操作"
 
 #: src/components/TokenCard.tsx:166
 msgid "More options"
@@ -3637,7 +3637,7 @@ msgstr ""
 #: src/components/contacts/ResolvedHandlesView.tsx:160
 #: src/pages/OptionList.tsx:235
 msgid "Next"
-msgstr ""
+msgstr "下一步"
 
 #: src/components/SimplePagination.tsx:84
 msgid "Next page"
@@ -3741,11 +3741,11 @@ msgstr ""
 
 #: src/components/ConfirmationDialog.tsx:403
 msgid "No assets being sent to external recipients."
-msgstr ""
+msgstr "没有资产发送给外部接收方。"
 
 #: src/components/ConfirmationDialog.tsx:426
 msgid "No coins being spent."
-msgstr ""
+msgstr "没有花费任何硬币。"
 
 #: src/components/NftCard.tsx:414
 #: src/components/NftCard.tsx:418
@@ -3767,11 +3767,11 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:354
 msgid "No contacts match your search."
-msgstr ""
+msgstr "没有符合搜索的联系人。"
 
 #: src/components/contacts/ContactsView.tsx:197
 msgid "No contacts to export"
-msgstr ""
+msgstr "没有可导出的联系人"
 
 #: src/pages/Nft.tsx:464
 msgid "No Dexie offers requesting this NFT"
@@ -3851,7 +3851,7 @@ msgstr "无结果."
 #: src/components/ThemeSelector.tsx:36
 #: src/pages/Themes.tsx:101
 msgid "No theme available"
-msgstr ""
+msgstr "无可用主题"
 
 #: src/components/selectors/TokenSelector.tsx:162
 msgid "No tokens found."
@@ -4212,7 +4212,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:234
 msgid "Outline"
-msgstr ""
+msgstr "描边"
 
 #: src/components/confirmations/TokenConfirmation.tsx:307
 #: src/components/OwnedCoinsCard.tsx:608
@@ -4298,7 +4298,7 @@ msgstr "报价被成交时由你支付。若你只是请求资产，则必须填
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:222
 msgid "Paste a JSON spend bundle with coin spends and an aggregated signature to review, sign, or submit it."
-msgstr ""
+msgstr "粘贴包含硬币花费与聚合签名的 JSON 支出捆绑包，以便查看、签名或提交。"
 
 #: src/components/PasteInput.tsx:90
 msgid "Paste from clipboard"
@@ -4306,7 +4306,7 @@ msgstr ""
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:270
 msgid "Paste spend bundle JSON"
-msgstr ""
+msgstr "粘贴支出捆绑包 JSON"
 
 #: src/pages/Settings.tsx:172
 #~ msgid "Paste WalletConnect URI"
@@ -4392,7 +4392,7 @@ msgstr "继续之前请核对报价详情。"
 
 #: src/components/ConfirmationDialog.tsx:157
 msgid "Please review the transaction details before submitting."
-msgstr ""
+msgstr "提交前请核对交易详情。"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:271
 #~ msgid "Please wait while {0} being{1}{2}..."
@@ -4453,13 +4453,13 @@ msgstr "输入完成后按回车检查地址"
 
 #: src/pages/Themes.tsx:142
 msgid "Preview of the current theme's color palette and styling."
-msgstr ""
+msgstr "当前主题调色板与样式的预览。"
 
 #: src/components/contacts/ContactsView.tsx:393
 #: src/components/contacts/ResolvedHandlesView.tsx:149
 #: src/pages/OptionList.tsx:224
 msgid "Previous"
-msgstr ""
+msgstr "上一步"
 
 #: src/components/HandleChangeDialog.tsx:60
 msgid "Previous address"
@@ -4492,7 +4492,7 @@ msgstr "价格"
 #: src/pages/Themes.tsx:157
 #: src/pages/Themes.tsx:231
 msgid "Primary"
-msgstr ""
+msgstr "主色"
 
 #: src/pages/Offer.tsx:65
 msgid "Processing offer data..."
@@ -4801,11 +4801,11 @@ msgstr ""
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:355
 msgid "Review"
-msgstr ""
+msgstr "查看"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:217
 msgid "Review the spend bundle below. You can add this wallet's signature, copy the result, or submit it to the network."
-msgstr ""
+msgstr "请在下方核对支出捆绑包。你可以添加此钱包的签名、复制结果，或将其提交到网络。"
 
 #: src/components/Assets.tsx:76
 #: src/components/confirmations/TokenConfirmation.tsx:221
@@ -4982,16 +4982,16 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:313
 msgid "Search by name, note or address"
-msgstr ""
+msgstr "按名称、备注或地址搜索"
 
 #: src/components/contacts/ContactsView.tsx:312
 msgid "Search by name, note, handle or address"
-msgstr ""
+msgstr "按名称、备注、别名或地址搜索"
 
 #: src/components/contacts/ContactPicker.tsx:175
 #: src/components/contacts/ContactsView.tsx:315
 msgid "Search contacts"
-msgstr ""
+msgstr "搜索联系人"
 
 #: src/pages/TokenList.tsx:162
 #: src/pages/TokenList.tsx:163
@@ -5061,7 +5061,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:163
 msgid "Secondary"
-msgstr ""
+msgstr "次色"
 
 #: src/components/Nav.tsx:159
 msgid "Secondary navigation"
@@ -5113,7 +5113,7 @@ msgstr "选择硬币行"
 
 #: src/pages/Themes.tsx:127
 msgid "Select from our collection of beautiful themes"
-msgstr ""
+msgstr "从我们的精选主题中挑选"
 
 #: src/components/selectors/SearchableSelect.tsx:111
 msgid "Select item"
@@ -5239,7 +5239,7 @@ msgstr "批量发送（空投）"
 
 #: src/components/contacts/ContactsView.tsx:509
 msgid "Send to {name}"
-msgstr ""
+msgstr "发送给 {name}"
 
 #: src/components/confirmations/TokenConfirmation.tsx:112
 msgid "Send Token"
@@ -5419,7 +5419,7 @@ msgstr ""
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:328
 #: src/components/dialogs/SignMessageDialog.tsx:241
 msgid "Sign"
-msgstr ""
+msgstr "签名"
 
 #: src/components/dialogs/SignMessageDialog.tsx:214
 msgid "Sign Another"
@@ -5445,13 +5445,13 @@ msgstr "签署交易"
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:233
 #: src/components/dialogs/SignMessageDialog.tsx:132
 msgid "Signature"
-msgstr ""
+msgstr "签名"
 
 #: src/components/ConfirmationDialog.tsx:584
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:240
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:328
 msgid "Signed"
-msgstr ""
+msgstr "已签名"
 
 #: src/components/dialogs/SignMessageDialog.tsx:193
 msgid "Signed as raw hex bytes"
@@ -5543,15 +5543,15 @@ msgstr "来源"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:172
 msgid "Spend bundle copied to clipboard"
-msgstr ""
+msgstr "支出捆绑包已复制到剪贴板"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:271
 msgid "Spend bundle JSON"
-msgstr ""
+msgstr "支出捆绑包 JSON"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:161
 msgid "Spend bundle signed successfully"
-msgstr ""
+msgstr "支出捆绑包签名成功"
 
 #: src/components/TokenCard.tsx:125
 msgid "spendable"
@@ -5680,11 +5680,11 @@ msgstr "提交"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:338
 msgid "Submit Anyway"
-msgstr ""
+msgstr "仍然提交"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:251
 msgid "Submit unsigned spend bundle?"
-msgstr ""
+msgstr "提交未签名的支出捆绑包？"
 
 #: src/components/ConfirmationDialog.tsx:677
 #: src/components/dialogs/CancelOfferDialog.tsx:89
@@ -5790,7 +5790,7 @@ msgstr "同步进行中..."
 
 #: src/pages/Themes.tsx:250
 msgid "Tables"
-msgstr ""
+msgstr "表格"
 
 #: src/pages/Offer.tsx:179
 #: src/pages/Offer.tsx:193
@@ -5888,7 +5888,7 @@ msgstr "新交易的初始手续费"
 
 #: src/components/ConfirmationDialog.tsx:232
 msgid "The fee pays {feeRateLabel} mojos per cost, below the minimum of {minimumRateLabel}. The transaction may never be confirmed."
-msgstr ""
+msgstr "该手续费为每单位成本 {feeRateLabel} mojos，低于最小值 {minimumRateLabel}。交易可能永远无法确认。"
 
 #: src/pages/Addresses.tsx:148
 msgid "The first address this wallet watches. Funds sent here can't be spent from Saga."
@@ -5997,7 +5997,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:271
 msgid "Themes"
-msgstr ""
+msgstr "主题"
 
 #: src/pages/Login.tsx:244
 msgid "There aren't any wallets to log into yet. To get started, create a new wallet or import an existing one."
@@ -6073,7 +6073,7 @@ msgstr ""
 #: src/components/contacts/ContactsView.tsx:227
 #: src/components/contacts/ContactsView.tsx:269
 msgid "This file doesn't contain Saga contacts"
-msgstr ""
+msgstr "此文件不包含 Saga 联系人"
 
 #: src/components/HandleResolution.tsx:115
 msgid "This handle changed since you last used it. It previously resolved to <0>{changedFrom}</0>. You'll be asked to confirm the new address."
@@ -6082,7 +6082,7 @@ msgstr ""
 #: src/components/contacts/ContactsView.tsx:595
 #: src/components/contacts/ResolvedHandlesView.tsx:253
 msgid "This handle changed. It previously resolved to <0>{changedFrom}</0>. You'll be asked to confirm the new address before sending to it."
-msgstr ""
+msgstr "此别名已变更，此前解析为 <0>{changedFrom}</0>。向其发送前会要求你确认新地址。"
 
 #: src/lib/handles.ts:30
 msgid "This handle couldn't be verified right now: {reason}"
@@ -6122,7 +6122,7 @@ msgstr ""
 
 #: src/pages/Themes.tsx:214
 msgid "This is how a card component looks with the current theme."
-msgstr ""
+msgstr "这是卡片组件在当前主题下的样子。"
 
 #: src/pages/Themes.tsx:107
 #~ msgid "This is how your selected theme looks across different components"
@@ -6242,15 +6242,15 @@ msgstr ""
 
 #: src/components/contacts/ContactsView.tsx:434
 msgid "This removes the contact from your address book, for all of your wallets on this network."
-msgstr ""
+msgstr "这会从地址簿中移除此联系人，影响此网络上的所有钱包。"
 
 #: src/components/contacts/ContactsView.tsx:427
 msgid "This removes the contact from your address book, for all of your wallets on this network. Saga keeps what it verified about the handle, so any change since you last sent to it is still flagged."
-msgstr ""
+msgstr "这会从地址簿中移除此联系人，影响此网络上的所有钱包。Saga 会保留对别名的验证记录，因此自上次发送以来的变更仍会被标记。"
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:254
 msgid "This spend bundle has no signature. It will be rejected unless none of its coin spends require one."
-msgstr ""
+msgstr "此支出捆绑包没有签名。除非其中所有硬币花费都不需要签名，否则会被拒绝。"
 
 #: src/components/UndeclaredFeeAlert.tsx:46
 msgid "This transaction pays a fee of {formattedFee} {ticker}, which differs from the fee it declares."
@@ -6258,7 +6258,7 @@ msgstr ""
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:154
 msgid "This wallet has no signatures to add to this bundle"
-msgstr ""
+msgstr "此钱包没有可添加到该捆绑包的签名"
 
 #: src/walletconnect/handler.ts:68
 msgid "This wallet is read-only and cannot sign, so {command} is not available"
@@ -6322,11 +6322,11 @@ msgstr ""
 
 #: src/components/ClawbackCoinsCard.tsx:460
 msgid "This will claim all of the selected coins from a v1 clawback. This will send the funds to your wallet, and the original sender will no longer be able to claw it back."
-msgstr ""
+msgstr "这会从 v1 追回中领取所有选中的硬币。资金将转入你的钱包，原发送方将无法再追回。"
 
 #: src/components/ClawbackCoinsCard.tsx:425
 msgid "This will claw back all of the selected coins."
-msgstr ""
+msgstr "这会追回所有选中的硬币。"
 
 #: src/components/OwnedCoinsCard.tsx:545
 msgid "This will combine all of the selected coins into one."
@@ -6338,7 +6338,7 @@ msgstr ""
 
 #: src/components/ClawbackCoinsCard.tsx:440
 msgid "This will complete the clawback for all of the selected coins, and send the funds to the original recipient (even if the recipient wallet does not support clawbacks)."
-msgstr ""
+msgstr "这会为所有选中的硬币完成追回，并把资金发送给原收款方（即使该钱包不支持追回）。"
 
 #: src/components/dialogs/DeleteOfferDialog.tsx:40
 msgid "This will delete {offerCount} offers from the wallet, but if they're shared externally they can still be accepted. The only way to truly cancel public offers is by spending one or more of their coins."
@@ -6424,7 +6424,7 @@ msgstr ""
 
 #: src/components/ConfirmationDialog.tsx:348
 msgid "To:"
-msgstr ""
+msgstr "收款方："
 
 #: src/components/NftOptions.tsx:190
 #: src/components/NftOptions.tsx:191
@@ -6523,7 +6523,7 @@ msgstr "总页数"
 
 #: src/components/ConfirmationDialog.tsx:336
 msgid "Total:"
-msgstr ""
+msgstr "合计："
 
 #: src/components/Pagination.tsx:161
 msgid "Total: {total}"
@@ -6571,7 +6571,7 @@ msgstr ""
 
 #: src/components/ConfirmationDialog.tsx:625
 msgid "Transaction Fee"
-msgstr ""
+msgstr "交易手续费"
 
 #: src/components/TransactionOptions.tsx:70
 msgid "Transaction filtering and sorting options"
@@ -6592,12 +6592,12 @@ msgstr "转出交易"
 
 #: src/components/ConfirmationDialog.tsx:571
 msgid "Transaction signed successfully"
-msgstr ""
+msgstr "交易签名成功"
 
 #: src/components/ConfirmationDialog.tsx:718
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:200
 msgid "Transaction submitted successfully"
-msgstr ""
+msgstr "交易提交成功"
 
 #: src/pages/Transaction.tsx:74
 #~ msgid "Transaction Time"
@@ -6807,7 +6807,7 @@ msgstr ""
 
 #: src/components/dialogs/ImportSpendBundleDialog.tsx:236
 msgid "Unsigned"
-msgstr ""
+msgstr "未签名"
 
 #: src/components/CoinList.tsx:223
 #: src/components/CoinList.tsx:246
@@ -7004,7 +7004,7 @@ msgstr ""
 #: src/components/ConfirmationDialog.tsx:284
 #: src/components/contacts/ContactStatusBadge.tsx:30
 msgid "Verified recently"
-msgstr ""
+msgstr "最近已验证"
 
 #: src/components/HandleResolution.tsx:101
 msgid "Verified, resolves to"
@@ -7016,7 +7016,7 @@ msgstr "重新验证"
 
 #: src/components/contacts/ContactsView.tsx:531
 msgid "Verify Now"
-msgstr ""
+msgstr "立即验证"
 
 #: src/pages/settings/AboutSettings.tsx:131
 msgid "Version"
@@ -7391,7 +7391,7 @@ msgstr "尚未进行任何交易."
 
 #: src/components/contacts/ContactsView.tsx:356
 msgid "You haven't saved any contacts yet. Contacts can be picked as recipients when you send."
-msgstr ""
+msgstr "你还没有保存任何联系人。发送时可以把联系人选为收款方。"
 
 #: src/pages/MakeOffer.tsx:140
 msgid "You offer"
@@ -7411,7 +7411,7 @@ msgstr "你请求"
 
 #: src/components/contacts/ContactsView.tsx:296
 msgid "Your address book is shared by all of your wallets on this network."
-msgstr ""
+msgstr "地址簿在此网络上的所有钱包间共享。"
 
 #: src/components/ui/masked-input.tsx:176
 #: src/components/ui/masked-input.tsx:177
