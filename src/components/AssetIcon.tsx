@@ -1,4 +1,5 @@
 import { AssetKind } from '@/bindings';
+import chikNative from '@/images/chik-native.png';
 import { Coins, FilePenLine, Image, UndoDot, User } from 'lucide-react';
 
 export interface AssetIconProps {
@@ -6,6 +7,7 @@ export interface AssetIconProps {
     icon_url: string | null;
     kind: AssetKind;
     revocation_address: string | null;
+    ticker?: string | null;
   };
   size?: 'sm' | 'md' | 'lg';
   className?: string;
@@ -17,6 +19,10 @@ const sizeClasses = {
   lg: 'max-w-10 max-h-10',
 };
 
+// The asset service serves the Chia icon for the native coin, so it is drawn from the bundled
+// Chik mark instead of `icon_url`.
+const NATIVE_TICKERS = new Set(['XCK', 'XCH']);
+
 export function AssetIcon({
   asset,
   size = 'sm',
@@ -24,6 +30,18 @@ export function AssetIcon({
 }: AssetIconProps) {
   const sizeClass = sizeClasses[size];
   const imgClasses = `${sizeClass} rounded object-cover`;
+
+  if (NATIVE_TICKERS.has((asset.ticker ?? '').toUpperCase())) {
+    return (
+      <img
+        src={chikNative}
+        className={`${imgClasses} ${className}`}
+        alt='Chik'
+        loading='lazy'
+        aria-hidden='true'
+      />
+    );
+  }
 
   if (asset.icon_url) {
     return (

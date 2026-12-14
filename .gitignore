@@ -35,3 +35,7 @@ target
 
 # Sandbox (pnpm sandbox)
 /.sandbox
+
+# Lingui compiled catalogs: `lingui compile` regenerates these from messages.po
+src/locales/*/messages.js
+src/locales/*/messages.mjs
