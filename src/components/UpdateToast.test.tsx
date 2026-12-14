@@ -16,7 +16,7 @@ vi.mock('@tauri-apps/plugin-opener', () => ({ openUrl: vi.fn() }));
 
 const release = {
   version: '0.14.0',
-  url: 'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
+  url: 'https://github.com/Chik-Network/saga/releases/tag/v0.14.0',
 };
 
 i18n.loadAndActivate({ locale: 'en', messages: {} });

@@ -61,7 +61,7 @@ describe('fetchLatestRelease', () => {
 
     await expect(fetchLatestRelease()).resolves.toEqual({
       version: '0.14.0',
-      url: 'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
+      url: 'https://github.com/Chik-Network/saga/releases/tag/v0.14.0',
     });
     expect(fetchMock).toHaveBeenCalledWith(
       sagaLatestReleaseApiUrl,

@@ -97,7 +97,7 @@ export function WalletConnectProvider({ children }: { children: ReactNode }) {
         description: 'Saga Wallet',
         url: 'https://sagawallet.net',
         icons: [
-          'https://github.com/xch-dev/saga/blob/main/src-tauri/icons/icon.png?raw=true',
+          'https://github.com/Chik-Network/saga/blob/main/src-tauri/icons/icon.png?raw=true',
         ],
       },
     }).then((client) => {

@@ -71,7 +71,7 @@ describe('UpdateSettings', () => {
   it('opens the release page when an update is available', () => {
     const update = {
       version: '0.14.0',
-      url: 'https://github.com/xch-dev/saga/releases/tag/v0.14.0',
+      url: 'https://github.com/Chik-Network/saga/releases/tag/v0.14.0',
     };
     renderWith({ status: 'available', update });
 

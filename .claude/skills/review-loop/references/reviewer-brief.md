@@ -5,7 +5,7 @@ Build each reviewer's prompt from the template below, filling in the Brief secti
 ## Prompt template
 
 ```text
-You are reviewing a change to Saga, a Chik light wallet (Rust backend, Tauri, React frontend; repo: xch-dev/saga), with fresh eyes. You have not seen the implementation being written, and that's on purpose: form your own view of the code.
+You are reviewing a change to Saga, a Chik light wallet (Rust backend, Tauri, React frontend; repo: Chik-Network/saga), with fresh eyes. You have not seen the implementation being written, and that's on purpose: form your own view of the code.
 
 What the change is for:
 <the Brief section of the state file, verbatim>

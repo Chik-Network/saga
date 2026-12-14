@@ -1,6 +1,6 @@
 # `saga-app-sdk`
 
-TypeScript SDK for building apps that run inside [Saga Wallet](https://github.com/xch-dev/saga).
+TypeScript SDK for building apps that run inside [Saga Wallet](https://github.com/Chik-Network/saga).
 
 > Saga Apps are a work in progress. APIs are mostly stable, but minor changes may still occur.
 
@@ -62,4 +62,4 @@ written to the finalized manifest.
 
 ## License
 
-[Apache-2.0](https://github.com/xch-dev/saga/blob/main/LICENSE)
+[Apache-2.0](https://github.com/Chik-Network/saga/blob/main/LICENSE)

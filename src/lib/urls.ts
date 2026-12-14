@@ -100,8 +100,8 @@ export function offerCoApiUrl(isTestnet: boolean): string {
 
 /** Saga's latest release. It leaves out drafts and prereleases. */
 export const sagaLatestReleaseApiUrl =
-  'https://api.github.com/repos/xch-dev/saga/releases/latest';
+  'https://api.github.com/repos/Chik-Network/saga/releases/latest';
 
 export function sagaReleasePageUrl(tag: string): string {
-  return `https://github.com/xch-dev/saga/releases/tag/${encodeURIComponent(tag)}`;
+  return `https://github.com/Chik-Network/saga/releases/tag/${encodeURIComponent(tag)}`;
 }
