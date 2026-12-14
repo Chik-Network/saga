@@ -109,9 +109,6 @@ export default defineConfig({
       },
   build: {
     chunkSizeWarningLimit: 2048,
-    // The WebView on Android 9 is Chrome 91; the default target of this Vite version assumes a
-    // much newer engine, which leaves those devices on a blank page.
-    target: ['chrome87', 'safari14'],
   },
   resolve: {
     alias: {
