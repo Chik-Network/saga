@@ -5252,7 +5252,7 @@ msgstr "发送中"
 #. js-lingui-explicit-id
 #: src/components/ConfirmationDialog.tsx:351
 msgid "sending_to_recipients"
-msgstr ""
+msgstr "正在将 <0>{groupLabel}</0> 发送给 <1>{recipientCount}</1> 个收款方"
 
 #: src/components/AmountCell.tsx:35
 #: src/pages/Transaction.tsx:113
