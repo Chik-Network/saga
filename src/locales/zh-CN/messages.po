@@ -357,7 +357,7 @@ msgstr ""
 
 #: src/pages/ImportWallet.tsx:119
 msgid "A watch-only wallet shows the balances, assets and history of addresses, but can't spend from them."
-msgstr ""
+msgstr "观察钱包可以查看地址的余额、资产与历史记录，但无法从中花费。"
 
 #: src/pages/Settings.tsx:130
 msgid "About"
@@ -607,7 +607,7 @@ msgstr "高级功能"
 
 #: src/pages/ImportWallet.tsx:215
 msgid "Advanced options"
-msgstr ""
+msgstr "高级选项"
 
 #: src/pages/Addresses.tsx:232
 msgid "All Addresses"
@@ -639,7 +639,7 @@ msgstr "允许未签名交易"
 
 #: src/components/WalletCard.tsx:435
 msgid "Also remove its keys from the keychain"
-msgstr ""
+msgstr "同时从钥匙串中移除此钱包的密钥"
 
 #: src/components/CoinList.tsx:145
 #: src/components/confirmations/TokenConfirmation.tsx:206
@@ -695,11 +695,11 @@ msgstr "应用程序"
 
 #: src/contexts/WalletConnectContext.tsx:1159
 msgid "Approve"
-msgstr ""
+msgstr "批准"
 
 #: src/contexts/WalletConnectContext.tsx:1149
 msgid "Approving"
-msgstr ""
+msgstr "正在批准"
 
 #: src/components/Nav.tsx:113
 msgid "Apps"
@@ -723,7 +723,7 @@ msgstr "确定要删除这个密钥吗？此操作无法撤销。"
 
 #: src/components/WalletCard.tsx:412
 msgid "Are you sure you want to delete this wallet? Its addresses and their funds aren't affected, and you can watch them again later."
-msgstr ""
+msgstr "确定要删除此钱包吗？其地址与资金不受影响，之后仍可再次观察它们。"
 
 #: src/components/WalletCard.tsx:418
 msgid "Are you sure you want to delete this wallet? This cannot be undone, and all funds will be lost unless you have saved your mnemonic phrase."
@@ -1154,11 +1154,11 @@ msgstr "Chik"
 #: src/pages/CreateWallet.tsx:187
 #: src/pages/ImportWallet.tsx:180
 msgid "Choose an emoji"
-msgstr ""
+msgstr "选择表情"
 
 #: src/pages/CreateWallet.tsx:192
 msgid "Choose an emoji to easily identify your wallet"
-msgstr ""
+msgstr "选择一个表情，方便识别你的钱包"
 
 #: src/pages/settings/WalletSettings.tsx:202
 msgid "Choose emoji"
@@ -1334,7 +1334,7 @@ msgstr ""
 
 #: src/components/WalletCard.tsx:381
 msgid "Cold"
-msgstr ""
+msgstr "冷"
 
 #: src/pages/Login.tsx:311
 #~ msgid "Cold Wallet"
@@ -1607,7 +1607,7 @@ msgstr "复制地址"
 #: src/components/TransactionColumns.tsx:183
 #: src/components/WalletCard.tsx:290
 msgid "Copy Address"
-msgstr ""
+msgstr "复制地址"
 
 #: src/components/TransactionColumns.tsx:173
 #~ msgid "Copy amount"
@@ -2225,7 +2225,7 @@ msgstr "改为输入金额"
 
 #: src/components/ImportWatchWalletForm.tsx:37
 msgid "Enter at least one address"
-msgstr ""
+msgstr "至少输入一个地址"
 
 #: src/pages/settings/WalletSettings.tsx:276
 msgid "Enter change address"
@@ -2295,7 +2295,7 @@ msgstr ""
 
 #: src/components/ImportWatchWalletForm.tsx:120
 msgid "Enter one or more addresses, separated by spaces, commas or new lines. The first one is shown as the receive address. You can add or remove addresses later."
-msgstr ""
+msgstr "输入一个或多个地址，用空格、逗号或换行分隔。第一个地址会作为收款地址显示。之后可以增删地址。"
 
 #: src/pages/MintNft.tsx:324
 msgid "Enter percent"
@@ -2335,7 +2335,7 @@ msgstr "输入网址"
 
 #: src/pages/ImportWallet.tsx:201
 msgid "Enter your 12 or 24-word mnemonic seed phrase, private key, or public key. Words should be separated by spaces. If it's a public key, it will be imported as a read-only cold wallet."
-msgstr ""
+msgstr "输入你的 12 或 24 个词的助记词、私钥或公钥。词之间用空格分隔。若为公钥，将作为只读冷钱包导入。"
 
 #: src/pages/ImportWallet.tsx:185
 #~ msgid "Enter your mnemonic, private key, or public key above. If it's a public key, it will be imported as a read-only cold wallet."
@@ -2497,7 +2497,7 @@ msgstr "无法自动把报价 {offerNumber} 上传到 {marketplaceName}，已停
 
 #: src/components/WalletCard.tsx:156
 msgid "Failed to copy address to clipboard"
-msgstr ""
+msgstr "复制地址到剪贴板失败"
 
 #: src/lib/exportNfts.ts:120
 #~ msgid "Failed to export NFTs: {error}"
@@ -2856,7 +2856,7 @@ msgstr "高交易手续费"
 
 #: src/components/WalletCard.tsx:374
 msgid "Hot"
-msgstr ""
+msgstr "热"
 
 #: src/pages/Login.tsx:304
 #~ msgid "Hot Wallet"
@@ -2905,7 +2905,7 @@ msgstr "导入联系人"
 
 #: src/pages/ImportWallet.tsx:115
 msgid "Import Existing Wallet"
-msgstr ""
+msgstr "导入已有钱包"
 
 #: src/pages/Offer.tsx:166
 msgid "Import Offer"
@@ -2924,7 +2924,7 @@ msgstr "导入钱包"
 #: src/components/ImportWatchWalletForm.tsx:134
 #: src/pages/ImportWallet.tsx:284
 msgid "Importing"
-msgstr ""
+msgstr "正在导入"
 
 #: src/components/dialogs/MigrationDialog.tsx:39
 msgid "In order to proceed with the update, the address book and handle mappings shared by the wallets on this network will be reset, and the wallet will be fully resynced. You can add contacts and custom asset names again after if needed."
@@ -2960,7 +2960,7 @@ msgstr "索引"
 
 #: src/pages/ImportWallet.tsx:232
 msgid "Initial Addresses"
-msgstr ""
+msgstr "初始地址"
 
 #: src/pages/Offer.tsx:42
 msgid "Initializing..."
@@ -2976,7 +2976,7 @@ msgstr ""
 
 #: src/components/WalletAddressPicker.tsx:73
 msgid "Insert address from another wallet"
-msgstr ""
+msgstr "从其他钱包插入地址"
 
 #: src/components/contacts/ContactDialog.tsx:123
 #: src/components/dialogs/SignMessageDialog.tsx:95
@@ -3034,7 +3034,7 @@ msgstr "每页条目数"
 
 #: src/components/WalletCard.tsx:440
 msgid "Its keys will stay in the keychain, under Advanced in Settings."
-msgstr ""
+msgstr "其密钥会保留在钥匙串中，可在设置的“高级”里找到。"
 
 #: src/components/ConfirmationDialog.tsx:200
 msgid "JSON"
@@ -3050,7 +3050,7 @@ msgstr "使其余余额仍可花费。拆分确认后才会分享报价。"
 
 #: src/pages/ImportWallet.tsx:136
 msgid "Key"
-msgstr ""
+msgstr "密钥"
 
 #: src/pages/settings/SecuritySettings.tsx:180
 msgid "Key actions"
@@ -3224,7 +3224,7 @@ msgstr "正在加载 NFT 详情…"
 
 #: src/contexts/WalletConnectContext.tsx:644
 msgid "Loading offer details..."
-msgstr ""
+msgstr "正在加载报价详情…"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:351
 msgid "Loading option details..."
@@ -3514,7 +3514,7 @@ msgstr "我的地址"
 
 #: src/components/WalletAddressPicker.tsx:76
 msgid "My wallets"
-msgstr ""
+msgstr "我的钱包"
 
 #: src/components/contacts/ContactDialog.tsx:174
 #: src/components/OptionColumns.tsx:37
@@ -3631,7 +3631,7 @@ msgstr "新报价"
 
 #: src/pages/CreateWallet.tsx:142
 msgid "New Wallet"
-msgstr ""
+msgstr "新建钱包"
 
 #: src/components/contacts/ContactsView.tsx:404
 #: src/components/contacts/ResolvedHandlesView.tsx:160
@@ -3737,7 +3737,7 @@ msgstr "没有活跃的会话"
 
 #: src/components/WalletCard.tsx:153
 msgid "No address found"
-msgstr ""
+msgstr "未找到地址"
 
 #: src/components/ConfirmationDialog.tsx:403
 msgid "No assets being sent to external recipients."
@@ -4624,7 +4624,7 @@ msgstr "正在接收"
 
 #: src/contexts/WalletConnectContext.tsx:927
 msgid "Recipient"
-msgstr ""
+msgstr "收款方"
 
 #: src/components/confirmations/DidConfirmation.tsx:80
 #: src/components/confirmations/NftConfirmation.tsx:87
@@ -4664,7 +4664,7 @@ msgstr ""
 
 #: src/components/WalletCard.tsx:327
 msgid "Remove Emoji"
-msgstr ""
+msgstr "移除表情"
 
 #: src/components/selectors/AssetSelector.tsx:479
 #: src/components/selectors/AssetSelector.tsx:610
@@ -4773,7 +4773,7 @@ msgstr "重新同步"
 
 #: src/components/WalletCard.tsx:340
 msgid "Resync ({networkId})"
-msgstr ""
+msgstr "重新同步（{networkId}）"
 
 #: src/pages/Login.tsx:466
 #~ msgid "Resync on {network}"
@@ -5694,7 +5694,7 @@ msgstr "正在提交"
 
 #: src/contexts/WalletConnectContext.tsx:453
 msgid "suggested by dApp"
-msgstr ""
+msgstr "由 dApp 提供"
 
 #: src/components/TransactionOptions.tsx:155
 msgid "Summarized View"
@@ -5753,7 +5753,7 @@ msgstr "切换为按时间排序"
 #: src/components/WalletSwitcher.tsx:272
 #: src/components/WalletSwitcher.tsx:386
 msgid "Switch Wallet"
-msgstr ""
+msgstr "切换钱包"
 
 #: src/components/TokenColumns.tsx:98
 msgid "Symbol"
@@ -5896,7 +5896,7 @@ msgstr "此钱包监视的第一个地址。发送到这里的资金无法从 Sa
 
 #: src/pages/ImportWallet.tsx:238
 msgid "The initial derivation index to sync to (both hardened and unhardened keys). This is primarily applicable to legacy wallets with either hardened keys or gaps in addresses used."
-msgstr ""
+msgstr "初始同步到的派生索引（强化与非强化密钥均适用）。主要适用于包含强化密钥或地址存在间隔的旧版钱包。"
 
 #: src/pages/settings/SecuritySettings.tsx:154
 msgid "The keychain is empty."
@@ -5952,15 +5952,15 @@ msgstr "RPC 服务器监听的端口。更改将在服务器下次启动时生�
 
 #: src/contexts/WalletConnectContext.tsx:909
 msgid "The site chose this name. Only save it if you know this recipient belongs to who the name says, since the contact will be offered when you pick a recipient."
-msgstr ""
+msgstr "此名称由该网站提供。只有在你确认此收款方确实如名称所示时才保存，因为选择收款方时该联系人会被推荐。"
 
 #: src/contexts/WalletConnectContext.tsx:884
 msgid "The site wants to read the contacts in your address book matching <0>{search}</0>, including their names, notes, addresses and handles. Your address book is shared by all of your wallets on this network."
-msgstr ""
+msgstr "该网站想要读取你地址簿中匹配 <0>{search}</0> 的联系人，包括其名称、备注、地址与别名。地址簿在此网络上的所有钱包间共享。"
 
 #: src/contexts/WalletConnectContext.tsx:891
 msgid "The site wants to read the contacts in your address book, including their names, notes, addresses and handles. Your address book is shared by all of your wallets on this network."
-msgstr ""
+msgstr "该网站想要读取你地址簿中的联系人，包括其名称、备注、地址与别名。地址簿在此网络上的所有钱包间共享。"
 
 #: src/components/confirmations/CancelOfferConfirmation.tsx:49
 msgid "The transaction fee of {fee} applies to each offer being canceled."
@@ -6182,7 +6182,7 @@ msgstr ""
 
 #: src/contexts/WalletConnectContext.tsx:747
 msgid "This only deletes the offer from your wallet. It stays valid, so anyone who already has it can still take it, and you will not be able to cancel it on-chain unless you import it again."
-msgstr ""
+msgstr "这只会从你的钱包中删除该报价。报价仍然有效，已持有它的人依然可以成交；除非你重新导入，否则无法在链上取消它。"
 
 #: src/components/confirmations/MintOptionConfirmation.tsx.tsx:160
 msgid "This option contract will be created on the blockchain."
@@ -6262,7 +6262,7 @@ msgstr "此钱包没有可添加到该捆绑包的签名"
 
 #: src/walletconnect/handler.ts:68
 msgid "This wallet is read-only and cannot sign, so {command} is not available"
-msgstr ""
+msgstr "此钱包为只读，无法签名，因此 {command} 不可用"
 
 #: src/pages/Login.tsx:655
 #~ msgid "This wallet requires a database migration to continue. Would you like to delete the wallet's data or cancel the login? The keys will not be affected."
@@ -6495,7 +6495,7 @@ msgstr "代币数量必须大于零。"
 
 #: src/walletconnect/commands/xchandles.ts:27
 msgid "Too many handle lookups, try again in a minute"
-msgstr ""
+msgstr "别名查询过于频繁，请稍后一分钟再试"
 
 #: src/components/confirmations/TokenConfirmation.tsx:298
 msgid "Total Amount"
@@ -6769,11 +6769,11 @@ msgstr "未知代币"
 
 #: src/pages/CreateWallet.tsx:145
 msgid "Unless you create it as a cold wallet, your seed phrase will be viewable from the wallet card on the login screen."
-msgstr ""
+msgstr "除非创建为冷钱包，否则你的助记词可在登录界面的钱包卡片中查看。"
 
 #: src/pages/ImportWallet.tsx:124
 msgid "Unless you import it as a cold wallet, your seed phrase and/or secret key will be viewable from the wallet card on the login screen."
-msgstr ""
+msgstr "除非作为冷钱包导入，否则你的助记词和/或私钥可在登录界面的钱包卡片中查看。"
 
 #: src/components/AdvancedTransactionSummary.tsx:246
 #: src/components/AdvancedTransactionSummary.tsx:260
@@ -6937,7 +6937,7 @@ msgstr "使用24词"
 
 #: src/contexts/WalletConnectContext.tsx:480
 msgid "Use default"
-msgstr ""
+msgstr "使用默认值"
 
 #: src/components/selectors/AssetSelector.tsx:283
 #: src/pages/Send.tsx:335
@@ -7180,7 +7180,7 @@ msgstr "钱包详情"
 #: src/pages/CreateWallet.tsx:180
 #: src/pages/ImportWallet.tsx:173
 msgid "Wallet Emoji (Optional)"
-msgstr ""
+msgstr "钱包表情（可选）"
 
 #: src/components/WalletSwitcher.tsx:211
 #: src/components/WalletSwitcher.tsx:254
@@ -7230,7 +7230,7 @@ msgstr "警告：这是单边报价，你没有请求任何回馈。"
 
 #: src/components/WalletCard.tsx:367
 msgid "Watch"
-msgstr ""
+msgstr "观察"
 
 #: src/components/WatchedAddressesCard.tsx:134
 msgid "Watch Addresses"
@@ -7247,7 +7247,7 @@ msgstr "观察钱包——这些地址无法从此处花费"
 #: src/components/WalletCard.tsx:541
 #: src/components/WatchedAddressesCard.tsx:79
 msgid "Watched Addresses"
-msgstr ""
+msgstr "已观察地址"
 
 #: src/pages/Settings.tsx:1058
 #~ msgid "When enabled, cold wallets can build transactions and export the unsigned spend bundle for external signing, instead of being blocked from transacting entirely."
@@ -7285,7 +7285,7 @@ msgstr "如果不拆分，报价可能会占用超出所需的余额。"
 #: src/walletconnect/commands/contacts.ts:47
 #: src/walletconnect/commands/xchandles.ts:43
 msgid "XCHandles is not enabled in this build of Saga"
-msgstr ""
+msgstr "此版本的 Saga 未启用 XCHandles"
 
 #: src/components/contacts/ResolvedHandlesView.tsx:102
 msgid "XCHandles isn't available on this network."
