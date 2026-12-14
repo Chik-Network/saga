@@ -103,13 +103,13 @@ jobs:
 
       - name: Release (iOS)
         uses: softprops/action-gh-release@v3
-        if: startsWith(github.event.ref, 'refs/tags/v')
+        if: startsWith(github.event.ref, 'refs/tags/')
         with:
           files: |
             artifacts/ios/${{ matrix.ipa_name }}.ipa
 
       - name: Upload iOS build to App Store Connect
-        if: startsWith(github.event.ref, 'refs/tags/v')
+        if: startsWith(github.event.ref, 'refs/tags/')
         run: xcrun altool --upload-app --type ios --file "artifacts/ios/${{ matrix.ipa_name }}.ipa" --apiKey $APPLE_API_KEY_ID --apiIssuer $APPLE_API_ISSUER
         env:
           APPLE_API_ISSUER: ${{ secrets.APPLE_API_ISSUER }}
@@ -196,7 +196,7 @@ jobs:
 
       - name: Release (Android)
         uses: softprops/action-gh-release@v3
-        if: startsWith(github.event.ref, 'refs/tags/v')
+        if: startsWith(github.event.ref, 'refs/tags/')
         with:
           files: |
             src-tauri/gen/android/app/build/outputs/bundle/universalRelease/app-universal-release.aab

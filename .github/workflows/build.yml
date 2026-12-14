@@ -189,7 +189,7 @@ jobs:
 
       # On MacOS we only notarize on tagged releases
       - name: Build with secrets
-        if: matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/v')
+        if: matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/')
         run: ${{ matrix.build }}
         env:
           APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
@@ -201,7 +201,7 @@ jobs:
 
       # We don't currently do signing on other platforms
       - name: Build without secrets
-        if: ${{ !(matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/v')) }}
+        if: ${{ !(matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/')) }}
         run: ${{ matrix.build }}
         env:
           CI: true
@@ -223,7 +223,7 @@ jobs:
 
       - name: Release (MacOS)
         uses: softprops/action-gh-release@v3
-        if: matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/v')
+        if: matrix.platform_name == 'MacOS' && startsWith(github.event.ref, 'refs/tags/')
         with:
           files: |
             target/${{ matrix.mac_target }}/release/bundle/macos/*.app
@@ -264,7 +264,7 @@ jobs:
 
       - name: Release (Linux x64)
         uses: softprops/action-gh-release@v3
-        if: matrix.platform_name == 'Linux (x64)' && startsWith(github.event.ref, 'refs/tags/v')
+        if: matrix.platform_name == 'Linux (x64)' && startsWith(github.event.ref, 'refs/tags/')
         with:
           files: |
             target/release/bundle/deb/*.deb
@@ -296,7 +296,7 @@ jobs:
 
       - name: Release (Linux ARM)
         uses: softprops/action-gh-release@v3
-        if: matrix.platform_name == 'Linux (ARM)' && startsWith(github.event.ref, 'refs/tags/v')
+        if: matrix.platform_name == 'Linux (ARM)' && startsWith(github.event.ref, 'refs/tags/')
         with:
           files: |
             target/aarch64-unknown-linux-gnu/release/bundle/deb/*.deb
@@ -320,7 +320,7 @@ jobs:
 
       - name: Release (Windows x64)
         uses: softprops/action-gh-release@v3
-        if: matrix.platform_name == 'Windows (x64)' && startsWith(github.event.ref, 'refs/tags/v')
+        if: matrix.platform_name == 'Windows (x64)' && startsWith(github.event.ref, 'refs/tags/')
         with:
           files: |
             target/release/bundle/msi/*.msi
@@ -343,7 +343,7 @@ jobs:
 
       - name: Release (Windows ARM)
         uses: softprops/action-gh-release@v3
-        if: matrix.platform_name == 'Windows (ARM)' && startsWith(github.event.ref, 'refs/tags/v')
+        if: matrix.platform_name == 'Windows (ARM)' && startsWith(github.event.ref, 'refs/tags/')
         with:
           files: |
             target/aarch64-pc-windows-msvc/release/bundle/msi/*.msi
