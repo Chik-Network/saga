@@ -12,7 +12,7 @@ On macOS and Linux, run finite, heavy work from the repo root with
 build, check, test, clippy, SQLx, generators and full builds, including in reviews.
 
 ```sh
-python3 scripts/agent-run.py cargo test -p sage-sandbox test_send_between_wallets
+python3 scripts/agent-run.py cargo test -p saga-sandbox test_send_between_wallets
 SQLX_OFFLINE=true python3 scripts/agent-run.py cargo clippy --workspace --all-features --all-targets -- -D warnings
 python3 scripts/agent-run.py pnpm build
 ```
@@ -26,6 +26,6 @@ With `CODEX_THREAD_ID`, `CLAUDECODE` or `NIMIS_THREAD_ID` set, the sandbox build
 `pnpm test:unit`, `pnpm generate:bindings` and `pnpm generate:app-docs` enter the
 queue automatically. Each command defaults to two Cargo jobs, Rust test threads,
 Rayon threads, system app builds and Vitest workers. Explicit worker flags and environment variables
-take precedence. For other agents set `SAGE_AGENT_BUILD=1`. Set `SAGE_AGENT_BUILD=0`
+take precedence. For other agents set `SAGA_AGENT_BUILD=1`. Set `SAGA_AGENT_BUILD=0`
 to opt out. CI and Windows skip automatic limits. Separate clones have separate
 queues. The OS releases slots on exit. Never remove the coordination file.

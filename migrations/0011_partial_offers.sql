@@ -12,7 +12,7 @@
  * when the first coin is found on chain.
  *
  * The first coin is found from its creation memos, which only give the maker and the requested
- * asset. The rest of the terms (price_numerator onwards) are NULL until Sage learns them, by
+ * asset. The rest of the terms (price_numerator onwards) are NULL until Saga learns them, by
  * making the offer, importing its offer string, or seeing its first fill. Until then nothing
  * proves the coin is a partial offer, and its p2 puzzle isn't inserted, so it isn't counted
  * in any balance.

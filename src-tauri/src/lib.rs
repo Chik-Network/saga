@@ -638,7 +638,7 @@ mod tests {
     }
 
     /// App webviews may only use the bridge. In particular they mustn't listen for Tauri events,
-    /// because a listener registered for any target receives what Sage sends to every webview,
+    /// because a listener registered for any target receives what Saga sends to every webview,
     /// including other apps' bridge responses and the main webview's pending approvals. User apps
     /// mustn't get the system bridge either.
     #[test]

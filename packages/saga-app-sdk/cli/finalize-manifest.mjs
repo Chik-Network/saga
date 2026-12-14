@@ -9,7 +9,7 @@ import { bech32m } from 'bech32';
 const MAX_MANIFEST_SIZE_BYTES = 1024 * 1024;
 const MAX_FILE_COUNT = 2000;
 const MAX_TOTAL_SIZE_BYTES = 50 * 1024 * 1024;
-const MIN_SAGE_VERSION = '0.14.0';
+const MIN_SAGA_VERSION = '0.14.0';
 
 function fail(message) {
   console.error(`Error: ${message}`);
@@ -144,14 +144,14 @@ function validateSourceManifest(manifest) {
     fail('Source manifest version must be a non-empty string');
   }
 
-  const minVersion = manifest.sageVersion?.min;
+  const minVersion = manifest.sagaVersion?.min;
   const minimum =
     typeof minVersion === 'string' &&
     minVersion.match(
       /^(\d+)\.(\d+)\.(\d+)(?:-([0-9A-Za-z.-]+))?(?:\+[0-9A-Za-z.-]+)?$/,
     );
   if (!minimum) {
-    fail('Source manifest sageVersion.min must be a semantic version');
+    fail('Source manifest sagaVersion.min must be a semantic version');
   }
   const [, major, minor, patch, prerelease] = minimum;
   if (
@@ -160,7 +160,7 @@ function validateSourceManifest(manifest) {
       (Number(minor) === 14 && Number(patch) === 0 && prerelease))
   ) {
     fail(
-      `Apps built with this SDK require sageVersion.min of ${MIN_SAGE_VERSION} or newer`,
+      `Apps built with this SDK require sagaVersion.min of ${MIN_SAGA_VERSION} or newer`,
     );
   }
 

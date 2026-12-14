@@ -35,7 +35,7 @@ export type GenericBridgeErrorResponse = {
 };
 
 /**
- * What Sage sends to the app through the callback the bridge subscribed with: the answer to a
+ * What Saga sends to the app through the callback the bridge subscribed with: the answer to a
  * request that was pending, such as one waiting for the user's approval, or a runtime event.
  */
 type BridgeMessage =
@@ -52,11 +52,11 @@ type PendingBridgeRequest = {
 export type BridgeRuntimeCoreConfig = {
   version: string;
   invokeCommand: string;
-  /** The command that registers the callback Sage sends pending answers and events through. */
+  /** The command that registers the callback Saga sends pending answers and events through. */
   subscribeCommand: string;
   requestIdPrefix: string;
   timeoutMs?: number;
-  /** Called with each runtime event Sage sends. */
+  /** Called with each runtime event Saga sends. */
   onEvent: (event: unknown) => void;
 };
 
@@ -65,7 +65,7 @@ export type BridgeRuntimeCore = {
   rejectAllPending(reason: string): void;
 };
 
-function isInSageWebview(): boolean {
+function isInSagaWebview(): boolean {
   try {
     getCurrentWebview();
     return true;
@@ -114,7 +114,7 @@ export function toSdkBridgeErrorResponse(
 export function createBridgeRuntimeCore(
   config: BridgeRuntimeCoreConfig,
 ): BridgeRuntimeCore | null {
-  if (!isInSageWebview()) {
+  if (!isInSagaWebview()) {
     return null;
   }
 
@@ -127,7 +127,7 @@ export function createBridgeRuntimeCore(
 
     const pending = pendingRequests.get(response.id);
     if (!pending) {
-      console.warn('[Sage SDK] Response for unknown request id:', response);
+      console.warn('[Saga SDK] Response for unknown request id:', response);
       return;
     }
 
@@ -136,7 +136,7 @@ export function createBridgeRuntimeCore(
 
     if ('error' in response) {
       pending.reject(
-        new Error(response.error?.message || 'Unknown Sage bridge error'),
+        new Error(response.error?.message || 'Unknown Saga bridge error'),
       );
     } else {
       pending.resolve(parseJsonOrNull(response.resultJson));
@@ -146,7 +146,7 @@ export function createBridgeRuntimeCore(
   function handleMessage(message: BridgeMessage) {
     if (message?.kind === 'response') {
       if (message.payload?.bridgeVersion !== config.version) {
-        console.warn('[Sage SDK] Dropped malformed bridge response:', message);
+        console.warn('[Saga SDK] Dropped malformed bridge response:', message);
         return;
       }
 
@@ -155,10 +155,10 @@ export function createBridgeRuntimeCore(
       try {
         config.onEvent(message.payload);
       } catch (error: unknown) {
-        console.error('Failed to dispatch Sage runtime event:', error);
+        console.error('Failed to dispatch Saga runtime event:', error);
       }
     } else {
-      console.warn('[Sage SDK] Dropped malformed bridge message:', message);
+      console.warn('[Saga SDK] Dropped malformed bridge message:', message);
     }
   }
 

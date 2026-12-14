@@ -52,7 +52,7 @@ impl ChikProtocolMessage for RespondPeersIntroducer {
     }
 }
 
-/// Signals support for the second hard fork, as `HARD_FORK_2` in chia-blockchain's
+/// Signals support for the second hard fork, as `HARD_FORK_2` in chik-blockchain's
 /// `Capability` enum. A full node that has upgraded for the fork closes the connection of a
 /// peer that doesn't advertise it, and older full nodes ignore it.
 const HARD_FORK_2_CAPABILITY: u16 = 6;

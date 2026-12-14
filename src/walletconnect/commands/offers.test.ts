@@ -488,7 +488,7 @@ describe('partial offers', () => {
 
 const xch = {
   asset_id: null,
-  name: 'Chia',
+  name: 'Chik',
   ticker: 'XCH',
   precision: 12,
   icon_url: null,
@@ -570,7 +570,7 @@ const expected = {
     {
       assetId: null,
       kind: 'token',
-      name: 'Chia',
+      name: 'Chik',
       ticker: 'XCH',
       precision: 12,
       amount: '5000000000000',

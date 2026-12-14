@@ -16,7 +16,7 @@ use crate::{
 pub(crate) const BRIDGE_APPROVAL_TIMEOUT_MS: u64 = 3 * 60 * 1_000;
 
 /// How long an approval waits when the app hasn't subscribed, so its answer is returned from the
-/// request itself. sage-app-sdk 0.13 gives up on a request after 3 minutes, counted from just
+/// request itself. saga-app-sdk 0.13 gives up on a request after 3 minutes, counted from just
 /// before it's sent, so the approval expires early enough for an approved request to run and
 /// answer within that time.
 const UNSUBSCRIBED_APPROVAL_TIMEOUT_MS: u64 = BRIDGE_APPROVAL_TIMEOUT_MS - 15_000;
@@ -364,7 +364,7 @@ mod tests {
         let bridge = BridgeState::default();
         let request = RustBridgeRequest {
             bridge_version: None,
-            id: "sage-1".to_string(),
+            id: "saga-1".to_string(),
             method: "wallet.sendXch".to_string(),
             params_json: None,
         };
@@ -410,7 +410,7 @@ mod tests {
         assert!(bridge.waiting_requests.lock().unwrap().is_empty());
 
         sender
-            .send(RustBridgeResponse::error("sage-1", "user_denied", "no"))
+            .send(RustBridgeResponse::error("saga-1", "user_denied", "no"))
             .unwrap();
         let RustBridgeResponse::Error(response) = receiver.await.unwrap() else {
             panic!("the waiting request got the wrong answer");

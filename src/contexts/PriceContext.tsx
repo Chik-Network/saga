@@ -169,7 +169,7 @@ export function PriceProvider({
         intervalRef.current = null;
       }
     };
-  }, [network, isTestnet, currency, pricesEnabled]);
+  }, [network, isTestnet, currency, pricesEnabled, lookupsAvailable]);
 
   const getPriceInFiat = useCallback(
     (assetId: string | null) => {

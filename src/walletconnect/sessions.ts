@@ -41,7 +41,7 @@ export const TOO_MANY_PENDING_REQUESTS_ERROR = {
   data: JSON.stringify({ code: 'too_many_pending_requests' }),
 };
 
-/** The CAIP-10 account Sage approves sessions for. */
+/** The CAIP-10 account Saga approves sessions for. */
 export function walletAccount(networkKind: string, fingerprint: number) {
   return `chik:${networkKind}:${fingerprint}`;
 }

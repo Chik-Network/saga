@@ -44,7 +44,7 @@ while the sandbox is running.
 
 If you plan to switch between the browser and Rust sandbox tests in the same worktree,
 start with `pnpm sandbox --test-features`. After a change, run a focused test such as
-`cargo test -p sage-sandbox test_send_between_wallets`. Restart the sandbox with the same
+`cargo test -p saga-sandbox test_send_between_wallets`. Restart the sandbox with the same
 flag to pick up backend edits. Frontend edits use hot reload.
 
 The flag enables Tokio's `test-util` feature, which the sandbox tests need for a paused

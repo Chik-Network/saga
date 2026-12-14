@@ -1089,7 +1089,7 @@ parent_coin_id: string;
 puzzle_hash: string; address: string; amount: Amount; 
 /**
  * The id of the coin's asset, in the same form as `Asset::asset_id`: a hex asset id for
- * CATs, an `nft1`, `did:chia:1` or `option1` address otherwise, and `null` for XCH
+ * CATs, an `nft1`, `did:chik:1` or `option1` address otherwise, and `null` for XCH
  */
 asset_id: string | null; transaction_id: string | null; offer_id: string | null; clawback_timestamp: number | null; clawback_version: number | null; clawback_is_sender: boolean | null; clawback_is_receiver: boolean | null; created_height: number | null; spent_height: number | null; spent_timestamp: number | null; created_timestamp: number | null }
 export type CoinSortMode = "coin_id" | "amount" | "created_height" | "spent_height" | "clawback_timestamp" | "clawback_version"
