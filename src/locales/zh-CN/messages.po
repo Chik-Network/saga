@@ -455,7 +455,7 @@ msgstr ""
 
 #: src/pages/PeerList.tsx:467
 msgid "Add new peers"
-msgstr ""
+msgstr "添加新节点"
 
 #: src/components/NftCard.tsx:627
 msgid "Add NFT URL"
@@ -467,7 +467,7 @@ msgstr "添加NFT网址"
 
 #: src/pages/PeerList.tsx:461
 msgid "Add Peers"
-msgstr ""
+msgstr "添加节点"
 
 #: src/pages/MakeOffer.tsx:149
 msgid "Add the assets you are offering."
@@ -828,7 +828,7 @@ msgstr "自动合并 {ticker}"
 #: src/pages/PeerList.tsx:255
 #: src/pages/PeerList.tsx:262
 msgid "Auto-discovered peer"
-msgstr ""
+msgstr "自动发现的节点"
 
 #: src/components/dialogs/CancelOffersFlow.tsx:52
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:648
@@ -888,7 +888,7 @@ msgstr "余额扣除手续费"
 
 #: src/pages/CollectionMetaData.tsx:184
 msgid "Banner for {collectionName}"
-msgstr ""
+msgstr "{collectionName} 的横幅"
 
 #: src/components/ui/auto-fee-input.tsx:181
 msgid "Below the minimum of {minimumRate} mojos per cost. The transaction may never be confirmed."
@@ -1326,7 +1326,7 @@ msgstr ""
 
 #: src/pages/PeerList.tsx:577
 msgid "Coins Synced"
-msgstr ""
+msgstr "已同步硬币"
 
 #: src/components/confirmations/TokenConfirmation.tsx:146
 #~ msgid "Coins to {0}"
@@ -1369,7 +1369,7 @@ msgstr "合集 {cardName}"
 #: src/pages/CollectionMetaData.tsx:204
 #: src/pages/CollectionMetaData.tsx:385
 msgid "Collection ID"
-msgstr ""
+msgstr "合集 ID"
 
 #: src/components/NftGroupCard.tsx:386
 msgid "Collection ID copied to clipboard"
@@ -1377,7 +1377,7 @@ msgstr "合集 ID 已复制到剪贴板"
 
 #: src/pages/CollectionMetaData.tsx:380
 msgid "Collection Information"
-msgstr ""
+msgstr "合集信息"
 
 #: src/pages/Nft.tsx:184
 #~ msgid "Collection Name"
@@ -1385,11 +1385,11 @@ msgstr ""
 
 #: src/pages/CollectionMetaData.tsx:149
 msgid "Collection Not Found"
-msgstr ""
+msgstr "未找到合集"
 
 #: src/pages/CollectionMetaData.tsx:174
 msgid "Collection Preview"
-msgstr ""
+msgstr "合集预览"
 
 #: src/components/NftPageTitle.tsx:38
 msgid "Collections"
@@ -2271,7 +2271,7 @@ msgstr "输入多个不同地址或别名"
 
 #: src/pages/PeerList.tsx:485
 msgid "Enter multiple IP addresses (one per line or comma-separated)"
-msgstr ""
+msgstr "输入多个 IP 地址（每行一个，或用逗号分隔）"
 
 #: src/components/ui/masked-input.tsx:427
 msgid "Enter network fee"
@@ -2311,7 +2311,7 @@ msgstr ""
 
 #: src/pages/PeerList.tsx:470
 msgid "Enter the IP addresses of the peers you want to connect to."
-msgstr ""
+msgstr "输入要连接的节点 IP 地址。"
 
 #: src/components/TokenCard.tsx:241
 msgid "Enter the new display details for this token"
@@ -2611,7 +2611,7 @@ msgstr ""
 
 #: src/pages/PeerList.tsx:603
 msgid "Files Processed"
-msgstr ""
+msgstr "已处理文件"
 
 #: src/components/OfferOptions.tsx:82
 msgid "Filter by status: {currentStatusLabel}"
@@ -2770,7 +2770,7 @@ msgstr "强化密钥"
 
 #: src/pages/PeerList.tsx:148
 msgid "Height"
-msgstr ""
+msgstr "高度"
 
 #: src/pages/PeerList.tsx:271
 msgid "Height:"
@@ -2879,7 +2879,7 @@ msgstr ""
 
 #: src/pages/CollectionMetaData.tsx:194
 msgid "Icon for {collectionName}"
-msgstr ""
+msgstr "{collectionName} 的图标"
 
 #: src/components/NftGroupCard.tsx:217
 msgid "Icon for {name}"
@@ -3016,7 +3016,7 @@ msgstr "IP地址"
 
 #: src/pages/PeerList.tsx:479
 msgid "IP Addresses"
-msgstr ""
+msgstr "IP 地址"
 
 #: src/pages/TokenList.tsx:182
 msgid "Issue new token"
@@ -3216,7 +3216,7 @@ msgstr "正在加载合集"
 
 #: src/pages/CollectionMetaData.tsx:134
 msgid "Loading Collection..."
-msgstr ""
+msgstr "正在加载合集…"
 
 #: src/components/dialogs/MakeOfferConfirmationDialog.tsx:299
 msgid "Loading NFT details..."
@@ -3342,7 +3342,7 @@ msgstr "挂单方手续费"
 #: src/pages/PeerList.tsx:250
 #: src/pages/PeerList.tsx:261
 msgid "Manually added peer"
-msgstr ""
+msgstr "手动添加的节点"
 
 #: src/components/OfferCard.tsx:249
 msgid "Marketplaces"
@@ -3384,7 +3384,7 @@ msgstr "元数据"
 #: src/pages/CollectionMetaData.tsx:233
 #: src/pages/CollectionMetaData.tsx:390
 msgid "Metadata Collection ID"
-msgstr ""
+msgstr "元数据合集 ID"
 
 #: src/pages/CollectionMetaData.tsx:367
 #~ msgid "Metadata Collection ID copied to clipboard"
@@ -3759,7 +3759,7 @@ msgstr ""
 
 #: src/pages/CollectionMetaData.tsx:153
 msgid "No Collection Found"
-msgstr ""
+msgstr "未找到合集"
 
 #: src/components/contacts/ContactPicker.tsx:180
 msgid "No contacts found. You can add contacts on the Addresses page."
@@ -5084,7 +5084,7 @@ msgstr ""
 #: src/components/MultiSelectActionBar.tsx:72
 #: src/pages/PeerList.tsx:70
 msgid "Select all"
-msgstr ""
+msgstr "全选"
 
 #: src/components/MultiSelectActionBar.tsx:76
 msgid "Select All"
@@ -5163,7 +5163,7 @@ msgstr "选择个人资料"
 
 #: src/pages/PeerList.tsx:79
 msgid "Select row"
-msgstr ""
+msgstr "选择此行"
 
 #: src/pages/MintOption.tsx:163
 #~ msgid "Select the asset that you want to lock up in the option."
@@ -5765,7 +5765,7 @@ msgstr "同步与存储"
 
 #: src/pages/PeerList.tsx:569
 msgid "Sync Status"
-msgstr ""
+msgstr "同步状态"
 
 #: src/components/Nav.tsx:192
 msgid "synced to peak {peerMaxHeight}"
@@ -6065,7 +6065,7 @@ msgstr ""
 
 #: src/pages/CollectionMetaData.tsx:156
 msgid "This collection ID does not exist."
-msgstr ""
+msgstr "此合集 ID 不存在。"
 
 #~ msgid "This does not include a fee of {makerFee} which was already added by the maker."
 #~ msgstr "这不包括已由创建者添加的手续费 {makerFee}."
@@ -6681,7 +6681,7 @@ msgstr "已转移"
 
 #: src/pages/PeerList.tsx:85
 msgid "Type"
-msgstr ""
+msgstr "类型"
 
 #: src/pages/Themes.tsx:178
 #~ msgid "Typography"
@@ -6748,7 +6748,7 @@ msgstr ""
 
 #: src/pages/CollectionMetaData.tsx:168
 msgid "Unknown Collection"
-msgstr ""
+msgstr "未知合集"
 
 #: src/components/dialogs/OfferCreationProgressDialog.tsx:212
 msgid "Unknown error"
@@ -7106,7 +7106,7 @@ msgstr "在 Mintgarden 上查看"
 
 #: src/pages/CollectionMetaData.tsx:302
 msgid "View on MintGarden"
-msgstr ""
+msgstr "在 MintGarden 上查看"
 
 #: src/pages/CollectionMetaData.tsx:323
 #: src/pages/Nft.tsx:352
