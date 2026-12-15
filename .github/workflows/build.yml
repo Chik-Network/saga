@@ -73,7 +73,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - platform: 'macos-15'
+          - platform: 'macos-15-intel'
             platform_name: MacOS
             cache_key: macos
             # Pull requests only build for Apple silicon, which takes half as long as a universal build.
@@ -99,9 +99,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
 
-      - name: Add x86_64-apple-darwin
-        if: matrix.mac_target == 'universal-apple-darwin'
-        run: rustup target add x86_64-apple-darwin
+      - name: Add Apple targets
+        if: matrix.cache_key == 'macos'
+        run: rustup target add x86_64-apple-darwin aarch64-apple-darwin
 
       - name: Add aarch64-pc-windows-msvc
         if: matrix.platform_name == 'Windows (ARM)'
