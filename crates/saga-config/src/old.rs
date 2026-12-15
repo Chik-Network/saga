@@ -102,7 +102,7 @@ impl Default for OldNetworkConfig {
     fn default() -> Self {
         Self {
             network_id: "mainnet".to_string(),
-            target_peers: 5,
+            target_peers: 50,
             discover_peers: true,
         }
     }

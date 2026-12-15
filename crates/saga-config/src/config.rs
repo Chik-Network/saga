@@ -57,7 +57,7 @@ impl Default for NetworkConfig {
     fn default() -> Self {
         Self {
             default_network: "mainnet".to_string(),
-            target_peers: 5,
+            target_peers: 50,
             discover_peers: true,
             mempool_discovery: true,
         }

@@ -119,7 +119,7 @@ export function NetworkSettings() {
             <Input
               type='number'
               className='w-[120px]'
-              value={targetPeersText ?? config?.target_peers ?? 500}
+              value={targetPeersText ?? config?.target_peers ?? 50}
               disabled={!(discoverPeers ?? config?.discover_peers)}
               onChange={(event) => setTargetPeersText(event.target.value)}
               onBlur={() => {
