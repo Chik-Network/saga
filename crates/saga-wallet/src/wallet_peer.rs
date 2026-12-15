@@ -15,6 +15,10 @@ use crate::WalletError;
 /// How long a single peer has to answer a coin state request.
 pub const FETCH_COINS_TIMEOUT: Duration = Duration::from_secs(10);
 
+/// How long a peer has to answer a block header request. A busy or distant peer can take more
+/// than a few seconds, and a lookup that times out is retried by the block time queue anyway.
+pub const BLOCK_HEADER_TIMEOUT: Duration = Duration::from_secs(15);
+
 /// How many peers to try before giving up on a request.
 pub const MAX_PEER_ATTEMPTS: usize = 3;
 
@@ -396,7 +400,7 @@ impl WalletPeer {
         height: u32,
     ) -> Result<(Bytes32, Option<u64>), WalletError> {
         let header_block = timeout(
-            Duration::from_secs(5),
+            BLOCK_HEADER_TIMEOUT,
             self.peer
                 .request_infallible::<RespondBlockHeader, _>(RequestBlockHeader::new(height)),
         )

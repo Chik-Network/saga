@@ -233,11 +233,11 @@ impl WalletError {
     pub fn is_peer_fault(&self) -> bool {
         match self {
             Self::Client(..)
-            | Self::Elapsed(..)
             | Self::PeerMisbehaved
             | Self::Reorg
             | Self::SubscriptionLimitReached => true,
-            Self::Database(..)
+            Self::Elapsed(..)
+            | Self::Database(..)
             | Self::Driver(..)
             | Self::Signer(..)
             | Self::CoinSelection(..)

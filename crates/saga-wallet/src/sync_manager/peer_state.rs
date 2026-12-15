@@ -17,6 +17,11 @@ use crate::WalletPeer;
 /// this of it (in either direction) are preferred for syncing and requests.
 pub(super) const MAX_PEER_LAG: u32 = 3;
 
+/// How long a peer is kept out after a failed connection or request. Kept short: on a slow or
+/// congested connection a healthy peer can time out too, and then the wallet has few other
+/// peers to fall back on.
+pub const PEER_BAN_DURATION: Duration = Duration::from_mins(1);
+
 #[derive(Debug)]
 pub struct PeerInfo {
     pub peer: WalletPeer,
@@ -209,6 +214,12 @@ impl PeerState {
             .retain(|_, ban_until| *ban_until > since_the_epoch.as_secs());
 
         self.remove_peer(ip);
+    }
+
+    /// Lets every banned peer be tried again, for when the user asks to reconnect or the
+    /// connection that caused the bans may have recovered.
+    pub fn clear_bans(&mut self) {
+        self.banned_peers.clear();
     }
 
     pub fn is_banned(&self, ip: IpAddr) -> bool {

@@ -85,10 +85,23 @@ pub struct SyncManager {
     /// When the wallet can be synced again after a local error, such as a failed database
     /// write. Retrying right away would likely fail the same way.
     retry_sync_at: Option<Instant>,
+    /// How many peer discovery rounds in a row failed to add a peer, and when the next one is
+    /// due. Looking up introducers every tick while they're unreachable only adds load.
+    discovery_failures: u32,
+    next_discovery_at: Option<Instant>,
 }
 
 /// How long to wait before syncing again after a local error.
 const LOCAL_ERROR_RETRY_DELAY: Duration = Duration::from_secs(10);
+
+/// Longest wait between peer discovery rounds that didn't add a peer.
+const MAX_DISCOVERY_BACKOFF: Duration = Duration::from_secs(60);
+
+/// Wait before the next discovery round after `failures` rounds in a row added no peer,
+/// doubling from twice `base` up to a minute.
+fn discovery_backoff(base: Duration, failures: u32) -> Duration {
+    (base * (1u32 << failures.min(6))).min(MAX_DISCOVERY_BACKOFF)
+}
 
 impl fmt::Debug for SyncManager {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
@@ -183,6 +196,8 @@ impl SyncManager {
             mempool_in_flight: HashSet::new(),
             final_mempool_removals: FinalRemovals::default(),
             retry_sync_at: None,
+            discovery_failures: 0,
+            next_discovery_at: None,
         };
 
         (manager, command_sender, event_receiver)
@@ -247,6 +262,10 @@ impl SyncManager {
                                 network_id: self.network.network_id(),
                             })
                             .await;
+                    } else {
+                        // Re-applying the same network is how the user asks to try
+                        // connecting again, so let recently banned peers be retried.
+                        self.state.lock().await.clear_bans();
                     }
                 }
                 SyncCommand::HandleMessage { ip, message } => {
@@ -359,7 +378,7 @@ impl SyncManager {
         self.state
             .lock()
             .await
-            .ban(ip, Duration::from_mins(5), reason);
+            .ban(ip, crate::PEER_BAN_DURATION, reason);
 
         if self.sync_peer_ip() == Some(ip) {
             self.stop_sync().await;
@@ -763,21 +782,48 @@ impl SyncManager {
 
     async fn update(&mut self) {
         self.drop_silent_peers().await;
-
-        let peer_count = self.state.lock().await.peer_count();
-
-        if peer_count < self.options.target_peers && self.options.discover_peers {
-            if peer_count > 0 {
-                if !self.peer_discovery().await && !self.dns_discovery().await {
-                    self.introducer_discovery().await;
-                }
-            } else if !self.dns_discovery().await {
-                self.introducer_discovery().await;
-            }
-        }
-
+        self.discover_peers_if_needed().await;
         self.update_tasks().await;
         self.poll_tasks().await;
+    }
+
+    async fn discover_peers_if_needed(&mut self) {
+        let peer_count = self.state.lock().await.peer_count();
+
+        if peer_count >= self.options.target_peers || !self.options.discover_peers {
+            self.note_discovery_result(true);
+            return;
+        }
+
+        if self.next_discovery_at.is_some_and(|at| Instant::now() < at) {
+            return;
+        }
+
+        if peer_count > 0 {
+            if !self.peer_discovery().await && !self.dns_discovery().await {
+                self.introducer_discovery().await;
+            }
+        } else if !self.dns_discovery().await {
+            self.introducer_discovery().await;
+        }
+
+        let peer_count_after = self.state.lock().await.peer_count();
+        self.note_discovery_result(
+            peer_count_after >= self.options.target_peers || peer_count_after > peer_count,
+        );
+    }
+
+    /// Backs off discovery after rounds that added no peer, so an unreachable introducer isn't
+    /// looked up on every tick.
+    fn note_discovery_result(&mut self, made_progress: bool) {
+        if made_progress {
+            self.discovery_failures = 0;
+            self.next_discovery_at = None;
+        } else {
+            self.discovery_failures = self.discovery_failures.saturating_add(1);
+            let wait = discovery_backoff(self.options.timeouts.sync_delay, self.discovery_failures);
+            self.next_discovery_at = Some(Instant::now() + wait);
+        }
     }
 
     /// Removes silent peers without banning them. After the computer wakes from sleep, live
@@ -2066,5 +2112,23 @@ mod tests {
             !WalletError::Database(saga_database::DatabaseError::InvalidLength(0, 32))
                 .is_peer_fault()
         );
+    }
+
+    #[tokio::test]
+    async fn a_timeout_is_not_the_peers_fault() {
+        let elapsed = timeout(Duration::ZERO, std::future::pending::<()>())
+            .await
+            .unwrap_err();
+        assert!(!WalletError::Elapsed(elapsed).is_peer_fault());
+    }
+
+    #[test]
+    fn failed_discovery_rounds_back_off() {
+        let base = Duration::from_secs(1);
+        assert_eq!(discovery_backoff(base, 1), Duration::from_secs(2));
+        assert_eq!(discovery_backoff(base, 2), Duration::from_secs(4));
+        assert_eq!(discovery_backoff(base, 5), Duration::from_secs(32));
+        assert_eq!(discovery_backoff(base, 6), Duration::from_secs(60));
+        assert_eq!(discovery_backoff(base, 40), Duration::from_secs(60));
     }
 }

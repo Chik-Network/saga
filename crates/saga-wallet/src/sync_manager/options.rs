@@ -44,9 +44,9 @@ impl Default for Timeouts {
             transaction_delay: Duration::from_secs(1),
             offer_delay: Duration::from_secs(5),
             blocktime_delay: Duration::from_secs(1),
-            connection: Duration::from_secs(3),
-            initial_peak: Duration::from_secs(2),
-            dns: Duration::from_secs(3),
+            connection: Duration::from_secs(10),
+            initial_peak: Duration::from_secs(5),
+            dns: Duration::from_secs(5),
             introducer: Duration::from_secs(10),
             peer_silence: Duration::from_mins(5),
         }

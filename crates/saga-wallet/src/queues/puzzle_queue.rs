@@ -294,7 +294,7 @@ impl PuzzleQueue {
                     if error.is_peer_fault() {
                         self.state.lock().await.ban(
                             addr.ip(),
-                            Duration::from_mins(5),
+                            crate::PEER_BAN_DURATION,
                             "failed puzzle lookup",
                         );
                     }

@@ -121,7 +121,7 @@ impl OfferQueue {
                 warn!("Coin lookup failed for {}: {}", peer.socket_addr(), err);
                 self.state.lock().await.ban(
                     peer.socket_addr().ip(),
-                    Duration::from_mins(5),
+                    crate::PEER_BAN_DURATION,
                     "coin lookup failed",
                 );
                 return Ok(());

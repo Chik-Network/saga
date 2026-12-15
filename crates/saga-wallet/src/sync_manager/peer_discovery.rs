@@ -3,7 +3,7 @@ use std::{
     collections::HashMap,
     net::{IpAddr, SocketAddr},
     str::FromStr,
-    time::{Duration, SystemTime, UNIX_EPOCH},
+    time::{SystemTime, UNIX_EPOCH},
 };
 
 use chik_streamable_macro::Streamable;
@@ -270,7 +270,7 @@ impl SyncManager {
                     debug!("Failed to request peers from {}: {}", ip, error);
                     self.state.lock().await.ban(
                         ip,
-                        Duration::from_mins(5),
+                        crate::PEER_BAN_DURATION,
                         "failed to request peers",
                     );
                 }
@@ -309,7 +309,7 @@ impl SyncManager {
                 if ban {
                     self.state.lock().await.ban(
                         ip,
-                        Duration::from_mins(5),
+                        crate::PEER_BAN_DURATION,
                         "invalid ip in peer list",
                     );
                 }
@@ -373,7 +373,7 @@ impl SyncManager {
                     } else if !force {
                         self.state.lock().await.ban(
                             socket_addr.ip(),
-                            Duration::from_mins(10),
+                            crate::PEER_BAN_DURATION,
                             "could not add peer",
                         );
                     }
@@ -383,7 +383,7 @@ impl SyncManager {
                     if !force {
                         self.state.lock().await.ban(
                             socket_addr.ip(),
-                            Duration::from_mins(10),
+                            crate::PEER_BAN_DURATION,
                             "failed to connect",
                         );
                     }
@@ -393,7 +393,7 @@ impl SyncManager {
                     if !force {
                         self.state.lock().await.ban(
                             socket_addr.ip(),
-                            Duration::from_mins(10),
+                            crate::PEER_BAN_DURATION,
                             "connection timed out",
                         );
                     }
