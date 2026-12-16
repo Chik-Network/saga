@@ -178,7 +178,7 @@ export function WalletConnectProvider({ children }: { children: ReactNode }) {
       metadata: {
         name: 'Saga Wallet',
         description: 'Saga Wallet',
-        url: 'https://sagawallet.net',
+        url: 'https://wallet.chiknetwork.com',
         icons: [
           'https://github.com/Chik-Network/saga/blob/main/src-tauri/icons/icon.png?raw=true',
         ],
