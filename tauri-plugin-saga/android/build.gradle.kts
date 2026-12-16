@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-    namespace = "com.rigidnetwork.saga_plugin"
+    namespace = "com.chiknetwork.saga_plugin"
     compileSdk = 36
 
     defaultConfig {

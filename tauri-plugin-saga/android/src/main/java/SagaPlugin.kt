@@ -1,4 +1,4 @@
-package com.rigidnetwork.saga_plugin
+package com.chiknetwork.saga_plugin
 
 import android.app.Activity
 import android.nfc.NdefMessage

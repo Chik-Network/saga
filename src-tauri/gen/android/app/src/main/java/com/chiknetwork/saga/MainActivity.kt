@@ -1,4 +1,4 @@
-package com.rigidnetwork.saga
+package com.chiknetwork.saga
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge

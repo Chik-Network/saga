@@ -15,7 +15,7 @@ pub fn init<R: Runtime, C: DeserializeOwned>(
     api: PluginApi<R, C>,
 ) -> crate::Result<Saga<R>> {
     #[cfg(target_os = "android")]
-    let handle = api.register_android_plugin("com.rigidnetwork.saga_plugin", "SagaPlugin")?;
+    let handle = api.register_android_plugin("com.chiknetwork.saga_plugin", "SagaPlugin")?;
     #[cfg(target_os = "ios")]
     let handle = api.register_ios_plugin(init_plugin_saga)?;
     Ok(Saga(handle))

@@ -22,7 +22,7 @@ assert.match(version, /^[0-9A-Za-z.+:~_-]+$/, 'Invalid DEB version');
 const repoRoot = resolve(import.meta.dirname, '..');
 const workDir = join(repoRoot, 'target/flatpak');
 const packageDir = join(repoRoot, 'target/release/bundle/flatpak');
-const manifest = 'com.rigidnetwork.saga.json';
+const manifest = 'com.chiknetwork.saga.json';
 const bundle = join(packageDir, `Saga_${version}_x64.flatpak`);
 mkdirSync(workDir, { recursive: true });
 mkdirSync(packageDir, { recursive: true });
@@ -61,7 +61,7 @@ runCommandSync(
     '--runtime-repo=https://dl.flathub.org/repo/flathub.flatpakrepo',
     'repo',
     bundle,
-    'com.rigidnetwork.saga',
+    'com.chiknetwork.saga',
     'stable',
   ],
   options,

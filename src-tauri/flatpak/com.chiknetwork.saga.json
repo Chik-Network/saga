@@ -1,5 +1,5 @@
 {
-  "app-id": "com.rigidnetwork.saga",
+  "app-id": "com.chiknetwork.saga",
   "branch": "stable",
   "runtime": "org.gnome.Platform",
   "runtime-version": "50",
@@ -24,7 +24,7 @@
         "ar x saga.deb",
         "tar -xf data.tar.*",
         "cp -a usr/. /app/",
-        "install -Dm644 LICENSE /app/share/licenses/com.rigidnetwork.saga/LICENSE"
+        "install -Dm644 LICENSE /app/share/licenses/com.chiknetwork.saga/LICENSE"
       ],
       "sources": [
         { "type": "file", "path": "saga.deb" },

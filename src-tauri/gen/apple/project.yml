@@ -1,6 +1,6 @@
 name: saga-tauri
 options:
-  bundleIdPrefix: com.rigidnetwork.saga
+  bundleIdPrefix: com.chiknetwork.saga
   deploymentTarget:
     iOS: 14.0
 fileGroups: [../../src]
@@ -11,7 +11,7 @@ settingGroups:
   app:
     base:
       PRODUCT_NAME: Saga
-      PRODUCT_BUNDLE_IDENTIFIER: com.rigidnetwork.saga
+      PRODUCT_BUNDLE_IDENTIFIER: com.chiknetwork.saga
       DEVELOPMENT_TEAM: NQJQRYZZG3
 targetTemplates:
   app:

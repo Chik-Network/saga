@@ -1,7 +1,7 @@
 {
   "productName": "Saga",
   "version": "0.14.0",
-  "identifier": "com.rigidnetwork.saga",
+  "identifier": "com.chiknetwork.saga",
   "build": {
     "frontendDist": "../dist",
     "devUrl": "http://localhost:1420",

@@ -5,7 +5,7 @@ description: Launch a Saga dev build (`pnpm tauri:dev`) without a SAGA_ROOT, so 
 
 # Dev build with the user's own wallets
 
-Launch the dev build against the default root, `~/Library/Application Support/com.rigidnetwork.saga` on macOS. This root holds the same keys, wallet databases and `config.toml` the installed Saga uses, real keys included, so take more care here than with a fresh root.
+Launch the dev build against the default root, `~/Library/Application Support/com.chiknetwork.saga` on macOS. This root holds the same keys, wallet databases and `config.toml` the installed Saga uses, real keys included, so take more care here than with a fresh root.
 
 Frontend state is not shared with the installed app. Settings stored in the webview, such as the default fee, and WalletConnect sessions are kept per origin, and the dev build loads from `http://localhost:1420`. So the dev build has its own copy of that state, shared with every other dev build run without a `SAGA_ROOT`. If the user wants to test with their existing WalletConnect sessions, tell them those won't be there.
 

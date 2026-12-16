@@ -36,7 +36,7 @@ the other artifacts, including tagged GitHub releases.
 
 ```sh
 flatpak install --user ./Saga_<version>_x64.flatpak
-flatpak run com.rigidnetwork.saga
+flatpak run com.chiknetwork.saga
 ```
 
 Flatpak downloads the GNOME runtime from Flathub if needed. Saga itself does
@@ -44,7 +44,7 @@ not need a Flathub listing. Install the next downloaded bundle with the same
 command to update; this distribution does not configure an application update
 repository.
 
-Wallet data is stored under `~/.var/app/com.rigidnetwork.saga/`, separately from
+Wallet data is stored under `~/.var/app/com.chiknetwork.saga/`, separately from
 native installations. Import wallets through Saga's UI when needed. The sandbox
 allows networking and graphics; file import/export uses desktop portals.
 
@@ -55,7 +55,7 @@ exiting with Wayland Error 71 on NVIDIA. This uses Flatpak's environment setting
 To test without the workaround:
 
 ```sh
-flatpak run --env=__NV_DISABLE_EXPLICIT_SYNC=0 com.rigidnetwork.saga
+flatpak run --env=__NV_DISABLE_EXPLICIT_SYNC=0 com.chiknetwork.saga
 ```
 
 See [Tauri's Linux graphics guidance](https://v2.tauri.app/develop/debug/linux-graphics/).

@@ -30,7 +30,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-DEFAULT_ROOT = Path.home() / "Library/Application Support/com.rigidnetwork.saga"
+DEFAULT_ROOT = Path.home() / "Library/Application Support/com.chiknetwork.saga"
 WALLET_MIGRATIONS = "migrations"
 APPS_MIGRATIONS = "crates/saga-apps/src/db/migrations"
 

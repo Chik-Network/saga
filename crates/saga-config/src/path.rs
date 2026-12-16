@@ -8,7 +8,7 @@ pub const SAGA_ROOT_ENV: &str = "SAGA_ROOT";
 
 /// Must match the `identifier` in `src-tauri/tauri.conf.json`, since the desktop app resolves its
 /// default root from the Tauri app data directory.
-pub const SAGA_APP_IDENTIFIER: &str = "com.rigidnetwork.saga";
+pub const SAGA_APP_IDENTIFIER: &str = "com.chiknetwork.saga";
 
 /// Returns the absolute root set by `SAGA_ROOT`, if any.
 ///
@@ -74,6 +74,6 @@ mod tests {
     fn default_root_uses_application_identifier() {
         let root = resolve_saga_root(None, Some(Path::new("/data").to_path_buf()));
 
-        assert_eq!(root, Some(Path::new("/data").join("com.rigidnetwork.saga")));
+        assert_eq!(root, Some(Path::new("/data").join("com.chiknetwork.saga")));
     }
 }
