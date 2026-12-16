@@ -110,6 +110,7 @@ export function TokenSelector({
             icon_url: token.icon_url ?? null,
             kind: 'token',
             revocation_address: token.revocation_address ?? null,
+            ticker: token.ticker ?? null,
           }}
           size='md'
           className='shrink-0'

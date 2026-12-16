@@ -22,6 +22,7 @@ import { AssetLink } from './AssetLink';
 export interface FlattenedTransaction {
   type: AssetKind;
   iconUrl?: string | null;
+  ticker?: string | null;
   amount: string;
   address: string | null;
   itemId: string;
@@ -96,6 +97,7 @@ export const columns: DataTableColumnDef<FlattenedTransaction>[] = [
                 icon_url: row.original.iconUrl ?? null,
                 kind: row.original.type,
                 revocation_address: null,
+                ticker: row.original.ticker ?? null,
               }}
               size='sm'
             />

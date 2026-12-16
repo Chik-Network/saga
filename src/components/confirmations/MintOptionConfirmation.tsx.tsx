@@ -74,6 +74,7 @@ export function MintOptionConfirmation({
                 icon_url: underlyingAsset.icon_url,
                 kind: 'token',
                 revocation_address: underlyingAsset.revocation_address,
+                ticker: underlyingAsset.ticker,
               }}
               size='md'
               className='shrink-0'
@@ -112,6 +113,7 @@ export function MintOptionConfirmation({
                 icon_url: strikeAsset.icon_url,
                 kind: 'token',
                 revocation_address: strikeAsset.revocation_address,
+                ticker: strikeAsset.ticker,
               }}
               size='md'
               className='shrink-0'

@@ -50,6 +50,7 @@ interface MakeOfferConfirmationDialogProps {
 interface TokenWithName extends TokenAmount {
   displayName?: string;
   iconUrl?: string | null;
+  ticker?: string | null;
   precision?: number;
 }
 
@@ -108,6 +109,7 @@ function AssetDisplay({
                     'token',
                   ),
                   iconUrl: token.icon_url,
+                  ticker: token.ticker,
                   precision: token.precision,
                 };
               } else {
@@ -267,6 +269,7 @@ function AssetDisplay({
                         icon_url: token.iconUrl ?? null,
                         kind: 'token',
                         revocation_address: null,
+                        ticker: token.ticker ?? null,
                         // TODO: Use Asset here and use the actual revocation address
                       }}
                       size='sm'
