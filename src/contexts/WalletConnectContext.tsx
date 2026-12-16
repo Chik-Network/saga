@@ -173,7 +173,7 @@ export function WalletConnectProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     SignClient.init({
-      projectId: '7a11dea2c7ab88dc4597d5d44eb79a18',
+      projectId: 'ae404fc92374ded482a45445e2300fa7',
       relayUrl: 'wss://relay.walletconnect.org',
       metadata: {
         name: 'Saga Wallet',
