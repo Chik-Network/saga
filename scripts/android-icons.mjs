@@ -82,6 +82,13 @@ for (const [density, px] of Object.entries(LAYER)) {
   write(join(dir, 'ic_launcher_foreground.png'), render(glyphOnly, px));
 }
 
+// ldpi predates the densities above and only ships the square icon. The two 512px store
+// icons ship alongside the launcher icons but no longer come from `tauri icon` on their own.
+write(join(res, 'mipmap-ldpi', 'ic_launcher.png'), render(svg, 36));
+for (const name of ['ic_launcher-web.png', 'playstore-icon.png']) {
+  write(join(res, name), render(svg, 512));
+}
+
 for (const name of ['ic_launcher.xml', 'ic_launcher_round.xml']) {
   const path = join(res, 'mipmap-anydpi-v26', name);
   if (!existsSync(path)) continue;
