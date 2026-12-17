@@ -73,6 +73,18 @@ async fn handle_app_protocol_request(
     app: &SharedSagaApp,
     request: &Request<Vec<u8>>,
 ) -> AnyResult<Response<Vec<u8>>> {
+    // WebViews request /favicon.ico automatically for every page load. App snapshots only
+    // contain files declared by the app manifest, so answer this probe with 204 instead of
+    // treating it as a missing snapshot file (which used to log an ERROR on every load).
+    if request.uri().path() == "/favicon.ico" {
+        validate_protocol_request_origin(app, request)?;
+        return Response::builder()
+            .status(StatusCode::NO_CONTENT)
+            .header("Cache-Control", "public, max-age=86400")
+            .body(Vec::new())
+            .map_err(|err| anyhow!("failed to build favicon response: {err}"));
+    }
+
     let file_path = protocol_file_path_for_request(app, request)?;
 
     let mime = mime_guess::from_path(&file_path)
@@ -92,10 +104,10 @@ async fn handle_app_protocol_request(
         .map_err(|err| anyhow!("failed to build app protocol response: {err}"))
 }
 
-fn protocol_file_path_for_request(
+fn validate_protocol_request_origin(
     app: &SharedSagaApp,
     request: &Request<Vec<u8>>,
-) -> AnyResult<PathBuf> {
+) -> AnyResult<()> {
     if request.uri().host() != Some(&app.origin_id()) {
         anyhow::bail!("host mismatch");
     }
@@ -103,6 +115,15 @@ fn protocol_file_path_for_request(
     if request.headers().contains_key("Service-Worker") {
         anyhow::bail!("Service worker forbidden");
     }
+
+    Ok(())
+}
+
+fn protocol_file_path_for_request(
+    app: &SharedSagaApp,
+    request: &Request<Vec<u8>>,
+) -> AnyResult<PathBuf> {
+    validate_protocol_request_origin(app, request)?;
 
     let request_path = request.uri().path();
 
