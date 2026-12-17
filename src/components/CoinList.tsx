@@ -1,5 +1,5 @@
 import { offersEnabled } from '@/lib/features';
-import { spacescanCoinUrl } from '@/lib/urls';
+import { explorerCoinUrl } from '@/lib/urls';
 import { formatTimestamp, fromMojos } from '@/lib/utils';
 import { t } from '@lingui/core/macro';
 import { Trans } from '@lingui/react/macro';
@@ -94,7 +94,7 @@ const CoinIdCell = ({
   isTestnet: boolean;
 }) => {
   const coinId = row.original.coin_id;
-  const url = spacescanCoinUrl(coinId, isTestnet);
+  const url = explorerCoinUrl(coinId, isTestnet);
   return (
     <div
       className='cursor-pointer truncate hover:underline'
@@ -102,7 +102,7 @@ const CoinIdCell = ({
         e.stopPropagation();
         openUrl(url);
       }}
-      aria-label={t`View coin ${coinId} on Spacescan.io`}
+      aria-label={t`View coin ${coinId} on Chik Explorer`}
       role='button'
       onKeyDown={(e) => {
         if (e.key === 'Enter' || e.key === ' ') {

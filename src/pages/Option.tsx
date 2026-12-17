@@ -7,11 +7,11 @@ import { LabeledItem } from '@/components/LabeledItem';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useNetwork } from '@/hooks/useNetwork';
-import spacescanLogo from '@/images/spacescan-logo-192.png';
+import chikLogo from '@/images/chik-native.svg';
 import { offersEnabled } from '@/lib/features';
 import { formatTimestamp } from '@/lib/utils';
 import { offerStatusLabel } from '@/components/OfferStatusBadge';
-import { spacescanCoinUrl } from '@/lib/urls';
+import { explorerCoinUrl } from '@/lib/urls';
 import { t } from '@lingui/core/macro';
 import { Trans } from '@lingui/react/macro';
 import { openUrl } from '@tauri-apps/plugin-opener';
@@ -291,16 +291,16 @@ export default function Option() {
                 <Button
                   variant='outline'
                   onClick={() => {
-                    openUrl(spacescanCoinUrl(option.coin_id, isTestnet));
+                    openUrl(explorerCoinUrl(option.coin_id, isTestnet));
                   }}
                   disabled={!network || network === 'unknown'}
                 >
                   <img
-                    src={spacescanLogo}
+                    src={chikLogo}
                     className='h-4 w-4 mr-2'
-                    alt='Spacescan.io logo'
+                    alt='Chik Explorer logo'
                   />
-                  Spacescan.io
+                  Chik Explorer
                 </Button>
               </CardContent>
             </Card>

@@ -4,6 +4,13 @@ function spacescanBase(isTestnet: boolean): string {
   return `https://${isTestnet ? 'testnet11.' : ''}spacescan.io`;
 }
 
+function explorerBase(isTestnet: boolean): string {
+  // Chik Explorer currently serves mainnet only; testnet11 fall back to Spacescan for now.
+  return isTestnet
+    ? 'https://testnet11.spacescan.io'
+    : 'https://explorer.chiknetwork.com';
+}
+
 function dexieBrowseBase(isTestnet: boolean): string {
   return `https://${isTestnet ? 'testnet.' : ''}dexie.space`;
 }
@@ -20,11 +27,14 @@ function mintGardenApiBase(isTestnet: boolean): string {
   return `https://api${isTestnet ? '.testnet' : ''}.mintgarden.io`;
 }
 
-// ── Spacescan ─────────────────────────────────────────────────────────────────
+// ── Chik Explorer (coins) ────────────────────────────────────────────────────
 
-export function spacescanCoinUrl(coinId: string, isTestnet: boolean): string {
-  return `${spacescanBase(isTestnet)}/coin/0x${coinId}`;
+export function explorerCoinUrl(coinId: string, isTestnet: boolean): string {
+  const hex = coinId.replace(/^0x/i, '');
+  return `${explorerBase(isTestnet)}/coin/0x${hex}`;
 }
+
+// ── Spacescan (NFT / collection pages; Chik Explorer does not have these yet) ─
 
 export function spacescanNftUrl(
   launcherId: string,

@@ -4,7 +4,7 @@ import { AssetIcon } from '@/components/AssetIcon';
 import { CopyButton } from '@/components/CopyButton';
 import { NumberFormat } from '@/components/NumberFormat';
 import { useNetwork } from '@/hooks/useNetwork';
-import { spacescanCoinUrl } from '@/lib/urls';
+import { explorerCoinUrl } from '@/lib/urls';
 import { formatAddress, fromMojos, getAssetDisplayName } from '@/lib/utils';
 import { t } from '@lingui/core/macro';
 import { openUrl } from '@tauri-apps/plugin-opener';
@@ -20,7 +20,7 @@ interface AssetCoinProps {
 
 export function AssetCoin({ asset, amount, coinId, address }: AssetCoinProps) {
   const { isTestnet } = useNetwork();
-  const url = coinId ? spacescanCoinUrl(coinId, isTestnet) : null;
+  const url = coinId ? explorerCoinUrl(coinId, isTestnet) : null;
   const coinIdLabel = coinId ?? '';
 
   return (
@@ -30,7 +30,7 @@ export function AssetCoin({ asset, amount, coinId, address }: AssetCoinProps) {
         onClick={() => {
           if (url) openUrl(url);
         }}
-        aria-label={t`View coin ${coinIdLabel} on Spacescan.io`}
+        aria-label={t`View coin ${coinIdLabel} on Chik Explorer`}
         role='button'
         tabIndex={0}
         onKeyDown={(e) => {
