@@ -17,7 +17,7 @@ use chik_wallet_sdk::{
 use indexmap::IndexMap;
 use saga_api::{Unit, XCH};
 use saga_config::{
-    Config, Network, NetworkList, OldConfig, OldNetwork, WALLET_CONFIG_VERSION,
+    CONFIG_VERSION, Config, Network, NetworkList, OldConfig, OldNetwork, WALLET_CONFIG_VERSION,
     Wallet as WalletEntry, WalletConfig, WalletKind as ConfigWalletKind, is_old_config,
     migrate_config, migrate_networks,
 };
@@ -202,6 +202,22 @@ impl Saga {
         Ok(())
     }
 
+    /// Upgrades `config.toml` to the current version.
+    fn migrate_global_config(&mut self) -> Result<bool> {
+        if self.config.version >= CONFIG_VERSION {
+            return Ok(false);
+        }
+
+        // Version 3 changed the default log level to ERROR. Existing configs that kept the old
+        // default INFO move to the new default once; other explicit levels are preserved.
+        if self.config.version < 3 && self.config.global.log_level.eq_ignore_ascii_case("INFO") {
+            self.config.global.log_level = "ERROR".to_string();
+        }
+
+        self.config.version = CONFIG_VERSION;
+        Ok(true)
+    }
+
     /// Upgrades `wallets.toml` to the current version.
     fn migrate_wallet_config(&mut self) -> Result<()> {
         if self.wallet_config.version >= WALLET_CONFIG_VERSION {
@@ -250,6 +266,10 @@ impl Saga {
                 self.config = parse_config_file(&config_path, &config_text)?;
             }
         } else {
+            write_atomic(&config_path, toml::to_string_pretty(&self.config)?)?;
+        }
+
+        if self.migrate_global_config()? {
             write_atomic(&config_path, toml::to_string_pretty(&self.config)?)?;
         }
 
@@ -1387,7 +1407,8 @@ mod tests {
         )?;
 
         let saga = load(dir.path())?;
-        assert_eq!(saga.config.version, 2);
+        assert_eq!(saga.config.version, CONFIG_VERSION);
+        assert_eq!(saga.config.global.log_level, "ERROR");
         assert_eq!(saga.wallet_config.wallets.len(), 1);
         assert_eq!(saga.wallet_config.wallets[0].name, "Old");
         assert_eq!(saga.wallet_config.wallets[0].fingerprint, 1_000_000);

@@ -84,7 +84,7 @@ struct OldAppConfig {
 impl Default for OldAppConfig {
     fn default() -> Self {
         Self {
-            log_level: "INFO".to_string(),
+            log_level: "ERROR".to_string(),
             active_fingerprint: None,
         }
     }
@@ -126,9 +126,14 @@ pub struct OldNetwork {
 
 pub fn migrate_config(old: OldConfig) -> Result<(Config, WalletConfig), ParseIntError> {
     let config = Config {
-        version: 2,
+        version: crate::CONFIG_VERSION,
         global: GlobalConfig {
-            log_level: old.app.log_level,
+            // The old default was INFO; carry it over as the new default ERROR.
+            log_level: if old.app.log_level.eq_ignore_ascii_case("INFO") {
+                "ERROR".to_string()
+            } else {
+                old.app.log_level
+            },
             fingerprint: old.app.active_fingerprint,
             theme: None,
         },

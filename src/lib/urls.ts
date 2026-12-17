@@ -112,6 +112,16 @@ export function offerCoApiUrl(isTestnet: boolean): string {
 export const sagaLatestReleaseApiUrl =
   'https://api.github.com/repos/Chik-Network/saga/releases/latest';
 
+/**
+ * Raw version file used instead of the unauthenticated GitHub API, which is rate limited to
+ * 60 requests/hour per IP and often returns 403 on shared/NAT addresses.
+ */
+export const sagaLatestVersionUrl =
+  'https://raw.githubusercontent.com/Chik-Network/saga/main/src-tauri/tauri.conf.json';
+
+export const sagaLatestReleasePageUrl =
+  'https://github.com/Chik-Network/saga/releases/latest';
+
 export function sagaReleasePageUrl(tag: string): string {
   return `https://github.com/Chik-Network/saga/releases/tag/${encodeURIComponent(tag)}`;
 }

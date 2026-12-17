@@ -1,5 +1,9 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { sagaLatestReleaseApiUrl } from './urls';
+import {
+  sagaLatestReleaseApiUrl,
+  sagaLatestReleasePageUrl,
+  sagaLatestVersionUrl,
+} from './urls';
 import { fetchLatestRelease, isNewerVersion, parseVersion } from './updates';
 
 afterEach(() => {
@@ -48,43 +52,77 @@ describe('isNewerVersion', () => {
 });
 
 describe('fetchLatestRelease', () => {
-  it('returns the version and builds the release page from the tag', async () => {
-    const fetchMock = vi.fn().mockResolvedValue(
-      new Response(
-        JSON.stringify({
-          tag_name: 'v0.14.0',
-          html_url: 'https://example.com/elsewhere',
-        }),
-      ),
+  it('uses the raw version file first and links to the latest release page', async () => {
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValue(new Response(JSON.stringify({ version: '0.14.0' })));
+    vi.stubGlobal('fetch', fetchMock);
+
+    await expect(fetchLatestRelease()).resolves.toEqual({
+      version: '0.14.0',
+      url: sagaLatestReleasePageUrl,
+    });
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+    expect(fetchMock).toHaveBeenCalledWith(
+      sagaLatestVersionUrl,
+      expect.anything(),
     );
+  });
+
+  it('falls back to the GitHub API when the raw file fails (e.g. rate limited API is not needed)', async () => {
+    const fetchMock = vi
+      .fn()
+      .mockResolvedValueOnce(new Response('', { status: 503 }))
+      .mockResolvedValueOnce(
+        new Response(
+          JSON.stringify({
+            tag_name: 'v0.14.0',
+            html_url: 'https://example.com/elsewhere',
+          }),
+        ),
+      );
     vi.stubGlobal('fetch', fetchMock);
 
     await expect(fetchLatestRelease()).resolves.toEqual({
       version: '0.14.0',
       url: 'https://github.com/Chik-Network/saga/releases/tag/v0.14.0',
     });
-    expect(fetchMock).toHaveBeenCalledWith(
+    expect(fetchMock).toHaveBeenNthCalledWith(
+      1,
+      sagaLatestVersionUrl,
+      expect.anything(),
+    );
+    expect(fetchMock).toHaveBeenNthCalledWith(
+      2,
       sagaLatestReleaseApiUrl,
       expect.anything(),
     );
   });
 
-  it('rejects a failed response or a malformed tag', async () => {
-    vi.stubGlobal(
-      'fetch',
-      vi.fn().mockResolvedValue(new Response('{}', { status: 403 })),
+  it('rejects when both the raw file and the API fail', async () => {
+    const fetchMock = vi.fn().mockResolvedValue(
+      new Response('{"message":"API rate limit exceeded"}', {
+        status: 403,
+      }),
     );
-    await expect(fetchLatestRelease()).rejects.toThrow('403');
+    vi.stubGlobal('fetch', fetchMock);
 
+    await expect(fetchLatestRelease()).rejects.toThrow('403');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('rejects malformed responses', async () => {
     vi.stubGlobal(
       'fetch',
       vi
         .fn()
         .mockResolvedValue(
-          new Response(JSON.stringify({ tag_name: 'nightly' })),
+          new Response(JSON.stringify({ version: 'nightly' })),
         ),
     );
-    await expect(fetchLatestRelease()).rejects.toThrow('unexpected tag');
+    await expect(fetchLatestRelease()).rejects.toThrow(
+      'unexpected value: nightly',
+    );
   });
 
   it('gives up on a request that hangs', async () => {

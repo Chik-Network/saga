@@ -1,6 +1,9 @@
 use serde::{Deserialize, Serialize};
 use specta::Type;
 
+/// Current `config.toml` version. Version 3 changed the default log level from INFO to ERROR.
+pub const CONFIG_VERSION: u32 = 3;
+
 #[derive(Debug, PartialEq, Eq, Clone, Serialize, Deserialize, Type)]
 #[serde(default)]
 pub struct Config {
@@ -13,7 +16,7 @@ pub struct Config {
 impl Default for Config {
     fn default() -> Self {
         Self {
-            version: 2,
+            version: CONFIG_VERSION,
             global: GlobalConfig::default(),
             network: NetworkConfig::default(),
             rpc: RpcConfig::default(),
@@ -33,7 +36,7 @@ pub struct GlobalConfig {
 impl Default for GlobalConfig {
     fn default() -> Self {
         Self {
-            log_level: "INFO".to_string(),
+            log_level: "ERROR".to_string(),
             fingerprint: None,
             theme: None,
         }
@@ -88,7 +91,7 @@ mod tests {
     fn test_config_without_theme() {
         let config: Config = toml::from_str(
             r#"
-            version = 2
+            version = 3
 
             [global]
             log_level = "DEBUG"
